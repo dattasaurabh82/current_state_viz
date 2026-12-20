@@ -29,7 +29,7 @@ The built page is in [../site/2026/](../site/2026/). That folder is what Render 
 
 2. **The news files are not in Dropbox.** Until `2026-12-20` the nightly backup carried no news file. We copied them once from the Pi into `downloads/news/`. From `2026-12-21` the nightly zip is set up to carry the news file.
 
-3. **20 days have a news file but no result.** The machine read the news, but no mood and no music came out. The page shows them as "no data" without headlines.
+3. **20 days have a news file but no result.** The machine read the news, but no mood and no music came out. The page shows them as "no data" without headlines, and they are not in the headline count. We decided to keep it that way.
 
 4. **Two headlines have no title** (`2026-04-20`, `2026-04-22`). They are in the count, the page does not show them.
 

@@ -317,9 +317,10 @@ Done the same evening:
 - In this repo: `template/icons/`, linked from `template/index.html`. The build copies `favicon.ico` to the root of `site/` and links the icon from the forward page.
 - In `current_state_browser`: `static/icons/` with its own manifest, linked from `static/index.html`, and a `/favicon.ico` route in `main.py`. Tested locally: every icon answers 200.
 
+Decided the same evening: the 20 days with a news file but no result stay as they are, "no data" without headlines and outside the headline count.
+
 ## Open
 
 - [ ] Check the nightly zip of `2026-12-21` for `news_data.json`.
-- [ ] The 20 days with a news file and no result: show their headlines or not.
 - [ ] Figma frames of the page: the title, the intro links and the missing About are not drawn yet, the numbers are from `2026-12-17`.
 - [ ] Final build on `2026-12-31`, commit, push.
