@@ -12,7 +12,7 @@
 
 </div>
 
-![The current_state year page for 2026](docs/assets/page.png)
+<!-- ![The current_state year page for 2026](docs/assets/page.png) -->
 
 https://github.com/user-attachments/assets/dac34315-1649-45e8-ad5f-7099e70c6bdd
 
