@@ -1,0 +1,320 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "current_state year data",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "totals",
+    "moods",
+    "themes",
+    "regions",
+    "months",
+    "days",
+    "texts"
+  ],
+  "$defs": {
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "properties": {
+    "texts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "intro", "place", "about_steps", "footer_credit", "links"],
+      "properties": {
+        "title": {"type": "string"},
+        "intro": {"type": "string"},
+        "place": {"type": "string"},
+        "about_steps": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "footer_credit": {"type": "string"},
+        "links": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["player", "project"],
+          "properties": {
+            "player": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["label", "url"],
+          "properties": {
+            "label": {"type": "string"},
+            "url": {"type": "string"}
+          }
+        },
+            "project": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["label", "url"],
+          "properties": {
+            "label": {"type": "string"},
+            "url": {"type": "string"}
+          }
+        }
+          }
+        }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "year",
+        "first_day",
+        "last_day",
+        "seconds_per_day",
+        "has_audio"
+      ],
+      "properties": {
+        "year": {
+          "type": "integer"
+        },
+        "first_day": {
+          "$ref": "#/$defs/date"
+        },
+        "last_day": {
+          "$ref": "#/$defs/date"
+        },
+        "seconds_per_day": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "has_audio": {
+          "type": "boolean"
+        }
+      }
+    },
+    "totals": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "days",
+        "days_no_data",
+        "headlines",
+        "minutes_of_music"
+      ],
+      "properties": {
+        "days": {
+          "$ref": "#/$defs/count"
+        },
+        "days_no_data": {
+          "$ref": "#/$defs/count"
+        },
+        "headlines": {
+          "$ref": "#/$defs/count"
+        },
+        "minutes_of_music": {
+          "$ref": "#/$defs/count"
+        }
+      }
+    },
+    "moods": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "label",
+          "days",
+          "role"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "label": {
+            "type": "string"
+          },
+          "days": {
+            "$ref": "#/$defs/count"
+          },
+          "role": {
+            "enum": [
+              "strong",
+              "light",
+              "rare"
+            ]
+          }
+        }
+      }
+    },
+    "themes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "days"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "days": {
+            "$ref": "#/$defs/count"
+          }
+        }
+      }
+    },
+    "regions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "label",
+          "column",
+          "row",
+          "headlines",
+          "days"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "label": {
+            "type": "string"
+          },
+          "column": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "row": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "headlines": {
+            "$ref": "#/$defs/count"
+          },
+          "days": {
+            "$ref": "#/$defs/count"
+          }
+        }
+      }
+    },
+    "months": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "month",
+          "words"
+        ],
+        "properties": {
+          "month": {
+            "type": "string",
+            "pattern": "^[0-9]{4}-[0-9]{2}$"
+          },
+          "words": {
+            "type": "array",
+            "maxItems": 3,
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "days": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "date",
+          "mood",
+          "sentence",
+          "themes",
+          "regions",
+          "has_music",
+          "audio_start",
+          "headlines"
+        ],
+        "properties": {
+          "date": {
+            "$ref": "#/$defs/date"
+          },
+          "mood": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "sentence": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "themes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "regions": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/id"
+            }
+          },
+          "has_music": {
+            "type": "boolean"
+          },
+          "audio_start": {
+            "type": "number",
+            "minimum": 0
+          },
+          "headlines": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "lang",
+                "source",
+                "title",
+                "url"
+              ],
+              "properties": {
+                "lang": {
+                  "enum": [
+                    "de",
+                    "en",
+                    "es",
+                    "fr"
+                  ]
+                },
+                "source": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

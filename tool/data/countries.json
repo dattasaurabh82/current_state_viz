@@ -1,0 +1,1527 @@
+{
+ "source": "Country names from Unicode CLDR in German, English, Spanish and French, plus common short forms. Names that are also ordinary words or person names are left out.",
+ "regions": [
+  {
+   "id": "north_america",
+   "label": "North America",
+   "column": 0,
+   "row": 0
+  },
+  {
+   "id": "europe",
+   "label": "Europe",
+   "column": 1,
+   "row": 0
+  },
+  {
+   "id": "asia",
+   "label": "Asia",
+   "column": 2,
+   "row": 0
+  },
+  {
+   "id": "latin_america",
+   "label": "Latin America",
+   "column": 0,
+   "row": 1
+  },
+  {
+   "id": "middle_east_north_africa",
+   "label": "Middle East and North Africa",
+   "column": 1,
+   "row": 1
+  },
+  {
+   "id": "oceania",
+   "label": "Oceania",
+   "column": 2,
+   "row": 1
+  },
+  {
+   "id": "sub_saharan_africa",
+   "label": "Sub-Saharan Africa",
+   "column": 1,
+   "row": 2
+  }
+ ],
+ "countries": [
+  {
+   "code": "US",
+   "region": "north_america",
+   "names": [
+    "EE.UU.",
+    "EEUU",
+    "Estados Unidos",
+    "Etats-Unis",
+    "U.S.",
+    "USA",
+    "United States",
+    "Vereinigte Staaten",
+    "États-Unis"
+   ]
+  },
+  {
+   "code": "CA",
+   "region": "north_america",
+   "names": [
+    "Canada",
+    "Canadá",
+    "Kanada"
+   ]
+  },
+  {
+   "code": "GB",
+   "region": "europe",
+   "names": [
+    "Angleterre",
+    "Britain",
+    "England",
+    "Großbritannien",
+    "Inglaterra",
+    "Reino Unido",
+    "Royaume-Uni",
+    "United Kingdom",
+    "Vereinigtes Königreich"
+   ]
+  },
+  {
+   "code": "IE",
+   "region": "europe",
+   "names": [
+    "Ireland",
+    "Irland",
+    "Irlanda",
+    "Irlande"
+   ]
+  },
+  {
+   "code": "FR",
+   "region": "europe",
+   "names": [
+    "France",
+    "Francia",
+    "Frankreich"
+   ]
+  },
+  {
+   "code": "DE",
+   "region": "europe",
+   "names": [
+    "Alemania",
+    "Allemagne",
+    "Deutschland",
+    "Germany"
+   ]
+  },
+  {
+   "code": "ES",
+   "region": "europe",
+   "names": [
+    "Espagne",
+    "España",
+    "Spain",
+    "Spanien"
+   ]
+  },
+  {
+   "code": "PT",
+   "region": "europe",
+   "names": [
+    "Portugal"
+   ]
+  },
+  {
+   "code": "IT",
+   "region": "europe",
+   "names": [
+    "Italia",
+    "Italie",
+    "Italien",
+    "Italy"
+   ]
+  },
+  {
+   "code": "NL",
+   "region": "europe",
+   "names": [
+    "Netherlands",
+    "Niederlande",
+    "Pays-Bas",
+    "Países Bajos"
+   ]
+  },
+  {
+   "code": "BE",
+   "region": "europe",
+   "names": [
+    "Belgien",
+    "Belgique",
+    "Belgium",
+    "Bélgica"
+   ]
+  },
+  {
+   "code": "LU",
+   "region": "europe",
+   "names": [
+    "Luxembourg",
+    "Luxemburg",
+    "Luxemburgo"
+   ]
+  },
+  {
+   "code": "CH",
+   "region": "europe",
+   "names": [
+    "Schweiz",
+    "Suisse",
+    "Suiza",
+    "Switzerland"
+   ]
+  },
+  {
+   "code": "AT",
+   "region": "europe",
+   "names": [
+    "Austria",
+    "Autriche",
+    "Österreich"
+   ]
+  },
+  {
+   "code": "DK",
+   "region": "europe",
+   "names": [
+    "Danemark",
+    "Denmark",
+    "Dinamarca",
+    "Dänemark"
+   ]
+  },
+  {
+   "code": "NO",
+   "region": "europe",
+   "names": [
+    "Noruega",
+    "Norvège",
+    "Norway",
+    "Norwegen"
+   ]
+  },
+  {
+   "code": "SE",
+   "region": "europe",
+   "names": [
+    "Schweden",
+    "Suecia",
+    "Suède",
+    "Sweden"
+   ]
+  },
+  {
+   "code": "FI",
+   "region": "europe",
+   "names": [
+    "Finland",
+    "Finlande",
+    "Finlandia",
+    "Finnland"
+   ]
+  },
+  {
+   "code": "IS",
+   "region": "europe",
+   "names": [
+    "Iceland",
+    "Island",
+    "Islande",
+    "Islandia"
+   ]
+  },
+  {
+   "code": "PL",
+   "region": "europe",
+   "names": [
+    "Poland",
+    "Polen",
+    "Pologne",
+    "Polonia"
+   ]
+  },
+  {
+   "code": "CZ",
+   "region": "europe",
+   "names": [
+    "Chequia",
+    "Czechia",
+    "Tchéquie",
+    "Tschechien"
+   ]
+  },
+  {
+   "code": "SK",
+   "region": "europe",
+   "names": [
+    "Eslovaquia",
+    "Slovakia",
+    "Slovaquie",
+    "Slowakei"
+   ]
+  },
+  {
+   "code": "HU",
+   "region": "europe",
+   "names": [
+    "Hongrie",
+    "Hungary",
+    "Hungría",
+    "Ungarn"
+   ]
+  },
+  {
+   "code": "RO",
+   "region": "europe",
+   "names": [
+    "Romania",
+    "Roumanie",
+    "Rumanía",
+    "Rumänien"
+   ]
+  },
+  {
+   "code": "BG",
+   "region": "europe",
+   "names": [
+    "Bulgaria",
+    "Bulgarie",
+    "Bulgarien"
+   ]
+  },
+  {
+   "code": "GR",
+   "region": "europe",
+   "names": [
+    "Grecia",
+    "Greece",
+    "Griechenland",
+    "Grèce"
+   ]
+  },
+  {
+   "code": "HR",
+   "region": "europe",
+   "names": [
+    "Croacia",
+    "Croatia",
+    "Croatie",
+    "Kroatien"
+   ]
+  },
+  {
+   "code": "SI",
+   "region": "europe",
+   "names": [
+    "Eslovenia",
+    "Slovenia",
+    "Slovénie",
+    "Slowenien"
+   ]
+  },
+  {
+   "code": "RS",
+   "region": "europe",
+   "names": [
+    "Serbia",
+    "Serbie",
+    "Serbien"
+   ]
+  },
+  {
+   "code": "BA",
+   "region": "europe",
+   "names": [
+    "Bosnia & Herzegovina",
+    "Bosnia y Herzegovina",
+    "Bosnie-Herzégovine",
+    "Bosnien und Herzegowina"
+   ]
+  },
+  {
+   "code": "ME",
+   "region": "europe",
+   "names": [
+    "Montenegro",
+    "Monténégro"
+   ]
+  },
+  {
+   "code": "MK",
+   "region": "europe",
+   "names": [
+    "Macedonia del Norte",
+    "Macédoine du Nord",
+    "Nordmazedonien",
+    "North Macedonia"
+   ]
+  },
+  {
+   "code": "AL",
+   "region": "europe",
+   "names": [
+    "Albania",
+    "Albanie",
+    "Albanien"
+   ]
+  },
+  {
+   "code": "XK",
+   "region": "europe",
+   "names": [
+    "Kosovo"
+   ]
+  },
+  {
+   "code": "EE",
+   "region": "europe",
+   "names": [
+    "Estland",
+    "Estonia",
+    "Estonie"
+   ]
+  },
+  {
+   "code": "LV",
+   "region": "europe",
+   "names": [
+    "Latvia",
+    "Letonia",
+    "Lettland",
+    "Lettonie"
+   ]
+  },
+  {
+   "code": "LT",
+   "region": "europe",
+   "names": [
+    "Litauen",
+    "Lithuania",
+    "Lituania",
+    "Lituanie"
+   ]
+  },
+  {
+   "code": "UA",
+   "region": "europe",
+   "names": [
+    "Ucrania",
+    "Ukraine"
+   ]
+  },
+  {
+   "code": "BY",
+   "region": "europe",
+   "names": [
+    "Belarus",
+    "Bielorrusia",
+    "Biélorussie"
+   ]
+  },
+  {
+   "code": "MD",
+   "region": "europe",
+   "names": [
+    "Moldavia",
+    "Moldavie",
+    "Moldova",
+    "Republik Moldau"
+   ]
+  },
+  {
+   "code": "RU",
+   "region": "europe",
+   "names": [
+    "Rusia",
+    "Russia",
+    "Russie",
+    "Russland"
+   ]
+  },
+  {
+   "code": "MT",
+   "region": "europe",
+   "names": [
+    "Malta",
+    "Malte"
+   ]
+  },
+  {
+   "code": "CY",
+   "region": "europe",
+   "names": [
+    "Chipre",
+    "Chypre",
+    "Cyprus",
+    "Zypern"
+   ]
+  },
+  {
+   "code": "CN",
+   "region": "asia",
+   "names": [
+    "China",
+    "Chine"
+   ]
+  },
+  {
+   "code": "JP",
+   "region": "asia",
+   "names": [
+    "Japan",
+    "Japon",
+    "Japón"
+   ]
+  },
+  {
+   "code": "KR",
+   "region": "asia",
+   "names": [
+    "Corea del Sur",
+    "Corée du Sud",
+    "South Korea",
+    "Südkorea"
+   ]
+  },
+  {
+   "code": "KP",
+   "region": "asia",
+   "names": [
+    "Corea del Norte",
+    "Corée du Nord",
+    "Nordkorea",
+    "North Korea"
+   ]
+  },
+  {
+   "code": "TW",
+   "region": "asia",
+   "names": [
+    "Taiwan",
+    "Taiwán",
+    "Taïwan"
+   ]
+  },
+  {
+   "code": "HK",
+   "region": "asia",
+   "names": [
+    "Hong Kong",
+    "Hong Kong SAR China",
+    "Hongkong",
+    "R.A.S. chinoise de Hong Kong",
+    "RAE de Hong Kong (China)",
+    "Sonderverwaltungsregion Hongkong"
+   ]
+  },
+  {
+   "code": "MN",
+   "region": "asia",
+   "names": [
+    "Mongolei",
+    "Mongolia",
+    "Mongolie"
+   ]
+  },
+  {
+   "code": "IN",
+   "region": "asia",
+   "names": [
+    "Inde",
+    "India",
+    "Indien"
+   ]
+  },
+  {
+   "code": "PK",
+   "region": "asia",
+   "names": [
+    "Pakistan",
+    "Pakistán"
+   ]
+  },
+  {
+   "code": "BD",
+   "region": "asia",
+   "names": [
+    "Bangladesch",
+    "Bangladesh",
+    "Bangladés"
+   ]
+  },
+  {
+   "code": "LK",
+   "region": "asia",
+   "names": [
+    "Sri Lanka"
+   ]
+  },
+  {
+   "code": "NP",
+   "region": "asia",
+   "names": [
+    "Nepal",
+    "Népal"
+   ]
+  },
+  {
+   "code": "BT",
+   "region": "asia",
+   "names": [
+    "Bhoutan",
+    "Bhutan",
+    "Bután"
+   ]
+  },
+  {
+   "code": "AF",
+   "region": "asia",
+   "names": [
+    "Afganistán",
+    "Afghanistan"
+   ]
+  },
+  {
+   "code": "KZ",
+   "region": "asia",
+   "names": [
+    "Kasachstan",
+    "Kazajistán",
+    "Kazakhstan"
+   ]
+  },
+  {
+   "code": "UZ",
+   "region": "asia",
+   "names": [
+    "Ouzbékistan",
+    "Usbekistan",
+    "Uzbekistan",
+    "Uzbekistán"
+   ]
+  },
+  {
+   "code": "TM",
+   "region": "asia",
+   "names": [
+    "Turkmenistan",
+    "Turkmenistán",
+    "Turkménistan"
+   ]
+  },
+  {
+   "code": "KG",
+   "region": "asia",
+   "names": [
+    "Kirghizstan",
+    "Kirgisistan",
+    "Kirguistán",
+    "Kyrgyzstan"
+   ]
+  },
+  {
+   "code": "TJ",
+   "region": "asia",
+   "names": [
+    "Tadjikistan",
+    "Tadschikistan",
+    "Tajikistan",
+    "Tayikistán"
+   ]
+  },
+  {
+   "code": "TH",
+   "region": "asia",
+   "names": [
+    "Tailandia",
+    "Thailand",
+    "Thaïlande"
+   ]
+  },
+  {
+   "code": "VN",
+   "region": "asia",
+   "names": [
+    "Vietnam",
+    "Viêt Nam"
+   ]
+  },
+  {
+   "code": "LA",
+   "region": "asia",
+   "names": [
+    "Laos"
+   ]
+  },
+  {
+   "code": "KH",
+   "region": "asia",
+   "names": [
+    "Cambodge",
+    "Cambodia",
+    "Camboya",
+    "Kambodscha"
+   ]
+  },
+  {
+   "code": "MM",
+   "region": "asia",
+   "names": [
+    "Myanmar",
+    "Myanmar (Birmania)",
+    "Myanmar (Birmanie)",
+    "Myanmar (Burma)"
+   ]
+  },
+  {
+   "code": "MY",
+   "region": "asia",
+   "names": [
+    "Malaisie",
+    "Malasia",
+    "Malaysia"
+   ]
+  },
+  {
+   "code": "SG",
+   "region": "asia",
+   "names": [
+    "Singapore",
+    "Singapour",
+    "Singapur"
+   ]
+  },
+  {
+   "code": "ID",
+   "region": "asia",
+   "names": [
+    "Indonesia",
+    "Indonesien",
+    "Indonésie"
+   ]
+  },
+  {
+   "code": "PH",
+   "region": "asia",
+   "names": [
+    "Filipinas",
+    "Philippinen",
+    "Philippines"
+   ]
+  },
+  {
+   "code": "AM",
+   "region": "asia",
+   "names": [
+    "Armenia",
+    "Armenien",
+    "Arménie"
+   ]
+  },
+  {
+   "code": "AZ",
+   "region": "asia",
+   "names": [
+    "Aserbaidschan",
+    "Azerbaijan",
+    "Azerbaiyán",
+    "Azerbaïdjan"
+   ]
+  },
+  {
+   "code": "MX",
+   "region": "latin_america",
+   "names": [
+    "Mexico",
+    "Mexiko",
+    "Mexique",
+    "México"
+   ]
+  },
+  {
+   "code": "GT",
+   "region": "latin_america",
+   "names": [
+    "Guatemala"
+   ]
+  },
+  {
+   "code": "BZ",
+   "region": "latin_america",
+   "names": [
+    "Belice",
+    "Belize"
+   ]
+  },
+  {
+   "code": "SV",
+   "region": "latin_america",
+   "names": [
+    "El Salvador",
+    "Salvador"
+   ]
+  },
+  {
+   "code": "HN",
+   "region": "latin_america",
+   "names": [
+    "Honduras"
+   ]
+  },
+  {
+   "code": "NI",
+   "region": "latin_america",
+   "names": [
+    "Nicaragua"
+   ]
+  },
+  {
+   "code": "CR",
+   "region": "latin_america",
+   "names": [
+    "Costa Rica"
+   ]
+  },
+  {
+   "code": "PA",
+   "region": "latin_america",
+   "names": [
+    "Panama",
+    "Panamá"
+   ]
+  },
+  {
+   "code": "CU",
+   "region": "latin_america",
+   "names": [
+    "Cuba",
+    "Kuba"
+   ]
+  },
+  {
+   "code": "DO",
+   "region": "latin_america",
+   "names": [
+    "Dominican Republic",
+    "Dominikanische Republik",
+    "República Dominicana",
+    "République dominicaine"
+   ]
+  },
+  {
+   "code": "HT",
+   "region": "latin_america",
+   "names": [
+    "Haiti",
+    "Haití",
+    "Haïti"
+   ]
+  },
+  {
+   "code": "JM",
+   "region": "latin_america",
+   "names": [
+    "Jamaica",
+    "Jamaika",
+    "Jamaïque"
+   ]
+  },
+  {
+   "code": "PR",
+   "region": "latin_america",
+   "names": [
+    "Porto Rico",
+    "Puerto Rico"
+   ]
+  },
+  {
+   "code": "TT",
+   "region": "latin_america",
+   "names": [
+    "Trinidad & Tobago",
+    "Trinidad und Tobago",
+    "Trinidad y Tobago",
+    "Trinité-et-Tobago"
+   ]
+  },
+  {
+   "code": "BS",
+   "region": "latin_america",
+   "names": [
+    "Bahamas"
+   ]
+  },
+  {
+   "code": "BB",
+   "region": "latin_america",
+   "names": [
+    "Barbade",
+    "Barbados"
+   ]
+  },
+  {
+   "code": "CO",
+   "region": "latin_america",
+   "names": [
+    "Colombia",
+    "Colombie",
+    "Kolumbien"
+   ]
+  },
+  {
+   "code": "VE",
+   "region": "latin_america",
+   "names": [
+    "Venezuela"
+   ]
+  },
+  {
+   "code": "EC",
+   "region": "latin_america",
+   "names": [
+    "Ecuador",
+    "Équateur"
+   ]
+  },
+  {
+   "code": "PE",
+   "region": "latin_america",
+   "names": [
+    "Peru",
+    "Perú",
+    "Pérou"
+   ]
+  },
+  {
+   "code": "BO",
+   "region": "latin_america",
+   "names": [
+    "Bolivia",
+    "Bolivie",
+    "Bolivien"
+   ]
+  },
+  {
+   "code": "BR",
+   "region": "latin_america",
+   "names": [
+    "Brasil",
+    "Brasilien",
+    "Brazil",
+    "Brésil"
+   ]
+  },
+  {
+   "code": "PY",
+   "region": "latin_america",
+   "names": [
+    "Paraguay"
+   ]
+  },
+  {
+   "code": "UY",
+   "region": "latin_america",
+   "names": [
+    "Uruguay"
+   ]
+  },
+  {
+   "code": "AR",
+   "region": "latin_america",
+   "names": [
+    "Argentina",
+    "Argentine",
+    "Argentinien"
+   ]
+  },
+  {
+   "code": "CL",
+   "region": "latin_america",
+   "names": [
+    "Chile",
+    "Chili"
+   ]
+  },
+  {
+   "code": "GY",
+   "region": "latin_america",
+   "names": [
+    "Guyana"
+   ]
+  },
+  {
+   "code": "SR",
+   "region": "latin_america",
+   "names": [
+    "Surinam",
+    "Suriname"
+   ]
+  },
+  {
+   "code": "TR",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Turquie",
+    "Turquía",
+    "Türkei",
+    "Türkiye"
+   ]
+  },
+  {
+   "code": "IL",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Israel",
+    "Israël"
+   ]
+  },
+  {
+   "code": "PS",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Gaza",
+    "Palestina",
+    "Palestine",
+    "Palestinian Territories",
+    "Palästinensische Autonomiegebiete",
+    "Territoires palestiniens",
+    "Territorios Palestinos"
+   ]
+  },
+  {
+   "code": "LB",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Lebanon",
+    "Liban",
+    "Libanon",
+    "Líbano"
+   ]
+  },
+  {
+   "code": "SY",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Siria",
+    "Syria",
+    "Syrie",
+    "Syrien"
+   ]
+  },
+  {
+   "code": "IQ",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Irak",
+    "Iraq"
+   ]
+  },
+  {
+   "code": "IR",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Iran",
+    "Irán"
+   ]
+  },
+  {
+   "code": "SA",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Arabia Saudí",
+    "Arabie saoudite",
+    "Saudi Arabia",
+    "Saudi-Arabien"
+   ]
+  },
+  {
+   "code": "YE",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Jemen",
+    "Yemen",
+    "Yémen"
+   ]
+  },
+  {
+   "code": "OM",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Oman",
+    "Omán"
+   ]
+  },
+  {
+   "code": "AE",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Emiratos Árabes Unidos",
+    "United Arab Emirates",
+    "Vereinigte Arabische Emirate",
+    "Émirats arabes unis"
+   ]
+  },
+  {
+   "code": "QA",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Catar",
+    "Katar",
+    "Qatar"
+   ]
+  },
+  {
+   "code": "BH",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Bahrain",
+    "Bahreïn",
+    "Baréin"
+   ]
+  },
+  {
+   "code": "KW",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Koweït",
+    "Kuwait"
+   ]
+  },
+  {
+   "code": "EG",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Egipto",
+    "Egypt",
+    "Ägypten",
+    "Égypte"
+   ]
+  },
+  {
+   "code": "LY",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Libia",
+    "Libya",
+    "Libye",
+    "Libyen"
+   ]
+  },
+  {
+   "code": "TN",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Tunesien",
+    "Tunisia",
+    "Tunisie",
+    "Túnez"
+   ]
+  },
+  {
+   "code": "DZ",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Algeria",
+    "Algerien",
+    "Algérie",
+    "Argelia"
+   ]
+  },
+  {
+   "code": "MA",
+   "region": "middle_east_north_africa",
+   "names": [
+    "Maroc",
+    "Marokko",
+    "Marruecos",
+    "Morocco"
+   ]
+  },
+  {
+   "code": "AU",
+   "region": "oceania",
+   "names": [
+    "Australia",
+    "Australie",
+    "Australien"
+   ]
+  },
+  {
+   "code": "NZ",
+   "region": "oceania",
+   "names": [
+    "Neuseeland",
+    "New Zealand",
+    "Nouvelle-Zélande",
+    "Nueva Zelanda"
+   ]
+  },
+  {
+   "code": "PG",
+   "region": "oceania",
+   "names": [
+    "Papouasie-Nouvelle-Guinée",
+    "Papua New Guinea",
+    "Papua-Neuguinea",
+    "Papúa Nueva Guinea"
+   ]
+  },
+  {
+   "code": "FJ",
+   "region": "oceania",
+   "names": [
+    "Fidji",
+    "Fidschi",
+    "Fiji",
+    "Fiyi"
+   ]
+  },
+  {
+   "code": "NG",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Nigeria"
+   ]
+  },
+  {
+   "code": "GH",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Ghana"
+   ]
+  },
+  {
+   "code": "SN",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Senegal",
+    "Sénégal"
+   ]
+  },
+  {
+   "code": "CI",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Côte d’Ivoire"
+   ]
+  },
+  {
+   "code": "BF",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Burkina Faso"
+   ]
+  },
+  {
+   "code": "SD",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Soudan",
+    "Sudan",
+    "Sudán"
+   ]
+  },
+  {
+   "code": "SS",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Soudan du Sud",
+    "South Sudan",
+    "Sudán del Sur",
+    "Südsudan"
+   ]
+  },
+  {
+   "code": "ET",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Ethiopia",
+    "Etiopía",
+    "Äthiopien",
+    "Éthiopie"
+   ]
+  },
+  {
+   "code": "ER",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Eritrea",
+    "Érythrée"
+   ]
+  },
+  {
+   "code": "DJ",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Djibouti",
+    "Dschibuti",
+    "Yibuti"
+   ]
+  },
+  {
+   "code": "SO",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Somalia",
+    "Somalie"
+   ]
+  },
+  {
+   "code": "KE",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Kenia",
+    "Kenya"
+   ]
+  },
+  {
+   "code": "UG",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Ouganda",
+    "Uganda"
+   ]
+  },
+  {
+   "code": "TZ",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Tansania",
+    "Tanzania",
+    "Tanzanie"
+   ]
+  },
+  {
+   "code": "RW",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Ruanda",
+    "Rwanda"
+   ]
+  },
+  {
+   "code": "BI",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Burundi"
+   ]
+  },
+  {
+   "code": "CD",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Congo - Kinshasa",
+    "Congo-Kinshasa",
+    "Kongo-Kinshasa",
+    "República Democrática del Congo"
+   ]
+  },
+  {
+   "code": "CG",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Congo",
+    "Congo - Brazzaville",
+    "Congo-Brazzaville",
+    "Kongo-Brazzaville"
+   ]
+  },
+  {
+   "code": "GA",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Gabon",
+    "Gabun",
+    "Gabón"
+   ]
+  },
+  {
+   "code": "CM",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Cameroon",
+    "Cameroun",
+    "Camerún",
+    "Kamerun"
+   ]
+  },
+  {
+   "code": "CF",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Central African Republic",
+    "República Centroafricana",
+    "République centrafricaine",
+    "Zentralafrikanische Republik"
+   ]
+  },
+  {
+   "code": "GQ",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Equatorial Guinea",
+    "Guinea Ecuatorial",
+    "Guinée équatoriale",
+    "Äquatorialguinea"
+   ]
+  },
+  {
+   "code": "AO",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Angola"
+   ]
+  },
+  {
+   "code": "ZM",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Sambia",
+    "Zambia",
+    "Zambie"
+   ]
+  },
+  {
+   "code": "ZW",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Simbabwe",
+    "Zimbabue",
+    "Zimbabwe"
+   ]
+  },
+  {
+   "code": "MW",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Malaui",
+    "Malawi"
+   ]
+  },
+  {
+   "code": "MZ",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Mosambik",
+    "Mozambique"
+   ]
+  },
+  {
+   "code": "BW",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Botsuana",
+    "Botswana"
+   ]
+  },
+  {
+   "code": "NA",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Namibia",
+    "Namibie"
+   ]
+  },
+  {
+   "code": "ZA",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Afrique du Sud",
+    "South Africa",
+    "Sudáfrica",
+    "Südafrika"
+   ]
+  },
+  {
+   "code": "LS",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Lesotho",
+    "Lesoto"
+   ]
+  },
+  {
+   "code": "SZ",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Esuatini",
+    "Eswatini"
+   ]
+  },
+  {
+   "code": "MG",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Madagascar",
+    "Madagaskar"
+   ]
+  },
+  {
+   "code": "MU",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Maurice",
+    "Mauricio",
+    "Mauritius"
+   ]
+  },
+  {
+   "code": "GM",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Gambia",
+    "Gambie"
+   ]
+  },
+  {
+   "code": "GW",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Guinea-Bissau",
+    "Guinea-Bisáu",
+    "Guinée-Bissau"
+   ]
+  },
+  {
+   "code": "SL",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Sierra Leona",
+    "Sierra Leone"
+   ]
+  },
+  {
+   "code": "LR",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Liberia"
+   ]
+  },
+  {
+   "code": "BJ",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Benin",
+    "Benín",
+    "Bénin"
+   ]
+  },
+  {
+   "code": "MR",
+   "region": "sub_saharan_africa",
+   "names": [
+    "Mauretanien",
+    "Mauritania",
+    "Mauritanie"
+   ]
+  }
+ ]
+}

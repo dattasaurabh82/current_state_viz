@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>current state</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/page.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+  <div class="page">
+    <header id="header" class="masthead"></header>
+    <section id="play" class="play-row"></section>
+    <div id="mobile-nav" class="mobile-nav"></div>
+    <div class="body">
+      <aside id="filters" class="filters"></aside>
+      <main id="main" class="main">
+        <section id="year" class="year"></section>
+        <section id="day" class="day-view"></section>
+      </main>
+    </div>
+    <section id="print" class="print-only"></section>
+    <footer id="footer" class="site-footer"></footer>
+  </div>
+  <div id="strip" class="strip"></div>
+  <dialog id="about" class="about"></dialog>
+  <div id="tooltip" class="tooltip" role="presentation" aria-hidden="true" hidden></div>
+  <p id="load-error" class="load-error" role="alert" hidden></p>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

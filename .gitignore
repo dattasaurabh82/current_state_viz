@@ -1,0 +1,7 @@
+# downloaded source files, they carry article text and audio
+*/downloads/
+.venv/
+__pycache__/
+.DS_Store
+# the Dropbox keys
+.env

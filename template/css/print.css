@@ -1,0 +1,44 @@
+/* Export: one A3 landscape page. The screen state (filters, play, open day) never shows here. */
+@page { size: A3 landscape; margin: 0; }
+
+* { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+:root { --size-day: 34px; --space-day-gap: 5px; }
+
+.page { max-width: none; min-height: 296mm; padding: 16mm; display: flex; flex-direction: column; }
+
+.play-row, .mobile-nav, .filters, .caption, .day-view, .tooltip, .about, .strip, .site-footer,
+.header-actions, .load-error { display: none !important; }
+
+.masthead { padding-bottom: 56px; }
+.masthead h1 { font-size: 64px; line-height: 60px; margin-bottom: 12px; }
+.intro { font-size: 16px; line-height: 20px; }
+.window { font-size: 12px; }
+.masthead-text { width: 640px; }
+.numbers { gap: 48px; }
+.number { font-size: 32px; line-height: 36px; }
+.number-label { font-size: 12px; line-height: 14px; }
+
+.body { display: block; margin-top: 40px; }
+.calendar { margin-top: 0; }
+.month-label { font-size: 12px; }
+.month-words { display: block; font-size: 12px; line-height: 14px; }
+.col-num { font-size: 10px; }
+
+.day { outline: none !important; }
+.day::before { opacity: 1 !important; }
+
+.print-only { display: flex; flex-direction: column; flex: 1; margin-top: 28px; }
+.print-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-size: 12px; line-height: 14px; }
+.print-legend-title { color: var(--color-muted); font-size: 10px; }
+.print-legend-item { display: flex; align-items: center; gap: 8px; }
+.print-legend .dot { width: 12px; height: 12px; }
+
+.print-rare { display: flex; flex-wrap: wrap; gap: 24px 36px; margin-top: 32px; }
+.print-rare-day { width: 250px; }
+.print-rare-date { font-size: 14px; line-height: 17px; margin-bottom: 4px; }
+.print-rare-mood { font-size: 10px; line-height: 12px; color: var(--mood-rare); margin-bottom: 6px; }
+.print-rare-sentence { font-size: 11px; line-height: 14px; }
+
+.print-bottom { display: flex; justify-content: space-between; align-items: baseline; margin-top: auto; padding-top: 24px; font-size: 11px; line-height: 13px; }
+.print-credit { color: var(--color-muted-strong); }

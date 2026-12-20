@@ -1,0 +1,21 @@
+:root {
+  --color-canvas: #ffffff;
+  --color-ink: #000000;
+  --color-muted: #767676;
+  --color-muted-strong: #666666;
+  --color-track: #e5e5e5;
+  --color-footer: #f1f1f1;
+
+  --mood-gentle-tension: #1f3fff;
+  --mood-cautious-hope: #b9c5ff;
+  --mood-rare: #ff4d00;
+  --mood-no-data: #c8c8c8;
+
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --size-day: 24px;
+  --space-day-gap: 4px;
+  --space-page: 48px;
+  --space-section: 32px;
+  --rule-masthead: 2px;
+}

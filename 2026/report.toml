@@ -1,0 +1,28 @@
+# Config of a year page. Copy this file into the folder of the next year.
+# {year} in a text becomes the year of the folder, so nothing here names a year.
+# Dates and numbers in the page copy are filled from the data, not from here.
+
+# Header.
+[page]
+title = "current state: {year}"
+intro = "A slow archive. Every day a system in Berlin reads the news, feels the weight of it, and makes a piece of music."
+place = "Berlin, daily"
+
+# About dialog: four steps on how the system works.
+[about]
+steps = [
+  "Every night at 03:00 the system queries NewsAPI for \"news\" in German, English, Spanish and French.",
+  "It keeps the 5 newest articles per language: 20 headlines.",
+  "Llama 3 reads them, writes one sentence and scores the mood.",
+  "MusicGen generates 30 seconds of music from that.",
+]
+
+# Footer: credit line and the two links.
+[footer]
+credit = "Saurabh Datta, Berlin, © {year}. All rights reserved."
+
+[links]
+player = "https://current-state-browser.onrender.com"
+player_label = "current_state player"
+project = "https://www.dattasaurabh.com/Current-State"
+project_label = "About the project"
