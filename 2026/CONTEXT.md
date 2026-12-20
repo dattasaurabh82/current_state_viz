@@ -190,7 +190,7 @@ How the build runs:
 Pi backup, package 0:
 
 - `lib/generation_backup.py` in `current_state` now adds the day's news file to the nightly zip as `news_data.json`. If the file is missing the backup carries on.
-- Prepared and tested by a builder agent, reviewed, committed as `0e8482a`, pushed, pulled on the Pi.
+- Prepared and tested by a builder agent, reviewed, committed as `3779025`, pushed, pulled on the Pi.
 - A zip built on the Pi lists `news_data.json`. The player reads only `pipeline_results.json` from a zip, so it is not affected.
 - The real proof is the 03:00 run of `2026-12-21`. A check is scheduled for 10:00 that day.
 - Agents can reach the Mac through Desktop Commander.
@@ -294,7 +294,7 @@ He picked Render, where the player already runs. The repo is public.
 Done the same evening:
 
 - Render's GitHub app got access to `current_state_viz`, on his yes. It now sees three repos: `current_state_viz`, `current_state_browser`, the license server.
-- The Blueprint `current-state-viz` created the static site `current-state-viz` in the workspace "Datta Personal". First deploy of `082dbe3` took 7 s.
+- The Blueprint `current-state-viz` created the static site `current-state-viz` in the workspace "Datta Personal". First deploy of `2649d39` took 7 s.
 - Live at `https://current-state-viz.onrender.com`. The root forwards to `/2026/`. Page, `data.json` and `year.mp3` answer 200, the audio answers range requests (206), so seeking works. `README.md`, `render.yaml`, `.env.example` and `2026/CONTEXT.md` answer 404, they are not published.
 - The player `current_state_browser` already deploys on every commit (Auto-Deploy: On Commit).
 
