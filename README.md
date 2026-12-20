@@ -286,11 +286,11 @@ The same steps are in [docs/TOOL.md](docs/TOOL.md#next-year).
 
 ## Publish
 
-**Render** serves the page as a **static site**. [render.yaml](render.yaml) describes it.
+**Render** serves the page as a **static site** at [current-state-viz.onrender.com](https://current-state-viz.onrender.com). [render.yaml](render.yaml) describes it.
 
 - Render publishes only the folder [site/](site/). The config, the READMEs, the working log and the downloads stay out.
 - Nothing is built on Render. We build on our machine and commit the result, so Render needs no Dropbox keys.
-- A push deploys only when it changes `site/` or [render.yaml](render.yaml).
+- A push deploys only when it changes `site/` or [render.yaml](render.yaml). Render reaches the repo through its GitHub app, which has access to this repo.
 - The root of the site forwards to the newest year. Every year keeps its own address: `/2026/`, `/2027/`.
 
 To publish a year:
