@@ -14,6 +14,9 @@
 
 ![The current_state year page for 2026](docs/assets/page.png)
 
+https://github.com/user-attachments/assets/dac34315-1649-45e8-ad5f-7099e70c6bdd
+
+
 This is the yearly report of [**current_state**, a Raspberry Pi](https://github.com/dattasaurabh82/current_state) that reads the news every night, lets a language model judge the mood of the day and generates 30 seconds of music from it.
 
 A small Python tool fetches one year of that work from Dropbox and writes two files: `data.json` and `year.mp3`. A static page reads them and shows the year, one mark per day.
