@@ -309,9 +309,16 @@ Done the same evening:
 - **Favicons**, for review in Figma on the page `current_state_favicons`. Isometric, drawn from scratch, colours bound to the page variables. The player: the device (cabinet with woofer, white collar, dark head with grille and the blue light). The viz: a plate with days as dots. Each in light and dark, `full` (180 and up) and `small` (16 and 32, simplified, thicker lines). Sizes: 16, 32, apple 180, android 192, 512, maskable 512. Not in code until he approves.
 - **Final build** on `2026-12-31`, he sets an alarm for it.
 
+## Favicon chosen and deployed `2026-12-20`, thirteenth round
+
+- He moved the favicon sheet onto `current_state_year_recap_2026`, where it belongs. I had wrongly made a new page for it, he deleted that page.
+- He chose the player direction, the isometric device, for **both** sites. A green frame with the tag "Chosen for both sites" marks it on the sheet. The viz plate stays on the sheet as the direction not taken.
+- Files made from the Figma components: `favicon.svg` (small detail, black lines, white lines in dark mode), `favicon.ico` (16, 32, 48), `favicon-16.png`, `favicon-32.png`, `apple-touch-icon.png` (180, full detail on white), `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `site.webmanifest`.
+- In this repo: `template/icons/`, linked from `template/index.html`. The build copies `favicon.ico` to the root of `site/` and links the icon from the forward page.
+- In `current_state_browser`: `static/icons/` with its own manifest, linked from `static/index.html`, and a `/favicon.ico` route in `main.py`. Tested locally: every icon answers 200.
+
 ## Open
 
-- [ ] His review of the favicons in Figma, then the favicon files in both repos.
 - [ ] Check the nightly zip of `2026-12-21` for `news_data.json`.
 - [ ] The 20 days with a news file and no result: show their headlines or not.
 - [ ] Figma frames of the page: the title, the intro links and the missing About are not drawn yet, the numbers are from `2026-12-17`.

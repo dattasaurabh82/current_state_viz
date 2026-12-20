@@ -220,6 +220,8 @@ font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Ari
 
 Sizes in px: 44 title, 24 numbers, 20 date, 18 sentence, 14 intro, 13 caption, 12 body, 11 small, 10 labels, 9 day numbers.
 
+The favicon is the current_state device in isometric, the same icon as on the player. Its design is the `favicon/player` component on the Figma page `current_state_year_recap_2026`. The files are in `template/icons/`: an SVG that switches to white lines in dark mode, PNGs at 16 and 32, an `.ico`, the 180 px icon for the iPhone home screen, 192 and 512 for Android, a maskable 512 and the web manifest.
+
 Other details: one 2 px black rule under the header, no boxes, no shadows, square corners except the day dots, light theme only.
 
 ---

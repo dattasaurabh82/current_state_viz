@@ -133,11 +133,17 @@ def write_site_index():
         '<html lang="en">\n'
         '<meta charset="utf-8">\n'
         f"<title>{title}</title>\n"
+        f'<link rel="icon" href="./{newest}/icons/favicon.svg" type="image/svg+xml">\n'
+        f'<link rel="apple-touch-icon" href="./{newest}/icons/apple-touch-icon.png">\n'
         f'<meta http-equiv="refresh" content="0; url=./{newest}/">\n'
         f'<a href="./{newest}/">{title}</a>\n'
         "</html>\n",
         encoding="utf-8",
     )
+    # Browsers ask for /favicon.ico at the root of the site.
+    ico = SITE / newest / "icons" / "favicon.ico"
+    if ico.is_file():
+        (SITE / "favicon.ico").write_bytes(ico.read_bytes())
     return newest
 
 
