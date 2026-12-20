@@ -23,12 +23,16 @@ export function mountPrint(root, data) {
           h("span", { class: `dot${m.role ? ` role-${m.role}` : " is-empty"}` }),
           h("span", { text: m.label }),
           h("span", { class: "muted", text: number(m.count) })))),
-    h("div", { class: "print-rare" },
-      rare.map((d) =>
-        h("div", { class: "print-rare-day" },
-          h("div", { class: "print-rare-date", text: dateDots(d.date) }),
-          h("div", { class: "print-rare-mood", text: moods.get(d.mood).label }),
-          h("p", { class: "print-rare-sentence", text: d.sentence || "" })))),
+    rare.length
+      ? h("div", { class: "print-rare-block" },
+        h("div", { class: "print-rare-title", text: copy.rareDays }),
+        h("div", { class: "print-rare" },
+          rare.map((d) =>
+            h("div", { class: "print-rare-day" },
+              h("div", { class: "print-rare-date", text: dateDots(d.date) }),
+              h("div", { class: "print-rare-mood", text: moods.get(d.mood).label }),
+              h("p", { class: "print-rare-sentence", text: d.sentence || "" })))))
+      : [],
     h("div", { class: "print-bottom" },
       h("span", { class: "print-credit", text: credit }),
       h("span", { class: "print-address", text: links.player.url.replace(/^https?:\/\//, "").replace(/\/$/, "") })));

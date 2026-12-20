@@ -280,11 +280,21 @@ Also changed: the Figma title texts (13 nodes), the hero image `docs/assets/page
 
 Tests: 46 Python, 19 page logic. `check`: 12 ok, 1 look, 0 broken.
 
+## Hosting on Render `2026-12-20`, eleventh round
+
+He picked Render, where the player already runs. The repo is public.
+
+- **Cost.** The workspace is on the Pro plan. A static site has no instance charge. Custom domains 0 of 15 used, bandwidth 6 MB of 25 GB, build minutes 0 of 1,000. This site adds nothing to the bill.
+- **What gets published.** The build now writes the page into `site/<year>/` and a `site/index.html` that forwards to the newest year. Render publishes only `site/`. `2026/` keeps the config, the READMEs, this log and the downloads.
+- **No keys on Render.** Nothing is built there. We build on the Mac and commit the result.
+- **render.yaml** describes the static site: publish `./site`, build command `true`, deploy on a push that changes `site/` or `render.yaml`.
+- **Print.** The five blocks under the mood line are the days of the three rare moods. They got the label "Days outside the two main moods", he did not know what they were.
+- His own commits on GitHub (README header and contents, sponsorship section, `FUNDING.yml`) stay as they are.
+
 ## Open
 
-- [ ] Hosting: Render or a VPS. Which folder gets published, so that only the page files go out.
+- [ ] The subdomain, pointed at the Render site.
 - [ ] Check the nightly zip of `2026-12-21` for `news_data.json`.
-- [ ] The subdomain, after the hosting.
 - [ ] The 20 days with a news file and no result: show their headlines or not.
 - [ ] Figma frames: numbers and month words are from `2026-12-17`, update them after the final build.
-- [ ] Final build after `2026-12-31`.
+- [ ] Final build after `2026-12-31`, commit, push.

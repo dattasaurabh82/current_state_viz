@@ -12,7 +12,7 @@ This is the yearly report of [**current_state**, a Raspberry Pi](https://github.
 
 A small Python tool fetches one year of that work from Dropbox and writes two files: `data.json` and `year.mp3`. A static page reads them and shows the year, one mark per day.
 
-We run the tool by hand on the Mac, once or a few times a year. The result is a folder of plain files per year that any static host can serve.
+We run the tool by hand on the Mac, once or a few times a year. The result is the folder [site/](site/): plain files, one folder per year. Render serves it as a static site.
 
 ---
 
@@ -52,8 +52,8 @@ We run the tool by hand on the Mac, once or a few times a year. The result is a 
 ## At a glance
 
 - **Goes in:** the music files, result zips and news files of one year, from a Dropbox folder, plus the year's config file [2026/report.toml](2026/report.toml).
-- **Comes out:** one folder per year, for example [2026/](2026/), with `index.html`, `data.json`, `year.mp3` and the page files.
-- **Published on:** not decided yet, see [Publish](#publish). The result is plain files, one folder per year.
+- **Comes out:** the page of the year in [site/2026/](site/2026/): `index.html`, `data.json`, `year.mp3` and the page files. [site/index.html](site/index.html) forwards to the newest year.
+- **Published on:** Render, as a static site that serves [site/](site/). See [Publish](#publish).
 - **Needs:** [uv](https://docs.astral.sh/uv/), [ffmpeg](https://ffmpeg.org/), and the three Dropbox keys.
 - **Runs with:** three commands, `build`, `check` and `preview`, through [main.py](main.py).
 - **Has no dependencies:** the tool uses only the Python standard library, the page has no framework and no build step.
@@ -69,7 +69,7 @@ flowchart LR
   B --> D["year.mp3"]
   C --> E["page<br/>index.html"]
   D --> E
-  E --> F["static host"]
+  E --> F["Render<br/>static site"]
 ```
 
 The tool is described in [docs/TOOL.md](docs/TOOL.md). The page and its rules are in [docs/SPEC.md](docs/SPEC.md).
@@ -96,8 +96,12 @@ current_state_viz/
   docs/                SPEC.md, TOOL.md, WORK_PACKAGES.md
   completions/         tab completion for bash and zsh
   .env.example         the names of the three Dropbox keys
-  2026/                one year: report.toml, README.md, built page, data.json, year.mp3
+  2026/                one year: report.toml, README.md, CONTEXT.md
     downloads/         files from Dropbox, ignored by git
+  site/                what gets published
+    index.html         forwards to the newest year
+    2026/              the built page: index.html, css/, js/, data.json, year.mp3
+  render.yaml          the Render static site
   AGENTS.md            rules for anyone who works in this repo
 ```
 
@@ -154,7 +158,7 @@ An environment variable with the same name wins over the file. A server or a sch
 If a key is in neither place, the build stops with a line that names the missing key.
 
 > [!WARNING]
-> Never commit `.env`. [.gitignore](.gitignore) lists it, and `./main.py check` looks for the key values inside the year folder.
+> Never commit `.env`. [.gitignore](.gitignore) lists it, and `./main.py check` looks for the key values inside the built page.
 
 > [!TIP]
 > A build with `--source-reuse-downloads` does not ask Dropbox, so it needs no keys.
@@ -169,7 +173,7 @@ This is optional. The lines to add to `~/.bashrc` or `~/.zshrc` are in [completi
 
 The year needs a folder with a config file, for example [2026/report.toml](2026/report.toml). It holds the title, the intro, the About steps, the footer credit and the links. Where a text says `{year}`, the tool puts in the year of the folder.
 
-1. **Build.** We fetch the year, write `data.json` and `year.mp3`, and copy the page template into the year folder.
+1. **Build.** We fetch the year, write `data.json` and `year.mp3`, and copy the page template into `site/2026/`.
 
    ```bash
    ./main.py build --year 2026
@@ -203,19 +207,19 @@ The year needs a folder with a config file, for example [2026/report.toml](2026/
      ok      year.mp3               5 min 18 s
    page
      ok      page files             20 present, same as template/
-     ok      keys                   none inside the year folder
+     ok      keys                   none inside the built page
 
    12 ok, 1 look, 0 broken
    ```
 
-3. **Preview.** We serve the year folder on this Mac and open the address it prints. Ctrl-C stops it.
+3. **Preview.** We serve `site/` on this Mac, the same way Render does, and open the address it prints. Ctrl-C stops it.
 
    ```bash
    ./main.py preview --year 2026
    ```
 
    ```text
-   serving 2026/ at http://127.0.0.1:8000/  (Ctrl-C stops)
+   serving site/ at http://127.0.0.1:8000/2026/  (Ctrl-C stops)
    ```
 
 > [!NOTE]
@@ -274,7 +278,7 @@ The window, source and audio groups are independent and can be mixed. The full l
    ./main.py preview --year 2027
    ```
 
-5. **Publish.** We commit the `2027` folder and push it. This works once [Publish](#publish) is set up.
+5. **Publish.** We commit and push. Render publishes the new year, see [Publish](#publish).
 
 The same steps are in [docs/TOOL.md](docs/TOOL.md#next-year).
 
@@ -282,20 +286,29 @@ The same steps are in [docs/TOOL.md](docs/TOOL.md#next-year).
 
 ## Publish
 
-The hosting is not decided yet.
+**Render** serves the page as a **static site**. [render.yaml](render.yaml) describes it.
 
-What is decided:
+- Render publishes only the folder [site/](site/). The config, the READMEs, the working log and the downloads stay out.
+- Nothing is built on Render. We build on our machine and commit the result, so Render needs no Dropbox keys.
+- A push deploys only when it changes `site/` or [render.yaml](render.yaml).
+- The root of the site forwards to the newest year. Every year keeps its own address: `/2026/`, `/2027/`.
 
-- Each year is one folder with its own `index.html`, so a year is a self-contained page of plain files.
-- Any static host can serve it. No server code runs.
-- The page gets its own subdomain later.
+To publish a year:
+
+1. **Build and check.**
+
+   ```bash
+   ./main.py build --year 2027
+   ./main.py check --year 2027
+   ```
+
+2. **Commit and push.** Render deploys within a minute or two.
+
+3. **Look.** Open the address of the site and play the year once.
 
 What is still to do:
 
-- [ ] Pick the host. Render, where the player runs, is the first candidate.
-- [ ] Decide which folder the host publishes, so that only the page files go out.
-- [ ] Open the published address of `2026` and look at the page there.
-- [ ] Choose the subdomain and point it at the host.
+- [ ] Choose the subdomain and point it at the Render site.
 
 > [!WARNING]
 > The `downloads/` folders hold article text and audio. Git ignores them, so they never get pushed. Do not remove that rule from [.gitignore](.gitignore).

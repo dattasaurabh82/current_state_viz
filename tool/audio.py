@@ -111,8 +111,8 @@ def encode_mp3(wav_path, mp3_path):
         raise AudioError(f"ffmpeg failed: {last}")
 
 
-def build_year_audio(year_dir, days, seconds_per_day, slice_from_second, music_by_date):
-    """Write <year_dir>/year.mp3.
+def build_year_audio(out_dir, days, seconds_per_day, slice_from_second, music_by_date):
+    """Write <out_dir>/year.mp3.
 
     days is the list of day entries of data.json, in order. music_by_date maps a date to the
     path of its WAV; a day missing there, or whose file is not on disk, is silence of the
@@ -125,5 +125,5 @@ def build_year_audio(year_dir, days, seconds_per_day, slice_from_second, music_b
     with tempfile.TemporaryDirectory(prefix="current_state_viz_") as tmp:
         wav = Path(tmp) / "year.wav"
         slices, with_music, seconds = build_wav(wav, files, seconds_per_day, slice_from_second)
-        encode_mp3(wav, Path(year_dir) / "year.mp3")
+        encode_mp3(wav, Path(out_dir) / "year.mp3")
     return {"slices": slices, "with_music": with_music, "seconds": seconds}

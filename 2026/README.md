@@ -11,16 +11,15 @@ How a year is built is in the [main README](../README.md). This file only holds 
 ```text
 2026/
   report.toml     the texts of this year's page
-  index.html      the page, copied from template/ by the build
-  css/  js/       the page files, copied from template/ by the build
-  data.json       made by the build
-  year.mp3        made by the build
-  downloads/      the files from Dropbox, ignored by git
+  README.md       this file
   CONTEXT.md      the working log of how this year's page came about
+  downloads/      the files from Dropbox, ignored by git
 ```
 
+The built page is in [../site/2026/](../site/2026/). That folder is what Render publishes.
+
 > [!WARNING]
-> Do not edit `index.html`, `css/` or `js/` here. Edit [../template/](../template/) and build again, the build copies them over.
+> Do not edit the files in `site/2026/`. Edit [../template/](../template/) or [report.toml](report.toml) and build again, the build writes them over.
 
 ---
 

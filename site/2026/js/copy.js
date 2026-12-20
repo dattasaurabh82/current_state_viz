@@ -30,6 +30,7 @@ export const copy = {
   play: { track: "Position in the year" },
   mobile: { stripLabel: "Go to the day view" },
   noData: "no data",
+  rareDays: "Days outside the two main moods",
   to: "to",
   regionsCaption: "Headlines naming a country, by region",
   units: { minutes: "min", seconds: "s" },

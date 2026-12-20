@@ -34,7 +34,9 @@
 .print-legend-item { display: flex; align-items: center; gap: 8px; }
 .print-legend .dot { width: 12px; height: 12px; }
 
-.print-rare { display: flex; flex-wrap: wrap; gap: 24px 36px; margin-top: 32px; }
+.print-rare-block { margin-top: 32px; }
+.print-rare-title { color: var(--color-muted); font-size: 10px; line-height: 12px; margin-bottom: 10px; }
+.print-rare { display: flex; flex-wrap: wrap; gap: 24px 36px; }
 .print-rare-day { width: 250px; }
 .print-rare-date { font-size: 14px; line-height: 17px; margin-bottom: 4px; }
 .print-rare-mood { font-size: 10px; line-height: 12px; color: var(--mood-rare); margin-bottom: 6px; }

@@ -1,0 +1,15 @@
+# Render: one static site that serves the folder site/.
+# Nothing is built on Render. The build runs on our machine, the built files are in the repo.
+services:
+  - type: web
+    runtime: static
+    name: current-state-viz
+    branch: main
+    buildCommand: "true"
+    staticPublishPath: ./site
+    autoDeployTrigger: commit
+    # Only a change of the page or of this file starts a deploy.
+    buildFilter:
+      paths:
+        - site/**
+        - render.yaml

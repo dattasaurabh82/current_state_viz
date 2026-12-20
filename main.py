@@ -17,6 +17,7 @@ from tool import audio, check, config, derive, fetch, regions, words
 
 ROOT = Path(__file__).resolve().parent
 TEMPLATE = ROOT / "template"
+SITE = ROOT / "site"
 
 
 class Broken(Exception):
@@ -95,7 +96,7 @@ def num(x):
 
 
 def copy_template(year_dir):
-    """Copy the page template into the year folder. Returns the number of files, or None."""
+    """Copy the page template into the page folder of the year. Returns the number of files, or None."""
     if not TEMPLATE.is_dir():
         return None
     n = 0
@@ -106,6 +107,30 @@ def copy_template(year_dir):
             dst.write_bytes(src.read_bytes())
             n += 1
     return n
+
+
+def write_site_index():
+    """Write site/index.html, which forwards to the newest year that has a page. Returns that year, or None."""
+    years = sorted(p.name for p in SITE.iterdir() if p.is_dir() and p.name.isdigit() and (p / "index.html").is_file())
+    if not years:
+        return None
+    newest = years[-1]
+    try:
+        title = json.loads((SITE / newest / "data.json").read_text(encoding="utf-8"))["texts"]["title"]
+    except (OSError, ValueError, KeyError):
+        title = newest
+    title = str(title).replace("&", "&amp;").replace("<", "&lt;")
+    (SITE / "index.html").write_text(
+        "<!doctype html>\n"
+        '<html lang="en">\n'
+        '<meta charset="utf-8">\n'
+        f"<title>{title}</title>\n"
+        f'<meta http-equiv="refresh" content="0; url=./{newest}/">\n'
+        f'<a href="./{newest}/">{title}</a>\n'
+        "</html>\n",
+        encoding="utf-8",
+    )
+    return newest
 
 
 def build(args):
@@ -120,6 +145,9 @@ def build(args):
         raise Broken(str(e))
     if args.audio_skip and (args.audio_seconds_per_day is not None or args.audio_slice_from_second is not None):
         raise Broken("--audio-skip cannot be combined with --audio-seconds-per-day or --audio-slice-from-second")
+    # The year folder holds the config and the downloads. The page goes into site/<year>/, the folder that gets published.
+    out_dir = SITE / str(year)
+    out_dir.mkdir(parents=True, exist_ok=True)
     seconds_per_day = 1.0 if args.audio_seconds_per_day is None else args.audio_seconds_per_day
     slice_from_second = 10 if args.audio_slice_from_second is None else args.audio_slice_from_second
 
@@ -198,7 +226,7 @@ def build(args):
             missing = sorted(d for d, p in paths.items() if not p.is_file())
             for d in sorted(wanted - set(by_day)) + missing:
                 say("look", "music file missing", f"{d}, counted as a day without music")
-            result = audio.build_year_audio(year_dir, data["days"], seconds_per_day, slice_from_second, paths)
+            result = audio.build_year_audio(out_dir, data["days"], seconds_per_day, slice_from_second, paths)
         except (audio.AudioError, fetch.FetchError) as e:
             raise Broken(str(e))
         data["meta"]["has_audio"] = True
@@ -206,14 +234,17 @@ def build(args):
         say("ok", "year.mp3", fmt_duration(result["seconds"]))
 
     print("page")
-    copied = copy_template(year_dir)
+    copied = copy_template(out_dir)
     if copied is None:
-        say("look", "template", "not built yet, nothing copied")
+        say("look", "template", "folder template/ is missing, nothing copied")
     else:
-        say("ok", "template copied", f"{year}/ ({copied} files)")
+        say("ok", "template copied", f"site/{year}/ ({copied} files)")
     data["texts"] = config.texts_of(cfg, year)
-    (year_dir / "data.json").write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    say("ok", "data.json", "written")
+    (out_dir / "data.json").write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    say("ok", "data.json", f"written to site/{year}/")
+    newest = write_site_index()
+    if newest:
+        say("ok", "site/index.html", f"forwards to {newest}/")
 
     took = int(round(time.time() - start))
     print(f"\ndone in {fmt_duration(took)}")
@@ -222,24 +253,26 @@ def build(args):
 
 
 def run_check(args):
-    year_dir = ROOT / str(args.year)
+    out_dir = SITE / str(args.year)
+    if not out_dir.is_dir():
+        raise Broken(f"folder site/{args.year}/ is missing, build the year first")
     try:
-        return check.run_check(year_dir)
+        return check.run_check(out_dir)
     except NotImplementedError:
         print("  look    check not built yet")
         return 1
 
 
 def preview(args):
-    year_dir = ROOT / str(args.year)
-    if not year_dir.is_dir():
-        raise Broken(f"folder {args.year}/ is missing, build it first")
-    handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(year_dir))
+    if not (SITE / str(args.year) / "index.html").is_file():
+        raise Broken(f"folder site/{args.year}/ is missing, build the year first")
+    # The whole site/ folder is served, as the host does it, so the address is the same as when published.
+    handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(SITE))
     try:
         server = http.server.ThreadingHTTPServer(("127.0.0.1", args.preview_port), handler)
     except OSError:
         raise Broken(f"port {args.preview_port} is busy, pick another with --preview-port")
-    print(f"serving {year_dir.name}/ at http://127.0.0.1:{args.preview_port}/  (Ctrl-C stops)")
+    print(f"serving site/ at http://127.0.0.1:{args.preview_port}/{args.year}/  (Ctrl-C stops)")
     try:
         server.serve_forever()
     except KeyboardInterrupt:

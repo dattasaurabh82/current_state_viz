@@ -1,6 +1,6 @@
 # Tool: making a year
 
-The tool turns one year of current_state into a folder of plain files that any static host can serve. It runs on the Mac, by hand, once or a few times a year. What it has to produce is defined in [SPEC.md](SPEC.md) and [../schema/data.schema.json](../schema/data.schema.json).
+The tool turns one year of current_state into a folder of plain files, `site/<year>/`, that Render serves as a static site. It runs on the Mac, by hand, once or a few times a year. What it has to produce is defined in [SPEC.md](SPEC.md) and [../schema/data.schema.json](../schema/data.schema.json).
 
 ---
 
@@ -29,9 +29,9 @@ Three commands. Each takes the year.
 
 `uv run main.py build --year 2026` is the same command. The first line of [main.py](../main.py) lets uv run it directly.
 
-1. **build** fetches the year, writes `data.json` and `year.mp3`, and copies the page template into the year folder.
+1. **build** fetches the year, writes `data.json` and `year.mp3`, and copies the page template into `site/<year>/`. It also writes `site/index.html`, which forwards to the newest year.
 2. **check** reads the built folder and tests it against the schema and the counting rules. It changes nothing.
-3. **preview** serves the year folder on this Mac so we can look at it before pushing.
+3. **preview** serves `site/` on this Mac, as Render does, so we can look at it before pushing.
 
 ---
 
@@ -122,8 +122,9 @@ audio
   ok      slices                 318 x 1 s, 258 with music
   ok      year.mp3               5 min 18 s
 page
-  ok      template copied        2026/ (20 files)
-  ok      data.json              written
+  ok      template copied        site/2026/ (20 files)
+  ok      data.json              written to site/2026/
+  ok      site/index.html        forwards to 2026/
 
 done in 4 s
 next: ./main.py check --year 2026
@@ -143,7 +144,7 @@ State words: `ok` is right, `look` works but deserves a look, `broken` stops the
 - `totals.headlines` equals the number of headlines in `days`.
 - `year.mp3` exists and its length is the number of days times `seconds_per_day`, within one second.
 - The page files from the template are all present and the same as in `template/`. If one differs, the line says `look` and names it: build again.
-- No file in the year folder contains a key or a token.
+- No file in `site/<year>/` contains a key or a token.
 
 ---
 
@@ -153,6 +154,6 @@ State words: `ok` is right, `look` works but deserves a look, `broken` stops the
 2. **Build.** `./main.py build --year 2027`
 3. **Check.** `./main.py check --year 2027`
 4. **Look.** `./main.py preview --year 2027`
-5. **Publish.** Commit the `2027` folder and push. The host is not picked yet, see [Publish](../README.md#publish).
+5. **Publish.** Commit and push. Render publishes `site/`, see [Publish](../README.md#publish).
 
 Tab completion for bash and zsh ships in [../completions/](../completions/README.md). It completes the commands, their own arguments and the year folders.

@@ -15,7 +15,7 @@ flowchart LR
   B --> D["year.mp3"]
   C --> E["page<br/>index.html"]
   D --> E
-  E --> F["static host"]
+  E --> F["Render<br/>static site"]
 ```
 
 The **tool** is described in [TOOL.md](TOOL.md). The **page** is a static template in `template/`. It reads one file, `data.json`, and never talks to Dropbox or to the player's API.
@@ -226,7 +226,7 @@ Other details: one 2 px black rule under the header, no boxes, no shadows, squar
 
 ## Export
 
-"Export" opens the browser's print dialog. A print stylesheet lays the page out as `10 export A3`: header, the year, the mood line, the rare days with their sentences, the credit and the player address. Filters, play row, day view and About are not printed.
+"Export" opens the browser's print dialog. A print stylesheet lays the page out as `10 export A3`: header, the year, the mood line, the days of the rare moods with their sentences under the label "Days outside the two main moods", the credit and the player address. Filters, play row, day view and About are not printed.
 
 ---
 

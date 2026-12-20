@@ -333,7 +333,7 @@ def run_check(year_dir):
         if hits:
             rep.say("broken", "keys", "a Dropbox key is inside " + _shown(hits))
         else:
-            rep.say("ok", "keys", "none inside the year folder")
+            rep.say("ok", "keys", "none inside the built page")
         if len(found) < len(keys.NAMES):
             rep.say("look", "keys read", f"only {len(found)} of {len(keys.NAMES)} could be read")
 
