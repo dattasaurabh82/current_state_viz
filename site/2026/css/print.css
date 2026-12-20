@@ -7,7 +7,7 @@
 
 .page { max-width: none; min-height: 296mm; padding: 16mm; display: flex; flex-direction: column; }
 
-.play-row, .mobile-nav, .filters, .caption, .day-view, .tooltip, .about, .strip, .site-footer,
+.play-row, .mobile-nav, .filters, .caption, .day-view, .tooltip, .strip, .site-footer,
 .header-actions, .load-error { display: none !important; }
 
 .masthead { padding-bottom: 56px; }

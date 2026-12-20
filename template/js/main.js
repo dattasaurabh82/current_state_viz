@@ -1,5 +1,4 @@
 import { copy } from "./copy.js";
-import { mountAbout } from "./views/about.js";
 import { mountDay } from "./views/day.js";
 import { mountFilters } from "./views/filters.js";
 import { mountFooter } from "./views/footer.js";
@@ -40,9 +39,8 @@ async function main() {
   document.title = data.texts.title;
   const state = createState(parseAddress(location.search, data), data.meta.last_day);
 
-  const about = mountAbout($("about"), data);
   const onExport = () => window.print();
-  mountHeader($("header"), data, { onAbout: about.open, onExport });
+  mountHeader($("header"), data, { onExport });
   mountFooter($("footer"), data);
   mountPrint($("print"), data);
 
@@ -66,7 +64,7 @@ async function main() {
     mountFilters($("filters"), data, state),
     year,
     mountDay($("day"), data),
-    mountMobileNav($("mobile-nav"), { panel: $("filters"), onAbout: about.open, onExport }),
+    mountMobileNav($("mobile-nav"), { panel: $("filters"), onExport }),
     mountStrip($("strip"), data, { target: $("day") }),
   ];
   const update = (sel) => views.forEach((v) => v.update(sel));

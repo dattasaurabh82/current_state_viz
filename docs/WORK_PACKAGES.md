@@ -13,7 +13,7 @@ Roles: the **lead** writes the spec, reviews and does the visual checks. A **bui
 | 4 | Year audio with ffmpeg | `year.mp3` | Length equals days times seconds per day | builder |
 | 5 | The `check` command | Pass or fail per line | It fails on three broken fixtures | builder |
 | 6 | Page: structure, variables, year, day view, footer | `template/` renders `data.json` | Side by side with frames `1 default` and `3 day open` | builder, lead |
-| 7 | Page: hover, click, filters, address, About | The states of the spec | Run through frames 2, 4, 5, 6, 8 | builder, lead |
+| 7 | Page: hover, click, filters, address | The states of the spec | Run through frames 2, 4, 5, 6 | builder, lead |
 | 8 | Page: play row, keyboard, mobile | Audio follows the days | Frames 7 and 9. Keyboard only run | builder, lead |
 | 9 | Print stylesheet | One A3 page | A PDF next to frame `10 export A3` | builder, lead |
 | 10 | README runbook, completions for bash and zsh | Docs | A dry run of the "Next year" steps | helper |

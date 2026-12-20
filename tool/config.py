@@ -1,14 +1,18 @@
 """Reads the year's config file, <year>/report.toml."""
 
+import re
 import tomllib
 from pathlib import Path
 
 REQUIRED = {
     "page": ["title", "intro", "place"],
-    "about": ["steps"],
     "footer": ["credit"],
     "links": ["player", "player_label", "project", "project_label"],
 }
+
+
+# [text](key) in the intro. The key names an entry of [links].
+LINK = re.compile(r"\[([^\[\]]*)\]\(([^()]*)\)")
 
 
 class ConfigError(Exception):
@@ -26,6 +30,9 @@ def load_config(year_dir):
         for key in keys:
             if key not in cfg.get(section, {}):
                 raise ConfigError(f"report.toml has no [{section}] {key}")
+    for match in LINK.finditer(cfg["page"]["intro"]):
+        if match.group(2) not in cfg["links"]:
+            raise ConfigError(f'report.toml: intro links to "{match.group(2)}", which is not in [links]')
     return cfg
 
 
@@ -36,11 +43,22 @@ def texts_of(cfg, year):
     def fill(text):
         return str(text).replace("{year}", str(year))
 
+    intro = fill(cfg["page"]["intro"])
+    parts = []
+    last = 0
+    for match in LINK.finditer(intro):
+        if match.start() > last:
+            parts.append({"text": intro[last:match.start()]})
+        parts.append({"text": match.group(1), "url": links[match.group(2)]})
+        last = match.end()
+    if last < len(intro):
+        parts.append({"text": intro[last:]})
+
     return {
         "title": fill(cfg["page"]["title"]),
-        "intro": fill(cfg["page"]["intro"]),
+        "intro": "".join(p["text"] for p in parts),
+        "intro_parts": parts,
         "place": fill(cfg["page"]["place"]),
-        "about_steps": [fill(step) for step in cfg["about"]["steps"]],
         "footer_credit": fill(cfg["footer"]["credit"]),
         "links": {
             "player": {"label": fill(links["player_label"]), "url": links["player"]},

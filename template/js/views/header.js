@@ -1,8 +1,16 @@
 import { copy } from "../copy.js";
 import { h } from "../dom.js";
 import { dateDots, number } from "../format.js";
+import { webUrl } from "../logic.js";
 
-export function mountHeader(root, data, { onAbout, onExport }) {
+// A part with a web address becomes a link, any other part is text.
+function introPart(part) {
+  const url = webUrl(part.url);
+  if (!url) return part.text;
+  return h("a", { href: url, target: "_blank", rel: "noopener", text: part.text });
+}
+
+export function mountHeader(root, data, { onExport }) {
   const { texts, meta, totals } = data;
   const window_ = `${texts.place}, ${dateDots(meta.first_day)} ${copy.to} ${dateDots(meta.last_day)}`;
   const figures = [
@@ -14,7 +22,7 @@ export function mountHeader(root, data, { onAbout, onExport }) {
   root.append(
     h("div", { class: "masthead-text" },
       h("h1", { text: texts.title }),
-      h("p", { class: "intro", text: texts.intro }),
+      h("p", { class: "intro" }, texts.intro_parts.map(introPart)),
       h("p", { class: "window", text: window_ })),
     h("div", { class: "masthead-side" },
       h("ul", { class: "numbers" },
@@ -23,6 +31,5 @@ export function mountHeader(root, data, { onAbout, onExport }) {
             h("div", { class: "number", text: number(value) }),
             h("div", { class: "number-label", text: label })))),
       h("div", { class: "header-actions" },
-        h("button", { type: "button", class: "action", id: "about-button", text: copy.actions.about, onclick: onAbout }),
         h("button", { type: "button", class: "action", id: "export-button", text: copy.actions.export, onclick: onExport }))));
 }

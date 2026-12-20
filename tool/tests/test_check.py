@@ -29,8 +29,8 @@ def good_data():
         "months": [{"month": "2026-03", "words": ["one", "two"]}],
         "days": days,
         "texts": {
-            "title": "current state: 2026", "intro": "Intro.", "place": "Berlin, daily",
-            "about_steps": ["One."], "footer_credit": "Credit.",
+            "title": "current state: 2026", "intro": "Intro.", "intro_parts": [{"text": "Intro."}], "place": "Berlin, daily",
+            "footer_credit": "Credit.",
             "links": {"player": {"label": "Player", "url": "https://p.example"},
                       "project": {"label": "Project", "url": "https://q.example"}},
         },

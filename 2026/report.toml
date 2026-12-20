@@ -2,20 +2,11 @@
 # {year} in a text becomes the year of the folder, so nothing here names a year.
 # Dates and numbers in the page copy are filled from the data, not from here.
 
-# Header.
+# Header. In the intro, [text](key) makes a link, the key is a name in [links] below.
 [page]
 title = "current state: {year}"
-intro = "A slow archive. Every day a system in Berlin reads the news, feels the weight of it, and makes a piece of music."
+intro = "A slow archive. Every day [a system in Berlin](project) reads the news, feels the weight of it, and makes a piece of [music](player)."
 place = "Berlin, daily"
-
-# About dialog: four steps on how the system works.
-[about]
-steps = [
-  "Every night at 03:00 the system queries NewsAPI for \"news\" in German, English, Spanish and French.",
-  "It keeps the 5 newest articles per language: 20 headlines.",
-  "Llama 3 reads them, writes one sentence and scores the mood.",
-  "MusicGen generates 30 seconds of music from that.",
-]
 
 # Footer: credit line and the two links.
 [footer]

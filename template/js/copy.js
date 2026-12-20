@@ -13,12 +13,10 @@ export const copy = {
     headlines: "Headlines",
   },
   actions: {
-    about: "About",
     export: "Export",
     play: "Play",
     pause: "Pause",
     openInPlayer: "Open in player",
-    close: "Close",
     more: "more",
     fewer: "fewer",
   },

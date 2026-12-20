@@ -93,8 +93,12 @@ The full contract is [../schema/data.schema.json](../schema/data.schema.json). T
   "texts": {
     "title": "current state: 2026",
     "intro": "A slow archive. ...",
+    "intro_parts": [
+      {"text": "A slow archive. Every day "},
+      {"text": "a system in Berlin", "url": "https://..."},
+      {"text": " reads the news ..."}
+    ],
     "place": "Berlin, daily",
-    "about_steps": ["Every night at 03:00 ...", "..."],
     "footer_credit": "Saurabh Datta, Berlin, ...",
     "links": {
       "player": {"label": "current_state player", "url": "https://..."},
@@ -128,14 +132,13 @@ Nothing on the page is typed in by hand. Every number, list and label comes from
 
 | View | Shows | Reads |
 |---|---|---|
-| Header | Title, intro, window, four numbers, About, Export | `meta`, `totals`, config |
+| Header | Title, intro, window, four numbers, Export | `meta`, `totals`, config |
 | Play row | Play or Pause, progress, length or current day | `meta`, `days[].audio_start` |
 | Mood | The moods with their day counts, plus "no data" | `moods`, `totals` |
 | Regions | Seven tiles with the headline count, darker means more | `regions` |
 | Themes | The eleven themes with the most days, as bars, then "N more" | `themes` |
 | Year | Months as rows, days 1 to 31 as columns, one dot per day, month words at the row end | `days`, `months` |
 | Day | Date, mood, sentence, themes, "Open in player", headlines by language | one entry of `days` |
-| About | Four steps on how the system works | config |
 | Footer | Credit line, link to the player, link to the project page | config |
 
 ---
@@ -151,8 +154,7 @@ Nothing on the page is typed in by hand. Every number, list and label comes from
 | Region selected | `5 region selected` | Days without the region fade. The theme counts are those of the remaining days. |
 | Region and theme | `6 region and theme` | Both conditions apply. A day must meet both. |
 | Playing | `7 playing the year` | Days after the playing day fade. The day view follows the audio. |
-| About | `8 about` | A dialog over the page. |
-| Mobile | `9 mobile` | Below 900 px. Days as rows, months as columns. Mood, Regions and Themes are tabs for one panel under the play row, Mood is open on load. About and Export sit in the same row of text buttons. A strip fixed to the bottom shows the open day while the day view is out of sight, a tap on it scrolls to the day view. No tooltip on touch devices. |
+| Mobile | `9 mobile` | Below 900 px. Days as rows, months as columns. Mood, Regions and Themes are tabs for one panel under the play row, Mood is open on load. Export sits in the same row of text buttons. A strip fixed to the bottom shows the open day while the day view is out of sight, a tap on it scrolls to the day view. No tooltip on touch devices. |
 | Export | `10 export A3` | The print layout. |
 
 Rules for the interactions:
@@ -163,7 +165,7 @@ Rules for the interactions:
 4. **Clicking a day while the year plays** moves the audio to that day. Clicking or dragging on the progress track seeks too, playing or paused, and the left and right arrow keys on the track move one day.
 5. **The address carries the open day,** so a day can be shared as a link.
 6. **"Open in player"** links to the player with `?date=YYYY-MM-DD`.
-7. **Keyboard.** Each day is a button and the year is one tab stop, the open day. Left and right move to the previous and next day, across month ends. Up and down move to the same day number in the previous and next month, or the nearest day that exists. Home and End go to the first and last day of the month. Below 900 px the calendar is turned, so up and down move between days and left and right between months. Enter opens the day, Space plays or pauses, Escape closes the dialog. The tooltip follows the focus.
+7. **Keyboard.** Each day is a button and the year is one tab stop, the open day. Left and right move to the previous and next day, across month ends. Up and down move to the same day number in the previous and next month, or the nearest day that exists. Home and End go to the first and last day of the month. Below 900 px the calendar is turned, so up and down move between days and left and right between months. Enter opens the day, Space plays or pauses. The tooltip follows the focus.
 
 ---
 
@@ -172,23 +174,21 @@ Rules for the interactions:
 | Key | Text |
 |---|---|
 | Title | current state: 2026. The config holds `current state: {year}`, the tool fills in the year of the folder |
-| Intro | A slow archive. Every day a system in Berlin reads the news, feels the weight of it, and makes a piece of music. |
+| Intro | A slow archive. Every day a system in Berlin reads the news, feels the weight of it, and makes a piece of music. The phrase "a system in Berlin" links to the project page, "music" links to the player |
 | Window | Berlin, daily, 06.02.2026 to 17.12.2026 |
 | Number labels | days, days with no data, headlines, minutes of music |
-| Actions | About, Export, Play 2026, Pause, Open in player, Close |
+| Actions | Export, Play 2026, Pause, Open in player |
 | Section labels | Mood, Regions, Themes, Headlines |
 | Regions caption | Headlines naming a country, by region |
 | Year caption | All days |
 | Empty day | no data |
 | Languages | German, English, Spanish, French |
-| About, step 1 | Every night at 03:00 the system queries NewsAPI for "news" in German, English, Spanish and French. |
-| About, step 2 | It keeps the 5 newest articles per language: 20 headlines. |
-| About, step 3 | Llama 3 reads them, writes one sentence and scores the mood. |
-| About, step 4 | MusicGen generates 30 seconds of music from that. |
 | Footer credit | Saurabh Datta, Berlin, © 2026. All rights reserved. The year is filled in the same way |
 | Footer links | current_state player, About the project |
 
-Title, intro, place, About steps, footer and links come from the year's config file and are written into `data.json` under `texts`, so the page reads one file. Dates and numbers in the copy are filled from the data.
+In the intro, `[text](key)` makes a link, and the key names an entry of `[links]` in the config file. A key that is not there is an error. The tool writes the intro as plain text under `intro` and as a list of parts under `intro_parts`, each with `text` and, for a link, `url`.
+
+Title, intro, place, footer and links come from the year's config file and are written into `data.json` under `texts`, so the page reads one file. Dates and numbers in the copy are filled from the data.
 
 ---
 
@@ -226,7 +226,7 @@ Other details: one 2 px black rule under the header, no boxes, no shadows, squar
 
 ## Export
 
-"Export" opens the browser's print dialog. A print stylesheet lays the page out as `10 export A3`: header, the year, the mood line, the days of the rare moods with their sentences under the label "Days outside the two main moods", the credit and the player address. Filters, play row, day view and About are not printed.
+"Export" opens the browser's print dialog. A print stylesheet lays the page out as `10 export A3`: header, the year, the mood line, the days of the rare moods with their sentences under the label "Days outside the two main moods", the credit and the player address. Filters, play row and day view are not printed. Links in the intro print as plain underlined text.
 
 ---
 

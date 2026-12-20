@@ -1,4 +1,4 @@
-// Below 900 px: Mood, Regions and Themes become tabs for one panel, next to About and Export.
+// Below 900 px: Mood, Regions and Themes become tabs for one panel, next to Export.
 // The panel is the filters column itself. CSS shows the one group named in data-open.
 import { copy } from "../copy.js";
 import { h } from "../dom.js";
@@ -9,7 +9,7 @@ const GROUPS = [
   { id: "themes", key: "theme", label: copy.sections.themes },
 ];
 
-export function mountMobileNav(root, { panel, onAbout, onExport }) {
+export function mountMobileNav(root, { panel, onExport }) {
   let open = GROUPS[0].id;
 
   const tabs = GROUPS.map((g) =>
@@ -23,7 +23,6 @@ export function mountMobileNav(root, { panel, onAbout, onExport }) {
     }));
   root.append(
     ...tabs,
-    h("button", { type: "button", class: "action", id: "mobile-about", text: copy.actions.about, onclick: onAbout }),
     h("button", { type: "button", class: "action", id: "mobile-export", text: copy.actions.export, onclick: onExport }));
 
   function paint() {

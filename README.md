@@ -1,10 +1,16 @@
 # current_state_viz
 
-<p align="center">
-  <a href="https://docs.astral.sh/uv/"><img alt="run with uv" src="https://img.shields.io/badge/run_with-uv-5b3df5"></a>
-  <img alt="Python standard library only" src="https://img.shields.io/badge/python-standard_library_only-3776ab">
-  <img alt="static page, no build step" src="https://img.shields.io/badge/page-static%2C_no_build_step-2ea44f">
-</p>
+<div align="center">
+
+[![Live](https://img.shields.io/badge/live-current--state--viz.onrender.com-4a9a6a?style=for-the-badge&logo=render&logoColor=white)](https://current-state-viz.onrender.com)
+[![Python](https://img.shields.io/badge/python-3.11+_standard_library-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![JavaScript](https://img.shields.io/badge/page-plain_JS,_no_build_step-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](template/)
+[![ffmpeg](https://img.shields.io/badge/audio-ffmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)](https://ffmpeg.org/)
+[![Render](https://img.shields.io/badge/deployed-Render_static_site-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://render.com)
+[![Dropbox](https://img.shields.io/badge/source-Dropbox-0061FF?style=for-the-badge&logo=dropbox&logoColor=white)](https://www.dropbox.com/)
+[![uv](https://img.shields.io/badge/package_manager-uv-DE5FE9?style=for-the-badge)](https://docs.astral.sh/uv/)
+
+</div>
 
 ![The current_state year page for 2026](docs/assets/page.png)
 
@@ -171,7 +177,7 @@ This is optional. The lines to add to `~/.bashrc` or `~/.zshrc` are in [completi
 
 ## Make a year
 
-The year needs a folder with a config file, for example [2026/report.toml](2026/report.toml). It holds the title, the intro, the About steps, the footer credit and the links. Where a text says `{year}`, the tool puts in the year of the folder.
+The year needs a folder with a config file, for example [2026/report.toml](2026/report.toml). It holds the title, the intro, the footer credit and the links. Where a text says `{year}`, the tool puts in the year of the folder. In the intro, `[text](player)` or `[text](project)` turns the text into a link to that entry of `[links]`.
 
 1. **Build.** We fetch the year, write `data.json` and `year.mp3`, and copy the page template into `site/2026/`.
 
@@ -305,10 +311,6 @@ To publish a year:
 2. **Commit and push.** Render deploys within a minute or two.
 
 3. **Look.** Open the address of the site and play the year once.
-
-What is still to do:
-
-- [ ] Choose the subdomain and point it at the Render site.
 
 > [!WARNING]
 > The `downloads/` folders hold article text and audio. Git ignores them, so they never get pushed. Do not remove that rule from [.gitignore](.gitignore).

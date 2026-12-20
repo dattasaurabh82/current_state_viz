@@ -99,6 +99,14 @@ def copy_template(year_dir):
     """Copy the page template into the page folder of the year. Returns the number of files, or None."""
     if not TEMPLATE.is_dir():
         return None
+    # A file the template no longer has would stay online, so it goes. The tool's own outputs stay.
+    keep = {src.relative_to(TEMPLATE) for src in TEMPLATE.rglob("*") if src.is_file()} | {Path("data.json"), Path("year.mp3")}
+    for old in sorted(year_dir.rglob("*"), reverse=True):
+        rel = old.relative_to(year_dir)
+        if old.is_file() and rel not in keep:
+            old.unlink()
+        elif old.is_dir() and not any(old.iterdir()):
+            old.rmdir()
     n = 0
     for src in sorted(TEMPLATE.rglob("*")):
         if src.is_file():

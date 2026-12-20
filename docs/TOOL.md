@@ -9,7 +9,7 @@ The tool turns one year of current_state into a folder of plain files, `site/<ye
 - **Python** through uv, standard library only.
 - **ffmpeg** on the path, for the year audio.
 - **Dropbox keys** in the file `.env` in the repo folder, read at run time and never printed. Git ignores the file.
-- **The year's config file**, `<year>/report.toml`: title, intro, About steps, footer credit, links.
+- **The year's config file**, `<year>/report.toml`: title, intro, footer credit, links. In the intro, `[text](key)` makes a link, the key names an entry of `[links]`.
 
 The file holds three lines: `DROPBOX_CLIENT_ID`, `DROPBOX_CLIENT_SECRET` and `DROPBOX_REFRESH_TOKEN`, the same names as in the player. [../.env.example](../.env.example) is the empty form. An environment variable with the same name wins over the file.
 

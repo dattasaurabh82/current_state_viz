@@ -298,10 +298,21 @@ Done the same evening:
 - Live at `https://current-state-viz.onrender.com`. The root forwards to `/2026/`. Page, `data.json` and `year.mp3` answer 200, the audio answers range requests (206), so seeking works. `README.md`, `render.yaml`, `.env.example` and `2026/CONTEXT.md` answer 404, they are not published.
 - The player `current_state_browser` already deploys on every commit (Auto-Deploy: On Commit).
 
+## About removed, intro links, favicons `2026-12-20`, twelfth round
+
+- **Render.** He renamed the project to `current_state` and moved the player and the viz into it. Nothing else to set: the viz deploys on a push that changes `site/`, the player on every commit.
+- **No subdomain.** Like the player, the page stays on its `onrender.com` address. Off the list until he brings it back.
+- **About is gone**, with its dialog, its config section and `about_steps` in the data. The footer already links to the player and the project page.
+- **Intro links.** "a system in Berlin" goes to the project page, "music" to the player. The config writes them as `[text](project)` and `[text](player)`. The data carries `texts.intro` as plain text and `texts.intro_parts` for the page.
+- **Stale page files.** The build now deletes files in `site/<year>/` that the template no longer has, so a removed file does not stay online.
+- **Badges** in the root README, in the style of the player's README.
+- **Favicons**, for review in Figma on the page `current_state_favicons`. Isometric, drawn from scratch, colours bound to the page variables. The player: the device (cabinet with woofer, white collar, dark head with grille and the blue light). The viz: a plate with days as dots. Each in light and dark, `full` (180 and up) and `small` (16 and 32, simplified, thicker lines). Sizes: 16, 32, apple 180, android 192, 512, maskable 512. Not in code until he approves.
+- **Final build** on `2026-12-31`, he sets an alarm for it.
+
 ## Open
 
-- [ ] The subdomain, pointed at the Render site.
+- [ ] His review of the favicons in Figma, then the favicon files in both repos.
 - [ ] Check the nightly zip of `2026-12-21` for `news_data.json`.
 - [ ] The 20 days with a news file and no result: show their headlines or not.
-- [ ] Figma frames: numbers and month words are from `2026-12-17`, update them after the final build.
-- [ ] Final build after `2026-12-31`, commit, push.
+- [ ] Figma frames of the page: the title, the intro links and the missing About are not drawn yet, the numbers are from `2026-12-17`.
+- [ ] Final build on `2026-12-31`, commit, push.
