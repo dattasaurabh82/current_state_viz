@@ -16,6 +16,18 @@ We run the tool by hand on the Mac, once or a few times a year. The result is a 
 
 ---
 
+<p align="left">
+  If you find this project in anyway insightful or useful, consider supporting its development <br><br>
+  <a href="https://github.com/sponsors/dattasaurabh82">
+    <img src="https://img.shields.io/badge/Sponsor-❤-ea4aaa?style=for-the-badge&logo=github" alt="Sponsor on GitHub">
+  </a>
+  <a href="https://buymeacoffee.com/dattasaurabh82">
+    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee">
+  </a>
+</p>
+
+---
+
 ## Contents
 
 - [current\_state\_viz](#current_state_viz)
