@@ -319,8 +319,9 @@ Done the same evening:
 
 Decided the same evening: the 20 days with a news file but no result stay as they are, "no data" without headlines and outside the headline count.
 
+Figma frames brought up to date the same evening: the new title, the two intro links underlined, About gone (frame `8 about` deleted), numbers, month words, mood and theme order and captions as of `2026-12-20`, days 18 to 20 Dec added, 20 Dec as the open day with its sentence and headlines, and the label "Days outside the two main moods" on the export frame.
+
 ## Open
 
 - [ ] Check the nightly zip of `2026-12-21` for `news_data.json`.
-- [ ] Figma frames of the page: the title, the intro links and the missing About are not drawn yet, the numbers are from `2026-12-17`.
 - [ ] Final build on `2026-12-31`, commit, push.
