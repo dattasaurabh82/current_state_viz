@@ -321,6 +321,8 @@ Decided the same evening: the 20 days with a news file but no result stay as the
 
 Figma frames brought up to date the same evening: the new title, the two intro links underlined, About gone (frame `8 about` deleted), numbers, month words, mood and theme order and captions as of `2026-12-20`, days 18 to 20 Dec added, 20 Dec as the open day with its sentence and headlines, and the label "Days outside the two main moods" on the export frame.
 
+In the Figma section "Visual directions", direction A carries a green frame and the reason it was chosen: white page and system type, so the days carry all the colour, two blues for the main moods, orange for the rare days, quiet enough to read the headlines, plain enough to print.
+
 ## Open
 
 - [ ] Check the nightly zip of `2026-12-21` for `news_data.json`.
