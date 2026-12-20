@@ -1,4 +1,4 @@
-<h1 align="center">current_state_viz</h1>
+# current_state_viz
 
 <p align="center">
   <a href="https://docs.astral.sh/uv/"><img alt="run with uv" src="https://img.shields.io/badge/run_with-uv-5b3df5"></a>
@@ -18,21 +18,22 @@ We run the tool by hand on the Mac, once or a few times a year. The result is a 
 
 ## Contents
 
-- [Contents](#contents)
-- [At a glance](#at-a-glance)
-- [How it fits together](#how-it-fits-together)
-- [What is in the folder](#what-is-in-the-folder)
-- [Set up once](#set-up-once)
-  - [Install uv](#install-uv)
-  - [Install ffmpeg](#install-ffmpeg)
-  - [Add the Dropbox keys](#add-the-dropbox-keys)
-  - [Switch on tab completion](#switch-on-tab-completion)
-- [Make a year](#make-a-year)
-- [All arguments](#all-arguments)
-- [Next year](#next-year)
-- [Publish](#publish)
-- [Tests](#tests)
-- [More to read](#more-to-read)
+- [current\_state\_viz](#current_state_viz)
+  - [Contents](#contents)
+  - [At a glance](#at-a-glance)
+  - [How it fits together](#how-it-fits-together)
+  - [What is in the folder](#what-is-in-the-folder)
+  - [Set up once](#set-up-once)
+    - [Install uv](#install-uv)
+    - [Install ffmpeg](#install-ffmpeg)
+    - [Add the Dropbox keys](#add-the-dropbox-keys)
+    - [Switch on tab completion](#switch-on-tab-completion)
+  - [Make a year](#make-a-year)
+  - [All arguments](#all-arguments)
+  - [Next year](#next-year)
+  - [Publish](#publish)
+  - [Tests](#tests)
+  - [More to read](#more-to-read)
 
 ---
 
