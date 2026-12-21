@@ -323,7 +323,12 @@ Figma frames brought up to date the same evening: the new title, the two intro l
 
 In the Figma section "Visual directions", direction A carries a green frame and the reason it was chosen: white page and system type, so the days carry all the colour, two blues for the main moods, orange for the rare days, quiet enough to read the headlines, plain enough to print.
 
+## Nightly zip checked `2026-12-21`
+
+- `generation_results_2026-12-21.zip` (written 03:00) holds `news_data.json` next to `pipeline_results.json`: four languages, 19 articles.
+- The player serves `2026-12-20`, whose zip also went through the changed backup, so the extra file does not disturb it.
+- `2026-12-21` is not on the player yet. That is by design: the player lists a day once its music file is in Dropbox too, and the music of a day is backed up the next night at 02:40. It will appear after the run of `2026-12-22`.
+
 ## Open
 
-- [ ] Check the nightly zip of `2026-12-21` for `news_data.json`.
 - [ ] Final build on `2026-12-31`, commit, push.
