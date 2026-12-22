@@ -33,6 +33,8 @@ The built page is in [../site/2026/](../site/2026/). That folder is what Render 
 
 4. **Two headlines have no title** (`2026-04-20`, `2026-04-22`). They are in the count, the page does not show them.
 
+5. **`2026-12-22` was made a day late.** The Pi had no Wi-Fi that night. On `2026-12-23` we fetched the news that run would have read and ran the pipeline dated 22 Dec. The headlines are the real input, the sentence and the music were made a day late. How it was done is in [CONTEXT.md](CONTEXT.md).
+
 > [!IMPORTANT]
 > Keep `downloads/news/`. Git ignores it, so it exists only on this Mac and on the Pi. Without it a build of 2026 has no headlines before `2026-12-21`.
 

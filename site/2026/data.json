@@ -2,21 +2,21 @@
   "meta": {
     "year": 2026,
     "first_day": "2026-02-06",
-    "last_day": "2026-12-21",
+    "last_day": "2026-12-22",
     "seconds_per_day": 1.0,
     "has_audio": true
   },
   "totals": {
-    "days": 261,
+    "days": 262,
     "days_no_data": 58,
-    "headlines": 5173,
+    "headlines": 5193,
     "minutes_of_music": 130
   },
   "moods": [
     {
       "id": "cautious_hope",
       "label": "cautious hope",
-      "days": 129,
+      "days": 130,
       "role": "light"
     },
     {
@@ -47,11 +47,11 @@
   "themes": [
     {
       "id": "politics",
-      "days": 238
+      "days": 239
     },
     {
       "id": "economy",
-      "days": 159
+      "days": 160
     },
     {
       "id": "technology",
@@ -75,7 +75,7 @@
     },
     {
       "id": "crime",
-      "days": 32
+      "days": 33
     },
     {
       "id": "science",
@@ -180,40 +180,40 @@
       "label": "North America",
       "column": 0,
       "row": 0,
-      "headlines": 332,
-      "days": 175
+      "headlines": 335,
+      "days": 176
     },
     {
       "id": "europe",
       "label": "Europe",
       "column": 1,
       "row": 0,
-      "headlines": 210,
-      "days": 124
+      "headlines": 211,
+      "days": 125
     },
     {
       "id": "asia",
       "label": "Asia",
       "column": 2,
       "row": 0,
-      "headlines": 106,
-      "days": 76
+      "headlines": 107,
+      "days": 77
     },
     {
       "id": "latin_america",
       "label": "Latin America",
       "column": 0,
       "row": 1,
-      "headlines": 144,
-      "days": 101
+      "headlines": 146,
+      "days": 102
     },
     {
       "id": "middle_east_north_africa",
       "label": "Middle East and North Africa",
       "column": 1,
       "row": 1,
-      "headlines": 379,
-      "days": 158
+      "headlines": 380,
+      "days": 159
     },
     {
       "id": "oceania",
@@ -317,8 +317,8 @@
       "month": "2026-12",
       "words": [
         "France",
-        "Texas",
-        "Nvidia"
+        "Eisenkot",
+        "Texas"
       ]
     }
   ],
@@ -36993,6 +36993,147 @@
           "source": "Diariobitcoin.com",
           "title": "LEAP imprime en 3D un motor de cohete como una sola pieza metálica",
           "url": "https://www.diariobitcoin.com/tecnologia/leap-imprime-en-3d-un-motor-de-cohete-como-una-sola-pieza-metalica/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "mood": "cautious_hope",
+      "sentence": "A day of mixed news with tragic events and economic concerns, but also some positive developments.",
+      "themes": [
+        "politics",
+        "economy",
+        "crime"
+      ],
+      "regions": [
+        "asia",
+        "europe",
+        "latin_america",
+        "middle_east_north_africa",
+        "north_america"
+      ],
+      "has_music": true,
+      "audio_start": 319.0,
+      "headlines": [
+        {
+          "lang": "en",
+          "source": "Pypi.org",
+          "title": "ghostrelay added to PyPI",
+          "url": "https://pypi.org/project/ghostrelay/"
+        },
+        {
+          "lang": "en",
+          "source": "Ey.com",
+          "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+        },
+        {
+          "lang": "en",
+          "source": "New York Post",
+          "title": "Rookie CHP officer killed in horrific freeway hit-and-run",
+          "url": "https://nypost.com/2026/12/20/us-news/rookie-chp-officer-killed-in-horrific-freeway-hit-and-run/"
+        },
+        {
+          "lang": "en",
+          "source": "The Detroit News",
+          "title": "What's that green thing sticking out of Brian Branch's helmet?",
+          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/20/green-thing-detroit-lions-brian-branch-helmet/93326835007/"
+        },
+        {
+          "lang": "en",
+          "source": "Dailymail.com",
+          "title": "Melbourne construction figure Mick Gatto is charged with multiple offences",
+          "url": "https://www.dailymail.com/news/article-16384523/Melbourne-construction-figure-charged-multiple-offences.html"
+        },
+        {
+          "lang": "de",
+          "source": "COMPUTER BILD",
+          "title": "Gratis-Vollversion: Audials TV Recorder 2027 zum Aufnehmen von Fernsehen",
+          "url": "https://www.computerbild.de/artikel/Tipps-Software-Gratis-Audials-TV-Recorder-2027-34962239.html"
+        },
+        {
+          "lang": "de",
+          "source": "Caschys Blog",
+          "title": "Xbox: USK verlängert Anerkennung für den Jugendschutz auf den Konsolen",
+          "url": "https://stadt-bremerhaven.de/xbox-usk-verlaengert-anerkennung-fuer-den-jugendschutz-auf-den-konsolen/"
+        },
+        {
+          "lang": "de",
+          "source": "Www.waz.de",
+          "title": "Zverev, Aicher und Hockey-Männer sind Deutschlands Sportler des Jahres",
+          "url": "https://www.waz.de/sport/article413999765/zverev-aicher-und-hockey-maenner-sind-sportler-des-jahres.html"
+        },
+        {
+          "lang": "de",
+          "source": "Focus",
+          "title": "Altkönig Juan Carlos: Heimliche Privataudienz bei Papst Leo",
+          "url": "https://www.focus.de/kultur/royals/altkoenig-juan-carlos-heimliche-privataudienz-bei-papst-leo_f2e268f9-8ee6-450f-878e-d01e8bf76a84.html"
+        },
+        {
+          "lang": "de",
+          "source": "Der Tagesspiegel",
+          "title": "Seltenes Statement: Melania Trump wehrt sich gegen Spekulationen zu Epstein",
+          "url": "https://www.tagesspiegel.de/internationales/dpa-melania-trump-wehrt-sich-gegen-spekulationen-zu-epstein-16437142.html"
+        },
+        {
+          "lang": "fr",
+          "source": "Legorafi.fr",
+          "title": "L’Iran propose son aide à la France pour couper Internet dans le pays pendant les manifestations",
+          "url": "https://www.legorafi.fr/2026/12/20/liran-propose-son-aide-a-la-france-pour-couper-internet-dans-le-pays-pendant-les-manifestations/"
+        },
+        {
+          "lang": "fr",
+          "source": "dh.be",
+          "title": "Capitaine, buteur et leader avec les Rangers, Nicolas Raskin est toujours convoité : le Diable rouge va-t-il partir cet hiver ?",
+          "url": "https://www.dhnet.be/sports/football/diablesrouges/2026/12/20/capitaine-buteur-et-leader-avec-les-rangers-nicolas-raskin-est-toujours-convoite-le-diable-rouge-va-t-il-partir-cet-hiver-OJ2HGNQLGJF6JPO6UW3SKHM3A4/"
+        },
+        {
+          "lang": "fr",
+          "source": "Legorafi.fr",
+          "title": "Emma dévoile un matelas conçu pour se rouler en boule et pleurer à chaudes larmes",
+          "url": "https://www.legorafi.fr/2026/12/20/emma-devoile-un-matelas-concu-pour-se-rouler-en-boule-et-pleurer-a-chaudes-larmes/"
+        },
+        {
+          "lang": "fr",
+          "source": "Le HuffPost",
+          "title": "Timothée Chalamet sort du script du « SNL » pour aborder un sujet qui lui tient visiblement à cœur",
+          "url": "https://www.huffingtonpost.fr/divertissement/article/timothee-chalamet-sort-du-script-du-snl-pour-aborder-un-sujet-qui-lui-tient-visiblement-a-c-ur_376268.html"
+        },
+        {
+          "lang": "fr",
+          "source": "Frandroid",
+          "title": "Tesla obtient son feu vert en Europe à 99 € par mois, un jeu Spider-Man codé par GPT-6.3 Astra attire 110 000 joueurs",
+          "url": "https://www.frandroid.com/actualites-generales/3371549_tesla-obtient-son-feu-vert-en-europe-a-99-e-par-mois-un-jeu-spider-man-code-par-gpt-6-3-astra-attire-110-000-joueurs"
+        },
+        {
+          "lang": "es",
+          "source": "La Nacion",
+          "title": "Marco Rubio, sobre un posible cambio en Cuba desde EE.UU.: “No va a ocurrir de la noche a la mañana. Va a tomar algún tiempo”",
+          "url": "https://www.lanacion.com.ar/estados-unidos/washington/marco-rubio-sobre-un-posible-cambio-en-cuba-por-parte-de-eeuu-no-va-a-ocurrir-de-la-noche-a-la-nid20122026/"
+        },
+        {
+          "lang": "es",
+          "source": "Diariobitcoin.com",
+          "title": "Senado de EE.UU. confirma más de 100 nominados de Trump antes del cambio de mayoría",
+          "url": "https://www.diariobitcoin.com/regulacion/senado-de-ee-uu-confirma-mas-de-100-nominados-de-trump-antes-del-cambio-de-mayoria/"
+        },
+        {
+          "lang": "es",
+          "source": "Diariobitcoin.com",
+          "title": "KAS cae 3,66% el 20 de diciembre de 2026 y mantiene presión bajista",
+          "url": "https://www.diariobitcoin.com/analisis/kas-cae-366-el-20-de-diciembre-de-2026-y-mantiene-presion-bajista/"
+        },
+        {
+          "lang": "es",
+          "source": "Latercera.com",
+          "title": "La “intifada” de Netanyahu contra el gobierno de Eisenkot",
+          "url": "https://www.latercera.com/mundo/noticia/la-intifada-de-netanyahu-contra-el-gobierno-de-eisenkot/"
+        },
+        {
+          "lang": "es",
+          "source": "Latercera.com",
+          "title": "China advierte a EE.UU. por las sanciones a sus empresas en Cuba, y Marco Rubio reconoce que un cambio en la isla “va a tomar algún tiempo”",
+          "url": "https://www.latercera.com/mundo/noticia/china-advierte-a-eeuu-por-las-sanciones-a-sus-empresas-en-cuba-y-marco-rubio-reconoce-que-un-cambio-en-la-isla-va-a-tomar-algun-tiempo/"
         }
       ]
     }

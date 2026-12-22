@@ -335,7 +335,21 @@ In the Figma section "Visual directions", direction A carries a green frame and 
 - 21 Dec has no music yet, so its day view has no "Open in player" link.
 - **The Pi sent nothing on `2026-12-22`.** No `generation_results_2026-12-22.zip`, and no music for 21 Dec, which the 02:40 backup of that night should have uploaded. The Mac could not reach `newspoet.lan` at the time of the build.
 
-Found the same night: the Pi had lost its Wi-Fi. The 02:40 backup of `2026-12-22` failed with an SSL error on the upload, and the 03:00 run fetched no articles (`news_data_2026-12-22.json` has four empty lists), so it made no music and no zip. He put it back on the network through its setup access point (`RPI_NET_SETUP`, page `http://10.10.1.1:4000`). We ran the backup by hand: the 21 Dec music is in Dropbox now, and the rebuild gives 21 Dec its music and its "Open in player" link. **22 Dec stays "no data"**: running the pipeline again now would read today's news, not that day's.
+Found the same night: the Pi had lost its Wi-Fi. The 02:40 backup of `2026-12-22` failed with an SSL error on the upload, and the 03:00 run fetched no articles (`news_data_2026-12-22.json` has four empty lists), so it made no music and no zip. He put it back on the network through its setup access point (`RPI_NET_SETUP`, page `http://10.10.1.1:4000`). We ran the backup by hand: the 21 Dec music is in Dropbox now, and the rebuild gives 21 Dec its music and its "Open in player" link. 22 Dec was then redone, see the next section.
+
+## 22 Dec redone on the Pi `2026-12-23`
+
+He asked whether the lost day could be made after all. It could, and it was done at about 01:00 on `2026-12-23`:
+
+1. **News.** The Pi always reads news that is about a day old. NewsAPI was asked for the newest articles up to `2026-12-21T02:00:00Z`, which is what the 03:00 run of 22 Dec would have read: 5 articles in each of the four languages. They replaced the empty `news_data_2026-12-22.json` on the Pi. The empty file is kept as `news_data_2026-12-22.empty.json`.
+2. **Mood and prompt.** The pipeline ran once under `faketime` set to `2026-12-22 03:00:00`, so the date in the seed, in the file names and in the zip is 22 Dec. No code on the Pi was changed. The zip `generation_results_2026-12-22.zip` went to Dropbox with the news file inside.
+3. **Music.** The wait for the music failed under the faked clock. The generation itself had started, so its result was fetched with the real clock, saved as `world_theme_2026-12-22_03-01-00.wav`, run through the usual fade step and uploaded by the usual backup script. The time in the file name is set by hand.
+4. **Page.** Rebuilt: 320 days, 262 with a mood, 5,193 headlines, year audio 5 min 20 s. 22 Dec is a "cautious hope" day.
+
+> [!Note]
+> The news of 22 Dec is the real input. The sentence and the music were made a day late, so they are not what the 03:00 run would have produced word for word.
+
+Next time, for the music step: run the generation without `faketime` and rename the file, or wait for the result by its ID as done here.
 
 ## Open
 
