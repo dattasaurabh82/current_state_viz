@@ -10,7 +10,7 @@
     "days": 261,
     "days_no_data": 58,
     "headlines": 5173,
-    "minutes_of_music": 129
+    "minutes_of_music": 130
   },
   "moods": [
     {
@@ -36877,7 +36877,7 @@
         "europe",
         "middle_east_north_africa"
       ],
-      "has_music": false,
+      "has_music": true,
       "audio_start": 318.0,
       "headlines": [
         {

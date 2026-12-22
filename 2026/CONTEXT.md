@@ -335,7 +335,8 @@ In the Figma section "Visual directions", direction A carries a green frame and 
 - 21 Dec has no music yet, so its day view has no "Open in player" link.
 - **The Pi sent nothing on `2026-12-22`.** No `generation_results_2026-12-22.zip`, and no music for 21 Dec, which the 02:40 backup of that night should have uploaded. The Mac could not reach `newspoet.lan` at the time of the build.
 
+Found the same night: the Pi had lost its Wi-Fi. The 02:40 backup of `2026-12-22` failed with an SSL error on the upload, and the 03:00 run fetched no articles (`news_data_2026-12-22.json` has four empty lists), so it made no music and no zip. He put it back on the network through its setup access point (`RPI_NET_SETUP`, page `http://10.10.1.1:4000`). We ran the backup by hand: the 21 Dec music is in Dropbox now, and the rebuild gives 21 Dec its music and its "Open in player" link. **22 Dec stays "no data"**: running the pipeline again now would read today's news, not that day's.
+
 ## Open
 
-- [ ] Find out why the Pi sent nothing on `2026-12-22`, then rebuild.
 - [ ] Final build on `2026-12-31`, commit, push.
