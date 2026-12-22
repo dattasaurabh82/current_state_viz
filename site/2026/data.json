@@ -2,14 +2,14 @@
   "meta": {
     "year": 2026,
     "first_day": "2026-02-06",
-    "last_day": "2026-12-20",
+    "last_day": "2026-12-21",
     "seconds_per_day": 1.0,
     "has_audio": true
   },
   "totals": {
-    "days": 260,
+    "days": 261,
     "days_no_data": 58,
-    "headlines": 5154,
+    "headlines": 5173,
     "minutes_of_music": 129
   },
   "moods": [
@@ -22,7 +22,7 @@
     {
       "id": "gentle_tension",
       "label": "gentle tension",
-      "days": 126,
+      "days": 127,
       "role": "strong"
     },
     {
@@ -47,7 +47,7 @@
   "themes": [
     {
       "id": "politics",
-      "days": 237
+      "days": 238
     },
     {
       "id": "economy",
@@ -55,7 +55,7 @@
     },
     {
       "id": "technology",
-      "days": 150
+      "days": 151
     },
     {
       "id": "sports",
@@ -67,7 +67,7 @@
     },
     {
       "id": "conflict",
-      "days": 88
+      "days": 89
     },
     {
       "id": "security",
@@ -188,8 +188,8 @@
       "label": "Europe",
       "column": 1,
       "row": 0,
-      "headlines": 209,
-      "days": 123
+      "headlines": 210,
+      "days": 124
     },
     {
       "id": "asia",
@@ -212,8 +212,8 @@
       "label": "Middle East and North Africa",
       "column": 1,
       "row": 1,
-      "headlines": 378,
-      "days": 157
+      "headlines": 379,
+      "days": 158
     },
     {
       "id": "oceania",
@@ -316,8 +316,8 @@
     {
       "month": "2026-12",
       "words": [
+        "France",
         "Texas",
-        "Google",
         "Nvidia"
       ]
     }
@@ -36739,7 +36739,7 @@
         "latin_america",
         "north_america"
       ],
-      "has_music": false,
+      "has_music": true,
       "audio_start": 317.0,
       "headlines": [
         {
@@ -36861,6 +36861,138 @@
           "source": "Diariobitcoin.com",
           "title": "AERO sube 4,99% el 18 de diciembre de 2026, pero mantiene presión de largo plazo",
           "url": "https://www.diariobitcoin.com/analisis/aero-sube-499-el-18-de-diciembre-de-2026-pero-mantiene-presion-de-largo-plazo/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "mood": "gentle_tension",
+      "sentence": "A tense day with political unrest and conflict, but also some positive tech developments.",
+      "themes": [
+        "politics",
+        "conflict",
+        "technology"
+      ],
+      "regions": [
+        "europe",
+        "middle_east_north_africa"
+      ],
+      "has_music": false,
+      "audio_start": 318.0,
+      "headlines": [
+        {
+          "lang": "en",
+          "source": "DIYphotography",
+          "title": "AstroStakr: Astrophotography Processing Software with No Generative AI",
+          "url": "https://www.diyphotography.net/astrostakr-astrophotography-processing-software-with-no-generative-ai/"
+        },
+        {
+          "lang": "en",
+          "source": "Fox News",
+          "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
+          "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government"
+        },
+        {
+          "lang": "en",
+          "source": "Slashdot.org",
+          "title": "3 people survive US strike on alleged drug boat - Politico",
+          "url": "https://slashdot.org/firehose.pl?op=view&id=187112176"
+        },
+        {
+          "lang": "en",
+          "source": "Fox News",
+          "title": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
+          "url": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest"
+        },
+        {
+          "lang": "en",
+          "source": "Israelnationalnews.com",
+          "title": "Watch: Vance confronts conservative critics amid 2028 speculation",
+          "url": "https://www.israelnationalnews.com/news/439061"
+        },
+        {
+          "lang": "de",
+          "source": "COMPUTER BILD",
+          "title": "Ashampoo Photo Commander 18 – Kostenlose Vollversion",
+          "url": "https://www.computerbild.de/download/Ashampoo-Photo-Commander-18-Kostenlose-Vollversion-911864.html"
+        },
+        {
+          "lang": "de",
+          "source": "Caschys Blog",
+          "title": "GeForce NOW: Samsung und Nvidia bringen HDR10+ Gaming in die Cloud",
+          "url": "https://stadt-bremerhaven.de/geforce-now-samsung-und-nvidia-bringen-hdr10-gaming-in-die-cloud/"
+        },
+        {
+          "lang": "de",
+          "source": "Focus",
+          "title": "„Wie schnell die Zeit vergeht“: Jeanette Biedermann (46) veröffentlicht neue Babyfotos",
+          "url": "https://www.focus.de/kultur/stars/wie-schnell-die-zeit-vergeht-jeanette-biedermann-46-veroeffentlicht-neue-babyfotos_bcc6966c-c60c-4572-8404-7c193406fd71.html"
+        },
+        {
+          "lang": "de",
+          "source": "Caschys Blog",
+          "title": "It really whips the llama’s Ass: MacAmp: Winamp 2.95 gibt es jetzt nativ für den Mac",
+          "url": "https://stadt-bremerhaven.de/it-really-whips-the-llamas-ass-macamp-winamp-2-95-gibt-es-jetzt-nativ-fuer-den-mac/"
+        },
+        {
+          "lang": "fr",
+          "source": "Frandroid",
+          "title": "Les voitures électriques à -7 °C, un nouveau casque audio vélo et la fin de l’option Base qui guette les gros compteurs – Récap’ Survoltés",
+          "url": "https://www.frandroid.com/survoltes/3371987_les-voitures-electriques-a-7-c-un-nouveau-casque-audio-velo-et-la-fin-de-loption-base-qui-guette-les-gros-compteurs-recap-survoltes"
+        },
+        {
+          "lang": "fr",
+          "source": "Legorafi.fr",
+          "title": "Emmanuel Macron annonce la création du ministère de la Vérité",
+          "url": "https://www.legorafi.fr/2026/12/19/emmanuel-macron-annonce-la-creation-du-ministere-de-la-verite/"
+        },
+        {
+          "lang": "fr",
+          "source": "Legorafi.fr",
+          "title": "Elle a ses règles pendant sa seule semaine de vacances",
+          "url": "https://www.legorafi.fr/2026/12/19/elle-a-ses-regles-pendant-sa-seule-semaine-de-vacances/"
+        },
+        {
+          "lang": "fr",
+          "source": "Legorafi.fr",
+          "title": "Jean-Luc Mélenchon : « Je condamne les violences lors des blocus avec la fermeté la plus modérée »",
+          "url": "https://www.legorafi.fr/2026/12/19/jean-luc-melenchon-je-condamne-les-violences-lors-des-blocus-avec-la-fermete-la-plus-moderee/"
+        },
+        {
+          "lang": "fr",
+          "source": "L'Express",
+          "title": "Purges, tests au détecteur de mensonges, promotions bloquées : Pete Hegseth terrorise les plus hauts gradés de l'armée américaine",
+          "url": "https://www.lexpress.fr/monde/amerique/purges-tests-au-detecteur-de-mensonges-promotions-bloquees-pete-hegseth-terrorise-les-plus-hauts-AFH7IRAEEJEH7I7CIIVEBJVYIY/"
+        },
+        {
+          "lang": "es",
+          "source": "Eldiario.es",
+          "title": "JD Vance desafía a quienes le abucheaban en un acto de la organización fundada por Charlie Kirk: \"Moved el culo y venid a hablar cara a cara\"",
+          "url": "https://www.eldiario.es/internacional/jd-vance-desafia-le-abucheaban-acto-organizacion-fundada-charlie-kirk-moved-culo-venid-hablar-cara-cara_1_13749068.html"
+        },
+        {
+          "lang": "es",
+          "source": "Diariobitcoin.com",
+          "title": "MON cae 5,43% y pone a prueba soportes clave el 19 de diciembre de 2026",
+          "url": "https://www.diariobitcoin.com/analisis/mon-cae-543-y-pone-a-prueba-soportes-clave-el-19-de-diciembre-de-2026/"
+        },
+        {
+          "lang": "es",
+          "source": "Diariobitcoin.com",
+          "title": "Pieverse (PIEVERSE) cae el 19 de diciembre mientras persiste la incertidumbre por desbloqueos",
+          "url": "https://www.diariobitcoin.com/analisis/pieverse-pieverse-cae-el-19-de-diciembre-mientras-persiste-la-incertidumbre-por-desbloqueos/"
+        },
+        {
+          "lang": "es",
+          "source": "La Nacion",
+          "title": "JD Vance se desmarca de Trump y empieza a perfilarse como candidato republicano para 2028",
+          "url": "https://www.lanacion.com.ar/estados-unidos/jd-vance-se-desmarca-de-trump-y-empieza-a-perfilarse-como-candidato-republicano-para-2028-nid19122026/"
+        },
+        {
+          "lang": "es",
+          "source": "Diariobitcoin.com",
+          "title": "LEAP imprime en 3D un motor de cohete como una sola pieza metálica",
+          "url": "https://www.diariobitcoin.com/tecnologia/leap-imprime-en-3d-un-motor-de-cohete-como-una-sola-pieza-metalica/"
         }
       ]
     }

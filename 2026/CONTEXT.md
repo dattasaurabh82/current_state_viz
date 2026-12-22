@@ -329,6 +329,13 @@ In the Figma section "Visual directions", direction A carries a green frame and 
 - The player serves `2026-12-20`, whose zip also went through the changed backup, so the extra file does not disturb it.
 - `2026-12-21` is not on the player yet. That is by design: the player lists a day once its music file is in Dropbox too, and the music of a day is backed up the next night at 02:40. It will appear after the run of `2026-12-22`.
 
+## Rebuilt up to 21 Dec `2026-12-23`
+
+- Built from Dropbox at 00:30 on `2026-12-23`: 319 days, 261 with a mood, 5,173 headlines, year audio 5 min 19 s. The 21 Dec headlines come from the zip's `news_data.json`, the first day that needs no copy from the Pi.
+- 21 Dec has no music yet, so its day view has no "Open in player" link.
+- **The Pi sent nothing on `2026-12-22`.** No `generation_results_2026-12-22.zip`, and no music for 21 Dec, which the 02:40 backup of that night should have uploaded. The Mac could not reach `newspoet.lan` at the time of the build.
+
 ## Open
 
+- [ ] Find out why the Pi sent nothing on `2026-12-22`, then rebuild.
 - [ ] Final build on `2026-12-31`, commit, push.
