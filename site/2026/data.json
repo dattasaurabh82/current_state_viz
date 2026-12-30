@@ -2,28 +2,28 @@
   "meta": {
     "year": 2026,
     "first_day": "2026-02-06",
-    "last_day": "2026-12-22",
+    "last_day": "2026-12-29",
     "seconds_per_day": 1.0,
     "has_audio": true
   },
   "totals": {
-    "days": 262,
-    "days_no_data": 58,
-    "headlines": 5193,
-    "minutes_of_music": 130
+    "days": 268,
+    "days_no_data": 59,
+    "headlines": 5309,
+    "minutes_of_music": 133
   },
   "moods": [
     {
-      "id": "cautious_hope",
-      "label": "cautious hope",
-      "days": 130,
-      "role": "light"
-    },
-    {
       "id": "gentle_tension",
       "label": "gentle tension",
-      "days": 127,
+      "days": 132,
       "role": "strong"
+    },
+    {
+      "id": "cautious_hope",
+      "label": "cautious hope",
+      "days": 131,
+      "role": "light"
     },
     {
       "id": "melancholic_beauty",
@@ -47,39 +47,39 @@
   "themes": [
     {
       "id": "politics",
-      "days": 239
+      "days": 245
     },
     {
       "id": "economy",
-      "days": 160
+      "days": 164
     },
     {
       "id": "technology",
-      "days": 151
+      "days": 155
     },
     {
       "id": "sports",
-      "days": 109
+      "days": 111
     },
     {
       "id": "entertainment",
-      "days": 93
+      "days": 95
     },
     {
       "id": "conflict",
-      "days": 89
+      "days": 93
     },
     {
       "id": "security",
-      "days": 35
+      "days": 36
     },
     {
       "id": "crime",
-      "days": 33
+      "days": 34
     },
     {
       "id": "science",
-      "days": 32
+      "days": 34
     },
     {
       "id": "health",
@@ -180,40 +180,40 @@
       "label": "North America",
       "column": 0,
       "row": 0,
-      "headlines": 335,
-      "days": 176
+      "headlines": 349,
+      "days": 182
     },
     {
       "id": "europe",
       "label": "Europe",
       "column": 1,
       "row": 0,
-      "headlines": 211,
-      "days": 125
+      "headlines": 213,
+      "days": 127
     },
     {
       "id": "asia",
       "label": "Asia",
       "column": 2,
       "row": 0,
-      "headlines": 107,
-      "days": 77
+      "headlines": 116,
+      "days": 81
     },
     {
       "id": "latin_america",
       "label": "Latin America",
       "column": 0,
       "row": 1,
-      "headlines": 146,
-      "days": 102
+      "headlines": 162,
+      "days": 107
     },
     {
       "id": "middle_east_north_africa",
       "label": "Middle East and North Africa",
       "column": 1,
       "row": 1,
-      "headlines": 380,
-      "days": 159
+      "headlines": 387,
+      "days": 161
     },
     {
       "id": "oceania",
@@ -316,9 +316,9 @@
     {
       "month": "2026-12",
       "words": [
-        "France",
+        "Cuba",
         "Eisenkot",
-        "Texas"
+        "France"
       ]
     }
   ],
@@ -37134,6 +37134,835 @@
           "source": "Latercera.com",
           "title": "China advierte a EE.UU. por las sanciones a sus empresas en Cuba, y Marco Rubio reconoce que un cambio en la isla “va a tomar algún tiempo”",
           "url": "https://www.latercera.com/mundo/noticia/china-advierte-a-eeuu-por-las-sanciones-a-sus-empresas-en-cuba-y-marco-rubio-reconoce-que-un-cambio-en-la-isla-va-a-tomar-algun-tiempo/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "mood": "gentle_tension",
+      "sentence": "A day of mixed news with global tensions and economic concerns offset by scientific advancements and entertainment highlights.",
+      "themes": [
+        "politics",
+        "economy",
+        "science",
+        "entertainment",
+        "technology"
+      ],
+      "regions": [
+        "latin_america",
+        "middle_east_north_africa",
+        "north_america"
+      ],
+      "has_music": true,
+      "audio_start": 320.0,
+      "headlines": [
+        {
+          "lang": "en",
+          "source": "Variety",
+          "title": "Gene Jankowski, Former CBS Broadcast Group President Who Championed Hits Like ‘Dallas,’ Dies at 92",
+          "url": "https://variety.com/2026/tv/news/gene-jankowski-dies-dead-cbs-broadcast-group-president-1236982083/"
+        },
+        {
+          "lang": "en",
+          "source": "TechRadar",
+          "title": "A retailer is keeping down the cost of gaming PCs by using refurbished RAM",
+          "url": "https://www.techradar.com/computing/memory/as-ram-prices-continue-to-exact-a-heavy-toll-one-retailer-is-using-a-new-tactic-for-its-gaming-pcs-refurbished-memory-sticks"
+        },
+        {
+          "lang": "en",
+          "source": "Business Standard",
+          "title": "Iran claims attack on US base in Kuwait as Gulf tensions escalate again",
+          "url": "https://www.business-standard.com/world-news/iran-claims-attack-on-us-base-in-kuwait-as-gulf-tensions-escalate-again-126122200075_1.html"
+        },
+        {
+          "lang": "en",
+          "source": "Dailymail.com",
+          "title": "Euphoria star Hunter Schafer parties with trans pop icon Kim Petras at Hollywood hotspot Public after sharing gender-affirming surgery news",
+          "url": "https://www.dailymail.com/tvshowbiz/article-16386585/hunter-Schafer-Kim-Petras-public-west-hollywood.html"
+        },
+        {
+          "lang": "en",
+          "source": "The Big Lead",
+          "title": "Mariners sign ex-Brewers prospect with triple-digit fastball",
+          "url": "https://www.thebiglead.com/mariners-miles-langhorne-contract-details-brewers-wbc-great-britain-mlb/"
+        },
+        {
+          "lang": "de",
+          "source": "CHIP Online Deutschland",
+          "title": "Weihnachtsessen ohne schlechtes Gewissen genießen: Expertin gibt fünf einfache Tipps",
+          "url": "https://www.chip.de/news/gesundheit-fitness/weihnachtsessen-ohne-schlechtes-gewissen-geniessen-expertin-gibt-fuenf-einfache-tipps_d0c7cfdb-92aa-46a4-9aab-a804afe6f196.html"
+        },
+        {
+          "lang": "de",
+          "source": "Caschys Blog",
+          "title": "Antigravity: Mobile Apps für iOS und Android gehen an den Start – vorerst nicht in Europa",
+          "url": "https://stadt-bremerhaven.de/antigravity-mobile-apps-fuer-ios-und-android-gehen-an-den-start-vorerst-nicht-in-europa/"
+        },
+        {
+          "lang": "de",
+          "source": "Oe3.orf.at",
+          "title": "Tag 3: Viele Premieren & viele Spenden",
+          "url": "https://oe3.orf.at/story/weihnachtswunder26_3_tag100/tag-3-viele-premieren-viele-spenden"
+        },
+        {
+          "lang": "de",
+          "source": "Caschys Blog",
+          "title": "GPT-Ada: OpenAIs neues Modell entwirft Chips, schreibt Software und hilft bei Fragen der Physik",
+          "url": "https://stadt-bremerhaven.de/gpt-ada-openais-neues-modell-entwirft-chips-schreibt-software-und-hilft-bei-fragen-der-physik/"
+        },
+        {
+          "lang": "de",
+          "source": "Caschys Blog",
+          "title": "Itsytv: Version 2.0 öffnet automatisch den nächstgelegenen Apple TV",
+          "url": "https://stadt-bremerhaven.de/itsytv-version-2-0-oeffnet-automatisch-den-naechstgelegenen-apple-tv/"
+        },
+        {
+          "lang": "fr",
+          "source": "Legorafi.fr",
+          "title": "Noël – Après vingt ans de vie commune, il n’a toujours aucune idée de ce qu’il pourrait lui offrir",
+          "url": "https://www.legorafi.fr/2026/12/21/noel-apres-vingt-ans-de-vie-commune-il-na-toujours-aucune-idee-de-ce-quil-pourrait-lui-offrir/"
+        },
+        {
+          "lang": "fr",
+          "source": "Numerama",
+          "title": "« Pas terrible pour rendre la pareille » : le patron de Mistral AI enfonce Anthropic, déjà menacé d’une hémorragie d’abonnés à Claude",
+          "url": "https://www.numerama.com/tech/2405701-pas-terrible-pour-rendre-la-pareille-le-patron-de-mistral-ai-enfonce-anthropic-deja-menace-dune-hemorragie-dabonnes-a-claude.html"
+        },
+        {
+          "lang": "fr",
+          "source": "Le HuffPost",
+          "title": "Julien Odoul justifie sa grossièreté envers le ministre des Affaires étrangères… par une autre grossièreté",
+          "url": "https://www.huffingtonpost.fr/politique/article/julien-odoul-justifie-sa-grossierete-envers-le-ministre-des-affaires-etrangeres-par-une-autre-grossierete_376994.html"
+        },
+        {
+          "lang": "fr",
+          "source": "BFMTV",
+          "title": "Une tempête va traverser les États-Unis et pourrait perturber les déplacements pendant les fêtes de fin d'année",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/une-tempete-va-traverser-les-etats-unis-et-pourrait-perturber-les-deplacements-pendant-les-fetes-de-fin-d-annee_AN-202612210499.html"
+        },
+        {
+          "lang": "fr",
+          "source": "Legorafi.fr",
+          "title": "Il faudra désormais acheter le calendrier des pompiers pour être secouru",
+          "url": "https://www.legorafi.fr/2026/12/21/il-faudra-desormais-acheter-le-calendrier-des-pompiers-pour-etre-secouru/"
+        },
+        {
+          "lang": "es",
+          "source": "Lineadecodigo.com",
+          "title": "UK betting not on Gamstop: what to know in 2024",
+          "url": "https://lineadecodigo.com/blog/uk-betting-not-on-gamstop-what-to-know-in-2024/"
+        },
+        {
+          "lang": "es",
+          "source": "Www.abc.es",
+          "title": "La presión de EE.UU. abre las primeras grietas en el régimen cubano",
+          "url": "https://www.abc.es/internacional/presion-eeuu-abre-primeras-grietas-regimen-cubano-20261222012044-nt.html"
+        },
+        {
+          "lang": "es",
+          "source": "Www.df.cl",
+          "title": "Cuba encara el reto de transformar su economía en 2027 en plena crisis humanitaria y bajo la presión de EEUU",
+          "url": "https://www.df.cl/internacional/economia/cuba-encara-el-reto-de-transformar-su-economia-en-2027-en-plena-crisis"
+        },
+        {
+          "lang": "es",
+          "source": "Diariobitcoin.com",
+          "title": "SUI cae 3,94% el 21 de diciembre de 2026 y sigue bajo sus medias",
+          "url": "https://www.diariobitcoin.com/analisis/sui-cae-394-el-21-de-diciembre-de-2026-y-sigue-bajo-sus-medias/"
+        },
+        {
+          "lang": "es",
+          "source": "Diariobitcoin.com",
+          "title": "TRX cede terreno mientras el mercado cripto busca señales de estabilidad el 21 de diciembre de 2026",
+          "url": "https://www.diariobitcoin.com/bancos-y-pagos-verticales/trx-cede-terreno-mientras-el-mercado-cripto-busca-senales-de-estabilidad-el-21-de-diciembre-de-2026/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "mood": "gentle_tension",
+      "sentence": "A tense day marked by geopolitical concerns and the passing of a Hollywood legend.",
+      "themes": [
+        "politics",
+        "conflict",
+        "entertainment"
+      ],
+      "regions": [
+        "asia",
+        "latin_america",
+        "middle_east_north_africa",
+        "north_america"
+      ],
+      "has_music": true,
+      "audio_start": 321.0,
+      "headlines": [
+        {
+          "lang": "en",
+          "source": "Fox News",
+          "title": "Clint Eastwood dead at 96",
+          "url": "https://www.foxnews.com/entertainment/clint-eastwood-oscar-winning-actor-director-dies-96"
+        },
+        {
+          "lang": "en",
+          "source": "Heavy.com",
+          "title": "NBA Trade Rumors: Lakers Shift, Thunder Rookie & Knicks Panic",
+          "url": "https://heavy.com/sports/nba/milwaukee-bucks/nba-trade-rumors-lakers-shift-thunder-rookie-knicks-panic/"
+        },
+        {
+          "lang": "en",
+          "source": "Just Jared",
+          "title": "Clint Eastwood Dies at 96: Oscar-Winning Filmmaker & Actor Has Passed Away",
+          "url": "https://www.justjared.com/2026/12/22/clint-eastwood-dies-at-96-oscar-winning-filmmaker-actor-has-passed-away/"
+        },
+        {
+          "lang": "en",
+          "source": "Extra",
+          "title": "Clint Eastwood, the Movies’ Greatest Anti-Hero & 4-Time Oscar Winner, Dies at 96",
+          "url": "https://extratv.com/2026/12/22/clint-eastwood-dies-at-96/"
+        },
+        {
+          "lang": "en",
+          "source": "TODAY",
+          "title": "Hollywood Icon Clint Eastwood Dies at 96",
+          "url": "https://www.today.com/popculture/movies/clint-eastwood-dies-96-rcna130230"
+        },
+        {
+          "lang": "de",
+          "source": "DIE WELT",
+          "title": "Iran-Krieg, Hamas in Gaza, US-Finanzhilfen – So lief das Treffen zwischen Trump und Eisenkot",
+          "url": "https://www.welt.de/politik/ausland/article6b2b10c3690a1123deaaa9a8/usa-und-israel-iran-krieg-hamas-in-gaza-us-finanzhilfen-so-lief-das-treffen-zwischen-trump-und-eisenkot.html"
+        },
+        {
+          "lang": "de",
+          "source": "DIE WELT",
+          "title": "„Kein unmittelbarer Plan“ – USA und Israel wägen Umgang mit dem Iran ab",
+          "url": "https://www.welt.de/politik/ausland/article6b2b10c3690a1123deaaa9a8/eisenkot-bei-trump-kein-unmittelbarer-plan-usa-und-israel-waegen-umgang-mit-dem-iran-ab.html"
+        },
+        {
+          "lang": "de",
+          "source": "DIE WELT",
+          "title": "„Kein unmittelbarer Plan“ – USA und Israel wägen Umgang mit dem Iran ab",
+          "url": "https://www.welt.de/politik/ausland/article6b2b10c3690a1123deaaa9a8/trump-trifft-eisenkot-kein-unmittelbarer-plan-usa-und-israel-waegen-umgang-mit-dem-iran-ab.html"
+        },
+        {
+          "lang": "de",
+          "source": "DIE WELT",
+          "title": "„Wir streben nichts Unmittelbares an“ – USA und Israel offenbar ohne konkrete Kriegspläne im Iran",
+          "url": "https://www.welt.de/politik/ausland/article6b2b10c3690a1123deaaa9a8/trump-trifft-eisenkot-wir-streben-nichts-unmittelbares-an-usa-und-israel-offenbar-ohne-konkrete-kriegsplaene-im-iran.html"
+        },
+        {
+          "lang": "fr",
+          "source": "20 Minutes",
+          "title": "Guerre en Iran, tensions en Israël, Syrie… Ce que l’on sait de la rencontre entre Trump et Eisenkot",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4271771-20261223-guerre-iran-tensions-israel-syrie-sait-rencontre-entre-trump-eisenkot"
+        },
+        {
+          "lang": "fr",
+          "source": "Franceinfo.fr",
+          "title": "\"Je n'avais jamais vu un week-end aussi pourri\" : Noël peut-il aider les commerces vandalisés à se relever ?",
+          "url": "https://www.franceinfo.fr/economie/commerce/je-n-avais-jamais-vu-un-week-end-aussi-pourri-noel-peut-il-aider-les-commerces-vandalises-a-se-relever_8340731.html"
+        },
+        {
+          "lang": "fr",
+          "source": "Developpez.com",
+          "title": "« Si une communauté dit non, la réponse est non » : les démocrates veulent donner aux habitants le pouvoir d'autoriser ou de refuser l'implantation de centres de données d'IA dans leur localité",
+          "url": "https://cloud-computing.developpez.com/actu/390420/-Si-une-communaute-dit-non-la-reponse-est-non-les-democrates-veulent-donner-aux-habitants-le-pouvoir-d-autoriser-ou-de-refuser-l-implantation-de-centres-de-donnees-d-IA-dans-leur-localite/"
+        },
+        {
+          "lang": "fr",
+          "source": "20 Minutes",
+          "title": "Cuba : Les Etats-Unis entament des exercices militaires près de Guantánamo… Une invasion est-elle imminente ?",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4271740-20261222-cuba-etats-unis-entament-exercices-militaires-pres-guantanamo-invasion-imminente"
+        },
+        {
+          "lang": "fr",
+          "source": "BFMTV",
+          "title": "Guerre en Iran: le chef du Pentagone convoqué pour une audition au Congrès le 12 janvier sur sa gestion du conflit",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/guerre-en-iran-le-chef-du-pentagone-convoque-pour-une-audition-au-congres-le-12-janvier-sur-sa-gestion-du-conflit_AD-202612220540.html"
+        },
+        {
+          "lang": "es",
+          "source": "BBC News",
+          "title": "Muere a los 96 años el icónico actor y director Clint Eastwood, legendario \"hombre duro\" de Hollywood",
+          "url": "https://www.bbc.com/mundo/articles/cmvggd29wee7o"
+        },
+        {
+          "lang": "es",
+          "source": "Diariobitcoin.com",
+          "title": "China exhibe un robot soldado humanoide, pero aún está lejos del combate",
+          "url": "https://www.diariobitcoin.com/china/china-exhibe-un-robot-soldado-humanoide-pero-aun-esta-lejos-del-combate/"
+        },
+        {
+          "lang": "es",
+          "source": "Diariobitcoin.com",
+          "title": "Wing supera el millón de entregas con drones en EE. UU. durante 2026",
+          "url": "https://www.diariobitcoin.com/estados-unidos/wing-supera-el-millon-de-entregas-con-drones-en-ee-uu-durante-2026/"
+        },
+        {
+          "lang": "es",
+          "source": "BBC News",
+          "title": "4 claves para entender la creciente tensión entre EE.UU. y Cuba mientras Washington realiza ejercicios militares cerca de la isla",
+          "url": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo"
+        },
+        {
+          "lang": "es",
+          "source": "Actualidad-rt.com",
+          "title": "Indultan al rapero 50 Cent por delitos de hace más de 30 años",
+          "url": "https://actualidad-rt.com/actualidad/644166-gobernadora-nueva-york-indulta-rapero"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "mood": null,
+      "sentence": null,
+      "themes": [],
+      "regions": [],
+      "has_music": false,
+      "audio_start": 322.0,
+      "headlines": []
+    },
+    {
+      "date": "2026-12-26",
+      "mood": "gentle_tension",
+      "sentence": "A tense day with political and economic concerns dominating the headlines, but with some hope for resolution.",
+      "themes": [
+        "politics",
+        "economy",
+        "conflict"
+      ],
+      "regions": [
+        "asia",
+        "latin_america",
+        "north_america"
+      ],
+      "has_music": true,
+      "audio_start": 323.0,
+      "headlines": [
+        {
+          "lang": "en",
+          "source": "Business Standard",
+          "title": "Trump says he'll sign Bill tightening China's access to advanced AI chips",
+          "url": "https://www.business-standard.com/world-news/trump-says-he-ll-sign-bill-tightening-china-s-access-to-advanced-ai-chips-126122500053_1.html"
+        },
+        {
+          "lang": "en",
+          "source": "CBC News",
+          "title": "Driver wanted for attempted murder after 'targeted' hit and run",
+          "url": "https://www.cbc.ca/news/canada/toronto/driver-wanted-for-attempted-murder-after-targeted-hit-and-run-9.7474800"
+        },
+        {
+          "lang": "en",
+          "source": "ClutchPoints",
+          "title": "Knicks rumors: What New York’s Karl-Anthony Towns contract extension really means",
+          "url": "https://clutchpoints.com/nba/new-york-knicks/knicks-rumors-what-new-yorks-karl-anthony-towns-contract-extension-really-means"
+        },
+        {
+          "lang": "en",
+          "source": "USA Today",
+          "title": "Steelers get encouraging injury update on star offensive weapon",
+          "url": "https://steelerswire.usatoday.com/story/sports/nfl/steelers/2026/12/24/steelers-injury-update-mike-mccarthy-concerned-pat-freiermuth-knee-nfl-news/93375632007/"
+        },
+        {
+          "lang": "en",
+          "source": "ABC News (AU)",
+          "title": "Pope hopes 'peace of Christmas' will spread around the world",
+          "url": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606"
+        },
+        {
+          "lang": "de",
+          "source": "DIE WELT",
+          "title": "Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
+          "url": "https://www.welt.de/politik/ausland/article6b2da77da11b8fcd31848431/nach-nvidia-skandal-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen.html"
+        },
+        {
+          "lang": "de",
+          "source": "Caschys Blog",
+          "title": "Telefónica modernisiert sein 5G-Netz mit Schützenhilfe von Ericsson",
+          "url": "https://stadt-bremerhaven.de/telefonica-modernisiert-sein-5g-netz-mit-schuetzenhilfe-von-ericsson/"
+        },
+        {
+          "lang": "de",
+          "source": "Caschys Blog",
+          "title": "Sky und WOW: Die Highlights im Januar 2027",
+          "url": "https://stadt-bremerhaven.de/sky-und-wow-die-highlights-im-januar-2027/"
+        },
+        {
+          "lang": "de",
+          "source": "N-tv.de",
+          "title": "Peking droht mit Vergeltung: Trump will trotz Bedenken Ausfuhrregeln für KI-Chips verschärfen",
+          "url": "https://www.n-tv.de/politik/Trump-will-trotz-Bedenken-Ausfuhrregeln-fuer-KI-Chips-verschaerfen-id31678167.html"
+        },
+        {
+          "lang": "fr",
+          "source": "P-nintendo.com",
+          "title": "News - Joyeux Noël 2026 à tous de la part de Puissance Nintendo !",
+          "url": "https://www.p-nintendo.com/news/joyeux-noel-2026-a-tous-de-la-part-de-puissance-nintendo-263812"
+        },
+        {
+          "lang": "fr",
+          "source": "20 Minutes",
+          "title": "Cuba : Trump décidera dans les « prochaines semaines » d’une éventuelle intervention militaire",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272060-20261224-cuba-trump-decidera-prochaines-semaines-eventuelle-intervention-militaire"
+        },
+        {
+          "lang": "fr",
+          "source": "Le Dauphiné Libéré",
+          "title": "États-Unis. Intervention militaire à Cuba : Donald Trump décidera « dans les prochaines semaines »",
+          "url": "https://www.ledauphine.com/defense-guerre-conflit/2026/12/24/intervention-militaire-a-cuba-donald-trump-decidera-dans-les-prochaines-semaines"
+        },
+        {
+          "lang": "fr",
+          "source": "Franceinfo.fr",
+          "title": "Donald Trump affirme qu'il décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
+          "url": "https://www.franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html"
+        },
+        {
+          "lang": "fr",
+          "source": "BFMTV",
+          "title": "Donald Trump affirme qu'il décidera \"dans les prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_AD-202612240501.html"
+        },
+        {
+          "lang": "es",
+          "source": "DW (English)",
+          "title": "Trump descarta vetar proyecto que restringe las exportaciones de chips",
+          "url": "https://www.dw.com/es/trump-descarta-vetar-proyecto-que-restringe-las-exportaciones-de-chips/a-80293708"
+        },
+        {
+          "lang": "es",
+          "source": "Aristeguinoticias.com",
+          "title": "Díaz-Canel llama a intensificar la defensa de Cuba ante amenazas de Estados Unidos",
+          "url": "https://aristeguinoticias.com/2412/mundo/diaz-canel-llama-a-intensificar-la-defensa-de-cuba-ante-amenazas-de-estados-unidos/"
+        },
+        {
+          "lang": "es",
+          "source": "Latercera.com",
+          "title": "Trump afirma que está evaluando si es necesaria una acción militar contra Cuba",
+          "url": "https://www.latercera.com/mundo/noticia/trump-afirma-que-esta-evaluando-si-es-necesaria-una-accion-militar-contra-cuba/"
+        },
+        {
+          "lang": "es",
+          "source": "BBC News",
+          "title": "Los bancos canadienses intentan aliviar la preocupación por la escasez de efectivo tras advertencia de un ciberataque",
+          "url": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o"
+        },
+        {
+          "lang": "es",
+          "source": "La Nacion",
+          "title": "Gina Hinojosa sobre inmigración en Texas: “Voy a pararlo cuando sea gobernadora”",
+          "url": "https://www.lanacion.com.ar/estados-unidos/texas/gina-hinojosa-sobre-inmigracion-en-texas-voy-a-pararlo-cuando-sea-gobernadora-nid24122026/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "mood": "gentle_tension",
+      "sentence": "A day marked by tensions in politics and conflict, but also notable developments in technology and sports.",
+      "themes": [
+        "politics",
+        "conflict",
+        "technology",
+        "sports",
+        "crime"
+      ],
+      "regions": [
+        "asia",
+        "europe",
+        "north_america"
+      ],
+      "has_music": true,
+      "audio_start": 324.0,
+      "headlines": [
+        {
+          "lang": "en",
+          "source": "Sports Illustrated",
+          "title": "Five Bold Transfer Portal Predictions for Colorado, Deion Sanders",
+          "url": "https://www.si.com/college/colorado/football/five-bold-transfer-portal-predictions-colorado-buffaloes-deion-sanders"
+        },
+        {
+          "lang": "en",
+          "source": "Sports Illustrated",
+          "title": "Seven Offensive Recruits on the USC Trojans' Wish List",
+          "url": "https://www.si.com/college/usc/football/seven-offensive-recruits-usc-trojans-wish-list-dennis-tuaone"
+        },
+        {
+          "lang": "en",
+          "source": "Sports Illustrated",
+          "title": "Coal or Gifts? What Will Be in Ryan Silverfield's Christmas Stocking",
+          "url": "https://www.si.com/college/arkansas/football/coal-or-gifts-what-will-be-in-ryan-silverfield-s-christmas-stocking"
+        },
+        {
+          "lang": "en",
+          "source": "New York Post",
+          "title": "Wealthy California homeowners go ballistic as coast is infiltrated by illegal migrants",
+          "url": "https://nypost.com/2026/12/25/us-news/rich-orange-county-homeowners-furious-over-illegal-migrant-landings/"
+        },
+        {
+          "lang": "en",
+          "source": "New York Post",
+          "title": "There must be no ‘sanctuary’ for human smugglers in Newport Beach",
+          "url": "https://nypost.com/2026/12/25/opinion/there-must-be-no-sanctuary-for-human-smugglers-in-newport-beach/"
+        },
+        {
+          "lang": "de",
+          "source": "Www.nzz.ch",
+          "title": "LIVE-TICKER - Krieg in der Ukraine: Finnland meldet mutmassliche neue Luftraumverletzung durch russisches Flugzeug",
+          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-finnland-meldet-mutmassliche-neue-luftraumverletzung-durch-russisches-flugzeug-ld.10021245"
+        },
+        {
+          "lang": "de",
+          "source": "Caschys Blog",
+          "title": "Gmail im Januar 2027: Änderungen in Bezug auf Gmailify und POP3-Abruf stehen an",
+          "url": "https://stadt-bremerhaven.de/gmail-im-januar-2027-aenderungen-bei-senden-als-funktion-und-gmailify-stehen-an/"
+        },
+        {
+          "lang": "de",
+          "source": "Caschys Blog",
+          "title": "Creality Falcon T1: Das UV- und das MOPA-Modul ausprobiert",
+          "url": "https://stadt-bremerhaven.de/creality-falcon-t1-das-uv-und-das-mopa-modul-ausprobiert/"
+        },
+        {
+          "lang": "de",
+          "source": "Berliner Morgenpost",
+          "title": "Nahe des Weihnachtsmarktes am Potsdamer Platz: Polizei nimmt Islamistin fest",
+          "url": "https://www.morgenpost.de/berlin/article414033275/nahe-des-weihnachtsmarktes-am-potsdamer-platz-polizei-nimmt-islamistin-fest.html"
+        },
+        {
+          "lang": "de",
+          "source": "Caschys Blog",
+          "title": "Philips Hue: Details zu Backup, Lampengruppen und mehr",
+          "url": "https://stadt-bremerhaven.de/philips-hue-details-zu-backup-lampengruppen-und-mehr/"
+        },
+        {
+          "lang": "fr",
+          "source": "Le HuffPost",
+          "title": "Cette nouvelle recrue du Pentagone rappelle que le camp de Donald Trump a encore un certain pouvoir",
+          "url": "https://www.huffingtonpost.fr/international/article/cette-nouvelle-recrue-du-pentagone-rappelle-que-le-camp-de-donald-trump-a-encore-un-certain-pouvoir_378512.html"
+        },
+        {
+          "lang": "fr",
+          "source": "BFMTV",
+          "title": "Coupe du monde 2026: elle oublie 100.000 dollars de bijoux à l’hôtel, l’établissement jette le coffre-fort à la poubelle",
+          "url": "https://rmcsport.bfmtv.com/football/coupe-du-monde/coupe-du-monde-2026-elle-oublie-100-000-dollars-de-bijoux-a-l-hotel-l-etablissement-jette-le-coffre-fort-a-la-poubelle_AN-202612250303.html"
+        },
+        {
+          "lang": "fr",
+          "source": "Developpez.com",
+          "title": "Un être humain a-t-il seulement jeté un il à votre curriculum vitae ? Les syndicats et les étudiants réclament une réglementation sur le tri par IA des candidatures",
+          "url": "https://droit.developpez.com/actu/390528/Un-etre-humain-a-t-il-seulement-jete-un-oeil-a-votre-curriculum-vitae-Les-syndicats-et-les-etudiants-reclament-une-reglementation-sur-le-tri-par-IA-des-candidatures/"
+        },
+        {
+          "lang": "fr",
+          "source": "Franceinfo.fr",
+          "title": "La Chine prédit un \"chaos\" provoqué par les restrictions américaines sur les puces et promet \"de fermes contre-mesures\"",
+          "url": "https://www.franceinfo.fr/monde/chine/la-chine-predit-un-chaos-provoque-par-les-restrictions-americaines-sur-les-puces-et-promet-de-fermes-contre-mesures_8344451.html"
+        },
+        {
+          "lang": "fr",
+          "source": "Le HuffPost",
+          "title": "Aux États-Unis, une tempête hivernale complique les déplacements des Américains à Noël",
+          "url": "https://www.huffingtonpost.fr/international/article/aux-etats-unis-une-tempete-hivernale-complique-les-deplacements-des-americains-a-noel_378380.html"
+        },
+        {
+          "lang": "es",
+          "source": "Diariobitcoin.com",
+          "title": "ChatGPT abre Skydive a más usuarios, pero limita la prueba gratuita a una hora semanal",
+          "url": "https://www.diariobitcoin.com/tecnologia/chatgpt-abre-skydive-a-mas-usuarios-pero-limita-la-prueba-gratuita-a-una-hora-semanal/"
+        },
+        {
+          "lang": "es",
+          "source": "Actualidad-rt.com",
+          "title": "Misterio y conmoción: una popular 'influencer' aparece muerta a puñaladas en un vertedero",
+          "url": "https://actualidad-rt.com/actualidad/644654-misterio-conmocion-popular-influencer-aparece-muerta"
+        },
+        {
+          "lang": "es",
+          "source": "La Nacion",
+          "title": "Los Ángeles: la alcaldesa Raman propone blindar registros para evitar deportaciones del ICE y relevar al jefe de policía",
+          "url": "https://www.lanacion.com.ar/estados-unidos/california/los-angeles-la-alcaldesa-raman-propone-blindar-registros-para-evitar-deportaciones-del-ice-y-relevar-nid25122026/"
+        },
+        {
+          "lang": "es",
+          "source": "Enter.co",
+          "title": "Urge actualizar el iPhone: una falla permitía abrirle archivos sin tocarlo",
+          "url": "https://www.enter.co/empresas/seguridad/falla-de-airdrop-como-proteger-el-iphone/"
+        },
+        {
+          "lang": "es",
+          "source": "Diariobitcoin.com",
+          "title": "DAZN analiza una posible venta y negocia una alianza comercial con Disney",
+          "url": "https://www.diariobitcoin.com/mercados/dazn-analiza-una-posible-venta-y-negocia-una-alianza-comercial-con-disney/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "mood": "cautious_hope",
+      "sentence": "A day of mixed emotions, with political tensions and economic concerns offset by scientific advancements and sporting achievements.",
+      "themes": [
+        "politics",
+        "economy",
+        "science",
+        "technology",
+        "sports"
+      ],
+      "regions": [
+        "europe",
+        "latin_america",
+        "north_america"
+      ],
+      "has_music": true,
+      "audio_start": 325.0,
+      "headlines": [
+        {
+          "lang": "en",
+          "source": "Sports Illustrated",
+          "title": "Colorado's Five Most Important Underclassmen Heading Into 2027",
+          "url": "https://www.si.com/college/colorado/football/colorado-buffaloes-five-most-important-underclassmen-heading-into-2027"
+        },
+        {
+          "lang": "en",
+          "source": "Wattsupwiththat.com",
+          "title": "British Preppers are Resurrecting Covid Lockdown Community Groups to Deal with Climate Breakdown",
+          "url": "https://wattsupwiththat.com/2026/12/26/british-preppers-are-resurrecting-covid-lockdown-community-groups-to-deal-with-climate-breakdown/"
+        },
+        {
+          "lang": "en",
+          "source": "Sporting News",
+          "title": "How CeeDee Lamb can tie Cowboys' record with just 38 more receiving yards",
+          "url": "https://www.sportingnews.com/us/nfl/dallas-cowboys/news/ceedee-lamb-can-tie-cowboys-record-38-more-receiving-yards/0f90a9fa8a36c4750a7cd465"
+        },
+        {
+          "lang": "en",
+          "source": "Raw Story",
+          "title": "Laughter erupts as Fox News host falls for obvious joke: 'Confiscate your phone'",
+          "url": "https://www.rawstory.com/mark-levin-2678857716/"
+        },
+        {
+          "lang": "en",
+          "source": "Colorado Hockey Now",
+          "title": "Two Avalanche Injuries Are Improving, But Mackenzie Blackwood Remains Out",
+          "url": "https://coloradohockeynow.com/avalanche-injury-updates-josh-manson-logan-oconnor-mackenzie-blackwood/"
+        },
+        {
+          "lang": "de",
+          "source": "Caschys Blog",
+          "title": "Paperless-AI Desktop: Client für Windows, macOS und Linux füttert das Dokumentenarchiv",
+          "url": "https://stadt-bremerhaven.de/paperless-ai-desktop-client-fuer-windows-macos-und-linux-fuettert-das-dokumentenarchiv/"
+        },
+        {
+          "lang": "de",
+          "source": "Focus",
+          "title": "Neuer „Harry Potter“ Dominic McLaughlin bekommt Rat von Daniel Radcliffe",
+          "url": "https://www.focus.de/kultur/kino-tv/neuer-harry-potter-dominic-mclaughlin-bekommt-rat-von-daniel-radcliffe_a5fcfc76-752a-484a-8d16-ddc3235a64cc.html"
+        },
+        {
+          "lang": "de",
+          "source": "Caschys Blog",
+          "title": "Apple: Was von den AirPods Max 3 zu erwarten ist",
+          "url": "https://stadt-bremerhaven.de/apple-was-von-den-airpods-max-3-zu-erwarten-ist/"
+        },
+        {
+          "lang": "de",
+          "source": "Orf.at",
+          "title": "Wachsende Sorge vor US-Schlag gegen Kuba",
+          "url": "https://orf.at/stories/3452067/"
+        },
+        {
+          "lang": "de",
+          "source": "T3n",
+          "title": "Ohne Plattenspieler: Entwickler bringt Vinyl-Album per iPhone-Kamera und GPT-6.3 Astra zum Klingen",
+          "url": "https://t3n.de/news/?p=1780017"
+        },
+        {
+          "lang": "fr",
+          "source": "Frandroid",
+          "title": "Decathlon ouvre son premier magasin 100 % vélo, Xpeng vise une deuxième usine européenne en Slovénie",
+          "url": "https://www.frandroid.com/survoltes/3377245_decathlon-ouvre-son-premier-magasin-100-velo-xpeng-vise-une-deuxieme-usine-europeenne-en-slovenie-le-recap-survoltes"
+        },
+        {
+          "lang": "fr",
+          "source": "Le HuffPost",
+          "title": "Un navire de guerre américain aperçu à 12 km des côtes cubaines",
+          "url": "https://www.huffingtonpost.fr/international/video/un-navire-de-guerre-americain-apercu-a-12-km-des-cotes-cubaines_378809.html"
+        },
+        {
+          "lang": "fr",
+          "source": "Futura",
+          "title": "En 2016, un dôme de brouillard blanc presque parfait est apparu dans une vallée : son origine est aussi étonnante que sa forme",
+          "url": "https://www.futura-sciences.com/planete/actualites/meteorologie-2016-dome-brouillard-blanc-presque-parfait-apparu-vallee-son-origine-aussi-etonnante-forme-140495/"
+        },
+        {
+          "lang": "fr",
+          "source": "Developpez.com",
+          "title": "ChatGPT et Codex refusent de composer de la musique sous forme de code Python, de fichiers MIDI ou de partition depuis l'ajout de l'outil « Sound », suscitant la colère des développeurs et des créateurs",
+          "url": "https://intelligence-artificielle.developpez.com/actu/390536/ChatGPT-et-Codex-refusent-de-composer-de-la-musique-sous-forme-de-code-Python-de-fichiers-MIDI-ou-de-partition-depuis-l-ajout-de-l-outil-Sound-suscitant-la-colere-des-developpeurs-et-des-createurs/"
+        },
+        {
+          "lang": "fr",
+          "source": "La Tribune.fr",
+          "title": "Les États-Unis mettent la pression sur Cuba, un navire de guerre repéré au large de l'île",
+          "url": "https://www.latribune.fr/article/economie/international/17335852205672/les-etats-unis-mettent-la-pression-sur-cuba-un-navire-de-guerre-americain-repere-au-large-de-lile"
+        },
+        {
+          "lang": "es",
+          "source": "Diariobitcoin.com",
+          "title": "RENDER cae más que la mediana del mercado mientras sube el interés abierto en tokens",
+          "url": "https://www.diariobitcoin.com/analisis/render-cae-mas-que-la-mediana-del-mercado-mientras-sube-el-interes-abierto-en-tokens/"
+        },
+        {
+          "lang": "es",
+          "source": "Enter.co",
+          "title": "El Salvador ya tiene agencia de IA, pero la creó ante todo para impulsarla",
+          "url": "https://www.enter.co/otros/el-salvador-ya-tiene-agencia-de-ia-pero-la-creo-ante-todo-para-impulsarla/"
+        },
+        {
+          "lang": "es",
+          "source": "Enter.co",
+          "title": "Altman pide una sola regla para la IA, pero los estados ya legislan",
+          "url": "https://www.enter.co/otros/altman-pide-una-sola-regla-para-la-ia-pero-los-estados-ya-legislan/"
+        },
+        {
+          "lang": "es",
+          "source": "Enter.co",
+          "title": "Altman pide una sola regla para la IA, pero los estados ya legislan",
+          "url": "https://www.enter.co/especiales/dev/inteligencia-artificial/altman-pide-una-sola-regla-para-la-ia-pero-los-estados-ya-legislan/"
+        },
+        {
+          "lang": "es",
+          "source": "Enter.co",
+          "title": "La ley de IA del Senado tropieza primero con la Constitución",
+          "url": "https://www.enter.co/especiales/dev/inteligencia-artificial/la-ley-de-ia-del-senado-tropieza-primero-con-la-constitucion/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "mood": "gentle_tension",
+      "sentence": "A tense day marked by concerns over international conflicts, economic uncertainty, and data breaches.",
+      "themes": [
+        "politics",
+        "economy",
+        "conflict",
+        "technology",
+        "security"
+      ],
+      "regions": [
+        "asia",
+        "latin_america",
+        "north_america"
+      ],
+      "has_music": true,
+      "audio_start": 326.0,
+      "headlines": [
+        {
+          "lang": "en",
+          "source": "Sankakucomplex.com",
+          "title": "Japan’s 2nd Street Suffers Major Data Breach, Leaking Over 54,000 Records & Credit Card Details",
+          "url": "https://news.sankakucomplex.com/n/6M73ZVoD-zRa_h7U5t-YHw/"
+        },
+        {
+          "lang": "en",
+          "source": "Sankakucomplex.com",
+          "title": "Japan’s 2nd Street Suffers Major Data Breach, Leaking Over 54,000 Records & Credit Card Details",
+          "url": "https://news.sankakucomplex.com/n/6M73ZVoD-zRa_h7U5t-YHw"
+        },
+        {
+          "lang": "en",
+          "source": "ABC News (AU)",
+          "title": "Four flexible meals that will help clear out your fridge",
+          "url": "https://www.abc.net.au/news/2026-12-28/quick-and-easy-meals-to-clear-out-the-fridge/107484658"
+        },
+        {
+          "lang": "en",
+          "source": "New Zealand Herald",
+          "title": "Trade Depot: The once-tiny Trade Me operation that’s now a Kiwi retail giant – how low prices have driven high growth",
+          "url": "https://www.nzherald.co.nz/business/trade-depot-the-once-tiny-trade-me-operation-thats-now-a-kiwi-retail-giant-how-low-prices-have-driven-high-growth/premium/F7Q7T76XN5FW5BA6EPJBETZXI4/"
+        },
+        {
+          "lang": "en",
+          "source": "Purple Row",
+          "title": "Purple Row After Dark: Revisiting Evan’s first article",
+          "url": "https://www.purplerow.com/colorado-rockies-discussion/115019/purple-row-after-dark-revisiting-evans-first-article"
+        },
+        {
+          "lang": "de",
+          "source": "Der Tagesspiegel",
+          "title": "Handelsstreit mit China: Trump will Chipgesetz weder unterzeichnen noch stoppen",
+          "url": "https://www.tagesspiegel.de/wirtschaft/dpa-handelsstreit-mit-china-trump-will-chipgesetz-weder-unterzeichnen-noch-stoppen-16455415.html"
+        },
+        {
+          "lang": "de",
+          "source": "Der Tagesspiegel",
+          "title": "Handelsstreit mit China: Trump will Chipgesetz ohne Unterschrift passieren lassen",
+          "url": "https://www.tagesspiegel.de/wirtschaft/dpa-handelsstreit-mit-china-trump-will-chipgesetz-ohne-unterschrift-passieren-lassen-16455415.html"
+        },
+        {
+          "lang": "de",
+          "source": "Bild",
+          "title": "Chance, das Land „zu befreien“ - Trump droht Kuba mit Militärschlag",
+          "url": "https://www.bild.de/politik/ausland-und-internationales/trump-droht-kuba-mit-militaeraktion-wegen-raketen-und-drohnen-6b31a5585a25007e0a36d9db"
+        },
+        {
+          "lang": "fr",
+          "source": "Camer.be",
+          "title": "*Chine-États-Unis-Cuba : ce que la menace de guerre révèle vraiment",
+          "url": "https://www.camer.be/monde-pouvoirs/geopolitique/chine-etats-unis-cuba-ce-que-la-menace-de-guerre-revele-vraiment"
+        },
+        {
+          "lang": "fr",
+          "source": "Www.mm.be",
+          "title": "Media Marketing | News | Seen from Space - Concentration des médias: une vue harmonisée, mais incomplète",
+          "url": "https://www.mm.be///////news-fr-95301-seen-from-space-concentration-des-medias-une-vue-harmonisee-mais-incomplete"
+        },
+        {
+          "lang": "fr",
+          "source": "Geeek.org",
+          "title": "Core updates Google : pourquoi tant de sites ont perdu du trafic en décembre ?",
+          "url": "https://www.geeek.org/core-update-google-perte-trafic/"
+        },
+        {
+          "lang": "fr",
+          "source": "20 Minutes",
+          "title": "Cuba : Trump met la pression, les élus vent debout contre une intervention militaire",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272223-20261227-cuba-trump-met-pression-elus-vent-debout-contre-intervention-militaire"
+        },
+        {
+          "lang": "fr",
+          "source": "Lavenir.net",
+          "title": "Une offensive militaire américaine à venir à Cuba ? Des élus américains mettent en garde",
+          "url": "https://www.lavenir.net/actu/monde/2026/12/27/une-offensive-militaire-americaine-a-venir-a-cuba-des-elus-americains-mettent-en-garde-A5GXUZFUKNFGLK3ASGIDHAI7EE/"
+        },
+        {
+          "lang": "es",
+          "source": "Aristeguinoticias.com",
+          "title": "Cuba acusa a EE.UU. de ‘esgrimir pretextos’ para una agresión militar contra la isla",
+          "url": "https://aristeguinoticias.com/2712/mundo/cuba-acusa-a-ee-uu-de-esgrimir-pretextos-para-una-agresion-militar-contra-la-isla"
+        },
+        {
+          "lang": "es",
+          "source": "La Nacion",
+          "title": "Gustavo y Orlando, la pareja venezolana de Chicago que volvió a reunirse tras casi un año de detención del ICE",
+          "url": "https://www.lanacion.com.ar/estados-unidos/illinois/gustavo-y-orlando-la-pareja-venezolana-de-chicago-que-volvio-a-reunirse-tras-casi-un-ano-de-nid27122026/"
+        },
+        {
+          "lang": "es",
+          "source": "Actualidad-rt.com",
+          "title": "Un celular desata una tragedia en Navidad: adolescente mata a puñaladas a su padre y hiere a su madre y hermana",
+          "url": "https://actualidad-rt.com/actualidad/644907-celular-desata-tragedia-navidad-adolescente"
+        },
+        {
+          "lang": "es",
+          "source": "Diariobitcoin.com",
+          "title": "La caída demográfica amenaza con agravar el déficit de la Seguridad Social en EE.UU.",
+          "url": "https://www.diariobitcoin.com/estados-unidos/la-caida-demografica-amenaza-con-agravar-el-deficit-de-la-seguridad-social-en-ee-uu/"
+        },
+        {
+          "lang": "es",
+          "source": "Www.abc.es",
+          "title": "Danny Boyle desnuda a la Prensa británica: «Murdoch ha tenido tanta influencia que solo es comparable a la de la Reina»",
+          "url": "https://www.abc.es/cultura/danny-boyle-retrata-auge-caida-prensa-britanica-20261228020427-nt.html"
         }
       ]
     }
