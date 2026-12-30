@@ -26,7 +26,7 @@ _current_state_viz() {
         command)
             local -a commands
             commands=(
-                'build:fetch the year, write data.json and year.mp3, copy the template'
+                'build:fetch the year, write data.json and year.mp3, copy the template, draw the tote print'
                 'check:test a built year folder, changes nothing'
                 'preview:serve the year folder on this Mac'
             )

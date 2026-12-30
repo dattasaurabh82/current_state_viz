@@ -14,6 +14,7 @@ How a year is built is in the [main README](../README.md). This file only holds 
   README.md       this file
   CONTEXT.md      the working log of how this year's page came about
   downloads/      the files from Dropbox, ignored by git
+  tote/           the tote print of this year, ignored by git
 ```
 
 The built page is in [../site/2026/](../site/2026/). That folder is what Render publishes.

@@ -351,6 +351,20 @@ He asked whether the lost day could be made after all. It could, and it was done
 
 Next time, for the music step: run the generation without `faketime` and rename the file, or wait for the result by its ID as done here.
 
+## Rebuilt up to 29 Dec, tote print in the build `2026-12-30`
+
+He is in France. The Pi is at home and not on Tailscale, so it cannot be reached. That does not matter: the build reads Dropbox, and the Pi had uploaded every night.
+
+- **Build** with `--window-last-day 2026-12-29`: 327 days, 268 with a mood, 59 with no data, 5,309 headlines, year audio 5 min 27 s. `check` says 12 ok, 1 look, 0 broken.
+- **Moods.** gentle tension 132, cautious hope 131, the three rare moods as before.
+- **25 Dec has no data.** No result zip and no music for that day. Not looked into, the Pi is out of reach.
+- **Tote.** He had two bags printed at Printful on `2026-12-23` from a file made by hand out of the Figma frame `Tote A, calendar`. Now every build draws that frame from `data.json`: [../tool/tote.py](../tool/tote.py), rules in [../docs/SPEC.md](../docs/SPEC.md#tote), files in `tote/`, see [../docs/TOOL.md](../docs/TOOL.md#the-tote-print).
+- **Decided by me, his to change:** the tote files are ignored by git, the build has no argument to skip the tote, `check` does not test the tote files.
+- **Tests.** 60 Python tests, 11 of them for the tote.
+- **Figma.** The build does not write to Figma. The frame `Tote A, calendar` keeps the days up to 20 Dec, as printed. Under it, in the same section, the copy `Tote A, calendar, to 29 Dec` has the days up to 29 Dec, all 327 checked against `data.json`.
+
 ## Open
 
 - [ ] Final build on `2026-12-31`, commit, push.
+- [ ] After the final build: upload `tote/current_state_2026_tote_print.png` to Printful.
+- [ ] Why 25 Dec has no data, once the Pi can be reached.

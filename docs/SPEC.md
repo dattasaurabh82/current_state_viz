@@ -13,6 +13,7 @@ flowchart LR
   A["Dropbox<br/>music, zips, news"] --> B["tool<br/>main.py build"]
   B --> C["data.json"]
   B --> D["year.mp3"]
+  B --> G["tote print<br/>year folder"]
   C --> E["page<br/>index.html"]
   D --> E
   E --> F["Render<br/>static site"]
@@ -229,6 +230,24 @@ Other details: one 2 px black rule under the header, no boxes, no shadows, squar
 ## Export
 
 "Export" opens the browser's print dialog. A print stylesheet lays the page out as `10 export A3`: header, the year, the mood line, the days of the rare moods with their sentences under the label "Days outside the two main moods", the credit and the player address. Filters, play row and day view are not printed. Links in the intro print as plain underlined text.
+
+---
+
+## Tote
+
+Every build also draws the year for a tote bag. It is the year view reduced to what reads on fabric: the title, one row of days per month, the moods with their day counts, and the address of the player. No sentence, no day numbers, no headlines.
+
+The design is the frame `Tote A, calendar` in the Figma section "Tote print, Printful all-over tote", on the same page as the other frames. Where this spec and the frame differ, the frame wins.
+
+- **Made for:** the All-Over Print Tote Bag of Printful. Its print file is 17 x 33 in: the front on top, the back below it turned by 180 degrees, the fold in the middle.
+- **One side** is 2550 x 2475 px, 150 px to the inch. The print file has twice the pixels, 5100 x 9900 px at 300 to the inch.
+- **Nothing is typed.** The title and the player address come from `texts`, the days from `days`, the legend from `moods` and `totals.days_no_data`, the colours and the font from `template/css/tokens.css`, the words "no data" from `template/js/copy.js`.
+- **Colours** follow the roles, as on the page. A day with no data is a grey ring. A day outside the window is left out.
+- **Legend:** three columns. The moods in the order of `moods`, each with its number of days in grey, then "no data" when the year has such days.
+- **Place.** The drawing is centred on the bag face as it hangs, 1198 px from the top of a side. It has to stay inside the part Printful keeps clear of the seams, x 300 to 2250 and y 485 to 2135. If it does not fit, no file is written and the build says `look`.
+- **Sizes in px:** 156 title, 49 for a day with a gap of 5, 32 month label, 56 legend text and legend dot, 30 address, 100 between the blocks.
+
+The files go to `<year>/tote/`, see [TOOL.md](TOOL.md#the-tote-print). They are not part of the page and are not published.
 
 ---
 

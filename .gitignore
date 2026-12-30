@@ -1,5 +1,7 @@
 # downloaded source files, they carry article text and audio
 */downloads/
+# the tote print, every build draws it again
+*/tote/
 .venv/
 __pycache__/
 .DS_Store

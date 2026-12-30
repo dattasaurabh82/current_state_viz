@@ -62,8 +62,9 @@ We run the tool by hand on the Mac, once or a few times a year. The result is th
 
 - **Goes in:** the music files, result zips and news files of one year, from a Dropbox folder, plus the year's config file [2026/report.toml](2026/report.toml).
 - **Comes out:** the page of the year in [site/2026/](site/2026/): `index.html`, `data.json`, `year.mp3` and the page files. [site/index.html](site/index.html) forwards to the newest year.
+- **Also comes out:** the print file of the year for a tote bag, in `2026/tote/`. It is not published. See [The tote print](docs/TOOL.md#the-tote-print).
 - **Published on:** Render, as a static site that serves [site/](site/). See [Publish](#publish).
-- **Needs:** [uv](https://docs.astral.sh/uv/), [ffmpeg](https://ffmpeg.org/), and the three Dropbox keys.
+- **Needs:** [uv](https://docs.astral.sh/uv/), [ffmpeg](https://ffmpeg.org/), and the three Dropbox keys. For the tote print also Chrome, Chromium or Edge.
 - **Runs with:** three commands, `build`, `check` and `preview`, through [main.py](main.py).
 - **Has no dependencies:** the tool uses only the Python standard library, the page has no framework and no build step.
 
@@ -76,6 +77,7 @@ flowchart LR
   A["Dropbox<br/>music, zips, news"] --> B["tool<br/>./main.py build"]
   B --> C["data.json"]
   B --> D["year.mp3"]
+  B --> G["tote print<br/>year folder"]
   C --> E["page<br/>index.html"]
   D --> E
   E --> F["Render<br/>static site"]
@@ -96,6 +98,7 @@ current_state_viz/
     regions.py         regions of the headlines
     words.py           words of each month
     audio.py           year.mp3 with ffmpeg
+    tote.py            the tote print
     check.py           the checks of the check command
     config.py          reads report.toml
     data/              country list for the regions
@@ -107,6 +110,7 @@ current_state_viz/
   .env.example         the names of the three Dropbox keys
   2026/                one year: report.toml, README.md, CONTEXT.md
     downloads/         files from Dropbox, ignored by git
+    tote/              the tote print, ignored by git
   site/                what gets published
     index.html         forwards to the newest year
     2026/              the built page: index.html, css/, js/, data.json, year.mp3
@@ -182,13 +186,13 @@ This is optional. The lines to add to `~/.bashrc` or `~/.zshrc` are in [completi
 
 The year needs a folder with a config file, for example [2026/report.toml](2026/report.toml). It holds the title, the intro, the footer credit and the links. Where a text says `{year}`, the tool puts in the year of the folder. In the intro, `[text](player)` or `[text](project)` turns the text into a link to that entry of `[links]`.
 
-1. **Build.** We fetch the year, write `data.json` and `year.mp3`, and copy the page template into `site/2026/`.
+1. **Build.** We fetch the year, write `data.json` and `year.mp3`, and copy the page template into `site/2026/`. The same run draws the [tote print](docs/TOOL.md#the-tote-print) into `2026/tote/`.
 
    ```bash
    ./main.py build --year 2026
    ```
 
-   The output has one fact per line, in five groups: `source`, `window`, `data`, `audio` and `page`. Each line starts with a state word: `ok` is right, `look` works but deserves a look, `broken` stops the build with one line that says what to do. The last two lines are `done in` with the time, and `next:` with the check command.
+   The output has one fact per line, in six groups: `source`, `window`, `data`, `audio`, `page` and `tote`. Each line starts with a state word: `ok` is right, `look` works but deserves a look, `broken` stops the build with one line that says what to do. The last two lines are `done in` with the time, and `next:` with the check command.
 
 2. **Check.** We test the built folder against the schema and the counting rules. The command changes nothing.
 

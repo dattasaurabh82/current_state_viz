@@ -8,6 +8,7 @@ The tool turns one year of current_state into a folder of plain files, `site/<ye
 
 - **Python** through uv, standard library only.
 - **ffmpeg** on the path, for the year audio.
+- **Chrome, Chromium or Edge** installed, for the PNG files of the tote print. Without one the build still writes the SVG and says `look`.
 - **Dropbox keys** in the file `.env` in the repo folder, read at run time and never printed. Git ignores the file.
 - **The year's config file**, `<year>/report.toml`: title, intro, footer credit, links. In the intro, `[text](key)` makes a link, the key names an entry of `[links]`.
 
@@ -29,7 +30,7 @@ Three commands. Each takes the year.
 
 `uv run main.py build --year 2026` is the same command. The first line of [main.py](../main.py) lets uv run it directly.
 
-1. **build** fetches the year, writes `data.json` and `year.mp3`, and copies the page template into `site/<year>/`. It also writes `site/index.html`, which forwards to the newest year.
+1. **build** fetches the year, writes `data.json` and `year.mp3`, and copies the page template into `site/<year>/`. It also writes `site/index.html`, which forwards to the newest year, and draws [the tote print](#the-tote-print) into `<year>/tote/`.
 2. **check** reads the built folder and tests it against the schema and the counting rules. It changes nothing.
 3. **preview** serves `site/` on this Mac, as Render does, so we can look at it before pushing.
 
@@ -131,6 +132,49 @@ next: ./main.py check --year 2026
 ```
 
 State words: `ok` is right, `look` works but deserves a look, `broken` stops the build with one line that says what to do.
+
+Since `2026-12-30` a build ends with one more group, `tote`:
+
+```text
+tote
+  ok      drawing                2026/tote/current_state_2026_tote_side.svg
+  ok      one side               2026/tote/current_state_2026_tote_side.png
+  ok      print file             2026/tote/current_state_2026_tote_print.png, 17 x 33 in
+```
+
+---
+
+## The tote print
+
+Every build draws the year for a tote bag, from the same data as the page. What it shows and where each part sits is in [SPEC.md](SPEC.md#tote). The code is [../tool/tote.py](../tool/tote.py).
+
+The files go to `<year>/tote/`. Git ignores the folder, every build writes it again.
+
+- `current_state_<year>_tote_side.svg`: one side of the bag as a drawing, 2550 x 2475.
+- `current_state_<year>_tote_side.png`: the same side as a picture, to look at.
+- `current_state_<year>_tote_print.png`: the print file, 5100 x 9900 px at 300 to the inch. The front is on top, the back is below it, turned by 180 degrees.
+
+1. **Build.** There is no extra command and no extra argument.
+
+   ```bash
+   ./main.py build --year 2026
+   ```
+
+2. **Look.** We open the picture of one side.
+
+   ```bash
+   open 2026/tote/current_state_2026_tote_side.png
+   ```
+
+3. **Upload.** In Printful we take the All-Over Print Tote Bag, choose "Advanced" in the design maker and upload the print file. One file covers both sides.
+
+> [!Note]
+> The SVG is written by Python alone. The two PNG files are drawn by a browser without a window, because the standard library cannot draw text. The text is in the system font of the Mac, as on the page.
+
+> [!Tip]
+> If the `print file` line says `look`, the line names the reason. With no browser installed, install Chrome and build again.
+
+A tote problem never stops the build. The page is written first, the tote lines say `look`.
 
 ---
 

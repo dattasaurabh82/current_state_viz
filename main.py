@@ -13,7 +13,7 @@ import time
 from datetime import date
 from pathlib import Path
 
-from tool import audio, check, config, derive, fetch, regions, words
+from tool import audio, check, config, derive, fetch, regions, tote, words
 
 ROOT = Path(__file__).resolve().parent
 TEMPLATE = ROOT / "template"
@@ -60,7 +60,7 @@ def parser():
     p = argparse.ArgumentParser(prog="main.py", description="Make the current_state page for one year.")
     sub = p.add_subparsers(dest="command", required=True)
 
-    b = sub.add_parser("build", help="fetch the year, write data.json and year.mp3, copy the template")
+    b = sub.add_parser("build", help="fetch the year, write data.json and year.mp3, copy the template, draw the tote print")
     b.add_argument("--year", type=int, required=True, help="the year to make, for example 2026")
     b.add_argument("--window-first-day", type=iso_day, metavar="YYYY-MM-DD",
                    help="first day shown (default: first day with a news file)")
@@ -259,6 +259,21 @@ def build(args):
     newest = write_site_index()
     if newest:
         say("ok", "site/index.html", f"forwards to {newest}/")
+
+    # The tote print is drawn from the same data. It is not part of the page, so it goes into the year folder.
+    print("tote")
+    try:
+        made = tote.write_tote(data, TEMPLATE, year_dir / "tote", year)
+        say("ok", "drawing", f"{year}/tote/{made['svg']}")
+        if made["side_png"]:
+            say("ok", "one side", f"{year}/tote/{made['side_png']}")
+        if made["print_png"]:
+            inches = f"{num(tote.SIDE_W / tote.PX_PER_INCH)} x {num(2 * tote.SIDE_H / tote.PX_PER_INCH)} in"
+            say("ok", "print file", f"{year}/tote/{made['print_png']}, {inches}")
+        else:
+            say("look", "print file", f"not made: {made['why']}")
+    except tote.ToteError as e:
+        say("look", "tote", f"not made: {e}")
 
     took = int(round(time.time() - start))
     print(f"\ndone in {fmt_duration(took)}")

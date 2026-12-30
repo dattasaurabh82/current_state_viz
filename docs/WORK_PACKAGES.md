@@ -18,8 +18,9 @@ Roles: the **lead** writes the spec, reviews and does the visual checks. A **bui
 | 9 | Print stylesheet | One A3 page | A PDF next to frame `10 export A3` | builder, lead |
 | 10 | README runbook, completions for bash and zsh | Docs | A dry run of the "Next year" steps | helper |
 | 11 | Final check against the spec | A short list of findings | Every state and every rule of the spec | reviewer |
+| 12 | Tote print, drawn by every build | Files under `<year>/tote/`, ignored by git | Unit tests on a fixture of five days. The 2026 side next to the Figma frame `Tote A, calendar`. Done `2026-12-30`. | builder, lead |
 
-Order: 1 to 5 first, then our look at the 2026 dataset, then 6 to 9, then 10 and 11.
+Order: 1 to 5 first, then our look at the 2026 dataset, then 6 to 9, then 10 and 11. Package 12 came after the page was live.
 
 > [!Note]
 > A builder gets [../AGENTS.md](../AGENTS.md), [SPEC.md](SPEC.md), [TOOL.md](TOOL.md) and the schema. It does not get the chat history. Its report is at most 15 lines.
