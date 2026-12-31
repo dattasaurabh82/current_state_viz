@@ -363,8 +363,15 @@ He is in France. The Pi is at home and not on Tailscale, so it cannot be reached
 - **Tests.** 60 Python tests, 11 of them for the tote.
 - **Figma.** The build does not write to Figma. The frame `Tote A, calendar` keeps the days up to 20 Dec, as printed. Under it, in the same section, the copy `Tote A, calendar, to 29 Dec` has the days up to 29 Dec, all 327 checked against `data.json`.
 
+## Final build `2026-12-31`
+
+- Built from Dropbox at about 12:20, still from France: 329 days, 270 with a mood, 59 with no data, 5,347 headlines, year audio 5 min 29 s. `check` says 12 ok, 1 look, 0 broken.
+- **Moods at the end of the year.** gentle tension 133, cautious hope 132, melancholic beauty 3, reflective calm 1, serene resilience 1.
+- **31 Dec has its mood but no music yet.** The Pi backs up the music of a day the next night at 02:40. A build after that, on `2027-01-01`, gives 31 Dec its music in the year audio and its "Open in player" link.
+- **The tote files in `tote/` now show the year up to 31 Dec.** The ones up to 29 Dec, which the tote clips for the reel were made from, are kept in `reel_build/assets/tote_2026-12-29/` on this Mac.
+
 ## Open
 
-- [ ] Final build on `2026-12-31`, commit, push.
-- [ ] After the final build: upload `tote/current_state_2026_tote_print.png` to Printful.
+- [ ] Build once more on or after `2027-01-01`, for the music of 31 Dec.
+- [ ] Upload `tote/current_state_2026_tote_print.png` to Printful.
 - [ ] Why 25 Dec has no data, once the Pi can be reached.

@@ -207,19 +207,19 @@ The year needs a folder with a config file, for example [2026/report.toml](2026/
 
    data
      ok      schema                 data.json matches
-     ok      days in the window     318, 2026-02-06 to 2026-12-20
-     ok      days with a mood       260
-     look    days with no data      58
+     ok      days in the window     329, 2026-02-06 to 2026-12-31
+     ok      days with a mood       270
+     look    days with no data      59
      ok      mood roles             5 moods, one strong, one light
      ok      names in the lists     32 themes, 7 regions
-     ok      headlines              5154
+     ok      headlines              5347
      ok      regions                7
      ok      month words            11 months
      ok      audio start            day i starts at i x 1 s
    audio
-     ok      year.mp3               5 min 18 s
+     ok      year.mp3               5 min 29 s
    page
-     ok      page files             20 present, same as template/
+     ok      page files             28 present, same as template/
      ok      keys                   none inside the built page
 
    12 ok, 1 look, 0 broken
@@ -236,7 +236,7 @@ The year needs a folder with a config file, for example [2026/report.toml](2026/
    ```
 
 > [!NOTE]
-> The `days with no data` line says `look` because 58 days of the year have no data. The `keys` line says `look` when there is no key in `.env` or in the environment, and then the files are not scanned for the keys.
+> The `days with no data` line says `look` because 59 days of the year have no data. The `keys` line says `look` when there is no key in `.env` or in the environment, and then the files are not scanned for the keys.
 
 The checks are listed in [docs/TOOL.md](docs/TOOL.md#what-check-tests).
 

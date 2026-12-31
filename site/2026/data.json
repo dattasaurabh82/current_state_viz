@@ -2,27 +2,27 @@
   "meta": {
     "year": 2026,
     "first_day": "2026-02-06",
-    "last_day": "2026-12-29",
+    "last_day": "2026-12-31",
     "seconds_per_day": 1.0,
     "has_audio": true
   },
   "totals": {
-    "days": 268,
+    "days": 270,
     "days_no_data": 59,
-    "headlines": 5309,
-    "minutes_of_music": 133
+    "headlines": 5347,
+    "minutes_of_music": 134
   },
   "moods": [
     {
       "id": "gentle_tension",
       "label": "gentle tension",
-      "days": 132,
+      "days": 133,
       "role": "strong"
     },
     {
       "id": "cautious_hope",
       "label": "cautious hope",
-      "days": 131,
+      "days": 132,
       "role": "light"
     },
     {
@@ -47,7 +47,7 @@
   "themes": [
     {
       "id": "politics",
-      "days": 245
+      "days": 247
     },
     {
       "id": "economy",
@@ -55,11 +55,11 @@
     },
     {
       "id": "technology",
-      "days": 155
+      "days": 156
     },
     {
       "id": "sports",
-      "days": 111
+      "days": 112
     },
     {
       "id": "entertainment",
@@ -67,7 +67,7 @@
     },
     {
       "id": "conflict",
-      "days": 93
+      "days": 94
     },
     {
       "id": "security",
@@ -83,7 +83,7 @@
     },
     {
       "id": "health",
-      "days": 14
+      "days": 15
     },
     {
       "id": "environment",
@@ -180,8 +180,8 @@
       "label": "North America",
       "column": 0,
       "row": 0,
-      "headlines": 349,
-      "days": 182
+      "headlines": 353,
+      "days": 184
     },
     {
       "id": "europe",
@@ -204,24 +204,24 @@
       "label": "Latin America",
       "column": 0,
       "row": 1,
-      "headlines": 162,
-      "days": 107
+      "headlines": 170,
+      "days": 109
     },
     {
       "id": "middle_east_north_africa",
       "label": "Middle East and North Africa",
       "column": 1,
       "row": 1,
-      "headlines": 387,
-      "days": 161
+      "headlines": 389,
+      "days": 162
     },
     {
       "id": "oceania",
       "label": "Oceania",
       "column": 2,
       "row": 1,
-      "headlines": 14,
-      "days": 14
+      "headlines": 15,
+      "days": 15
     },
     {
       "id": "sub_saharan_africa",
@@ -318,7 +318,7 @@
       "words": [
         "Cuba",
         "Eisenkot",
-        "France"
+        "Trump"
       ]
     }
   ],
@@ -37963,6 +37963,272 @@
           "source": "Www.abc.es",
           "title": "Danny Boyle desnuda a la Prensa británica: «Murdoch ha tenido tanta influencia que solo es comparable a la de la Reina»",
           "url": "https://www.abc.es/cultura/danny-boyle-retrata-auge-caida-prensa-britanica-20261228020427-nt.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "mood": "gentle_tension",
+      "sentence": "A tense day dominated by geopolitical conflicts and technological concerns.",
+      "themes": [
+        "politics",
+        "conflict",
+        "technology"
+      ],
+      "regions": [
+        "latin_america",
+        "north_america"
+      ],
+      "has_music": true,
+      "audio_start": 327.0,
+      "headlines": [
+        {
+          "lang": "en",
+          "source": "Purple Row",
+          "title": "Purple Row After Dark: Revisiting Skyler’s first article",
+          "url": "https://www.purplerow.com/colorado-rockies-discussion/24480569/purple-row-after-dark-revisiting-skylers-first-article"
+        },
+        {
+          "lang": "en",
+          "source": "Peoplesreview.com.np",
+          "title": "Former CJ Rana, Inam, nine others charged for offences",
+          "url": "https://peoplesreview.com.np/2026/12/29/former-cj-rana-inam-nine-others-charged-for-offences/"
+        },
+        {
+          "lang": "en",
+          "source": "The Times of India",
+          "title": "Mammoth on a beach? Schoolgirl finds 700,000-year-old tooth that may have belonged to a prehistoric giant",
+          "url": "https://timesofindia.indiatimes.com/etimes/trending/mammoth-on-a-beach-schoolgirl-finds-700000-year-old-tooth-that-may-have-belonged-to-a-prehistoric-giant/articleshow/137125469.cms"
+        },
+        {
+          "lang": "en",
+          "source": "Sports Illustrated",
+          "title": "Drew Allar Gets His Shot In Pittsburgh, But Should Fantasy Football Managers Trust Him?",
+          "url": "https://www.si.com/onsi/fantasy/news/drew-allar-gets-his-shot-in-pittsburgh-but-should-fantasy-football-managers-trust-him"
+        },
+        {
+          "lang": "en",
+          "source": "ABC News (AU)",
+          "title": "Melbourne jet ski incident victim Walid Akoumi 'loved by everyone'",
+          "url": "https://www.abc.net.au/news/2026-12-29/vic-altona-beach-pier-fatal-jetski-crash-police/107542622"
+        },
+        {
+          "lang": "de",
+          "source": "Focus",
+          "title": "„Erschreckend weiß“: Ehemaliger „Game of Thrones“-Star Kit Harington kritisiert Bond-Kandidatenliste",
+          "url": "https://www.focus.de/kultur/kino-tv/erschreckend-weiss-ehemaliger-game-of-thrones-star-kit-harington-kritisiert-bond-kandidatenliste_0a8dbde5-0e9f-4ad1-8de3-9bc81a4ed94d.html"
+        },
+        {
+          "lang": "de",
+          "source": "Caschys Blog",
+          "title": "„Stick“ bekommt eine dritte Staffel bei Apple TV",
+          "url": "https://stadt-bremerhaven.de/stick-bekommt-eine-dritte-staffel-bei-apple-tv/"
+        },
+        {
+          "lang": "de",
+          "source": "Caschys Blog",
+          "title": "Nothing Phone (3a) & Phone (3a) Pro: Neues Update wird verteilt",
+          "url": "https://stadt-bremerhaven.de/nothing-phone-3a-phone-3a-pro-neues-update-wird-verteilt/"
+        },
+        {
+          "lang": "de",
+          "source": "Jungewelt.de",
+          "title": "Porträt: Vertrauensmann des Tages: Jeff Bezos",
+          "url": "https://www.jungewelt.de/artikel/535908.vertrauensmann-des-tages-jeff-bezos.html"
+        },
+        {
+          "lang": "de",
+          "source": "Caschys Blog",
+          "title": "Giftnotruf: KI-Hinweise sorgen für Anrufrekord",
+          "url": "https://stadt-bremerhaven.de/giftnotruf-ki-hinweise-sorgen-fuer-anrufrekord/"
+        },
+        {
+          "lang": "fr",
+          "source": "20 Minutes",
+          "title": "Etats-Unis : Une violente tempête fait au moins 3 morts et menace 60 millions de personnes sur la côte Est",
+          "url": "https://www.20minutes.fr/planete/4272506-20261229-etats-unis-violente-tempete-fait-moins-3-morts-menace-60-millions-personnes-cote"
+        },
+        {
+          "lang": "fr",
+          "source": "Gouv.fr",
+          "title": "Attention portée à l'IA · Hacker News, Wikipédia et GitHub par jour",
+          "url": "https://www.data.gouv.fr/datasets/attention-portee-a-lia-hacker-news-wikipedia-et-github-par-jour"
+        },
+        {
+          "lang": "fr",
+          "source": "BFMTV",
+          "title": "Frappes américaines sur Cuba: repérage, planification, exécution... Le récit de l'attaque minute par minute",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/frappes-americaines-sur-cuba-reperage-planification-execution-le-recit-de-l-attaque-minute-par-minute_AV-202612280472.html"
+        },
+        {
+          "lang": "fr",
+          "source": "dh.be",
+          "title": "\"Nous en parlerons un jour\" : Donald Trump refuse de s'expliquer sur l'absence de J.D. Vance lors du lancement de l'opération à Cuba",
+          "url": "https://www.dhnet.be/actu/monde/2026/12/28/nous-en-parlerons-un-jour-donald-trump-refuse-de-sexpliquer-sur-labsence-de-jd-vance-lors-du-lancement-de-loperation-a-cuba-QOB64725BNHR5D7ACSHIG3P6CM/"
+        },
+        {
+          "lang": "fr",
+          "source": "Lalibre.be",
+          "title": "L’attitude de J.D. Vance interpelle la Maison-Blanche: \"Nous en parlerons un jour\"",
+          "url": "https://www.lalibre.be/international/amerique/2026/12/28/lattitude-de-jd-vance-interpelle-la-maison-blanche-nous-en-parlerons-un-jour-WFMFJKGCMBD2NBHV6ATBSM2AGE/"
+        },
+        {
+          "lang": "es",
+          "source": "Actualidad-rt.com",
+          "title": "Manifestantes protestan cerca de la Casa Blanca en rechazo a la agresión de EE.UU. contra Cuba (VIDEOS, FOTOS)",
+          "url": "https://actualidad-rt.com/actualidad/645170-manifestantes-casa-blanca-eeuu-cuba"
+        },
+        {
+          "lang": "es",
+          "source": "Www.df.cl",
+          "title": "Trump abre una nueva fase de presión militar sobre Cuba y La Habana resiste sus exigencias de cambio político",
+          "url": "https://www.df.cl/trump-abre-una-nueva-fase-de-presion-militar-sobre-cuba-y-la-habana-resiste"
+        },
+        {
+          "lang": "es",
+          "source": "Aristeguinoticias.com",
+          "title": "Miguel Díaz-Canel dice que Cuba no se rendirá",
+          "url": "https://aristeguinoticias.com/2812/mundo/miguel-diaz-canel-dice-que-cuba-no-se-rendira/"
+        },
+        {
+          "lang": "es",
+          "source": "Diariobitcoin.com",
+          "title": "Polymarket bajo sospecha: 61 cuentas apostaron antes de efectuarse ataques en Cuba",
+          "url": "https://www.diariobitcoin.com/regulacion/polymarket-bajo-sospecha-61-cuentas-apostaron-antes-de-efectuarse-ataques-en-cuba/"
+        },
+        {
+          "lang": "es",
+          "source": "BBC News",
+          "title": "Qué dicen los expertos sobre los drones de Cuba que Trump considera una amenaza (y cuál es la capacidad militar de la isla)",
+          "url": "https://www.bbc.com/mundo/articles/c65yyv12n15no"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "mood": "cautious_hope",
+      "sentence": "A day of mixed emotions, with political tensions and health concerns offset by sporting celebrations and community events.",
+      "themes": [
+        "politics",
+        "sports",
+        "health"
+      ],
+      "regions": [
+        "latin_america",
+        "middle_east_north_africa",
+        "north_america",
+        "oceania"
+      ],
+      "has_music": false,
+      "audio_start": 328.0,
+      "headlines": [
+        {
+          "lang": "en",
+          "source": "GPblog.com",
+          "title": "MotoGP faces fresh opposition to Australia move by fertility doctors",
+          "url": "https://www.gpblog.com/en/motogp/motogp-adelaide-australian-grand-prix-fertility-doctors-opposition"
+        },
+        {
+          "lang": "en",
+          "source": "New Zealand Herald",
+          "title": "All Blacks v Springboks: Ranking every match played between rugby’s two greatest teams",
+          "url": "https://www.nzherald.co.nz/sport/rugby/all-blacks/all-blacks-v-springboks-ranking-every-match-played-between-rugbys-two-greatest-teams/premium/JWFIXDJPCJBGRDL2PNAEVNZKHI/"
+        },
+        {
+          "lang": "en",
+          "source": "Peoplesreview.com.np",
+          "title": "Gurung community celebrating Tamu Lhosar today",
+          "url": "https://peoplesreview.com.np/2026/12/30/gurung-community-celebrating-tamu-lhosar-today/"
+        },
+        {
+          "lang": "en",
+          "source": "Collegefootballnetwork.com",
+          "title": "“Health Is Bigger Than Hockey”: NHL Fans Rally Around Jeremy Swayman After Bruins Goalie Reveals Cardiac Scare",
+          "url": "https://collegefootballnetwork.com/nhl/health-is-bigger-than-hockey-nhl-fans-rally-around-jeremy-swayman-after-bruins-goalie-reveals-cardiac-scare/"
+        },
+        {
+          "lang": "en",
+          "source": "Heavy.com",
+          "title": "Spurs Star De’Aaron Fox Shares Personal Message Amid NBA Trade Rumors",
+          "url": "https://heavy.com/sports/nba/san-antonio-spurs/deaaron-fox-personal-message-nba-trade-rumors/"
+        },
+        {
+          "lang": "de",
+          "source": "Focus",
+          "title": "Berichte: Netanjahu räumt Residenz vorerst nicht",
+          "url": "https://www.focus.de/politik/ausland/berichte-netanjahu-raeumt-residenz-vorerst-nicht_3ec8503e-6c18-42db-9e74-d2c7eb6acc9d.html"
+        },
+        {
+          "lang": "de",
+          "source": "Der Tagesspiegel",
+          "title": "Staatsresidenz: Berichte: Netanjahu räumt Residenz vorerst nicht",
+          "url": "https://www.tagesspiegel.de/internationales/dpa-staatsresidenz-berichte-netanjahu-raumt-residenz-vorerst-nicht-16464839.html"
+        },
+        {
+          "lang": "de",
+          "source": "Der Tagesspiegel",
+          "title": "Regierungswechsel in Israel: Netanjahu weigert sich, Staatsresidenz für neuen Premier zu räumen",
+          "url": "https://www.tagesspiegel.de/internationales/dpa-regierungswechsel-in-israel-netanjahu-weigert-sich-staatsresidenz-fur-neuen-premier-zu-raumen-16464839.html"
+        },
+        {
+          "lang": "fr",
+          "source": "20 Minutes",
+          "title": "Etats-Unis : Deux F-16 entrent en collision en Arizona, les pilotes s’éjectent juste à temps",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272672-20261230-etats-unis-deux-f-16-entrent-collision-arizona-pilotes-ejectent-juste-temps"
+        },
+        {
+          "lang": "fr",
+          "source": "Camer.be",
+          "title": "Iran : ce que la déclaration de Ghalibaf sur Cuba révèle vraiment",
+          "url": "https://www.camer.be/monde-pouvoirs/geopolitique/iran-ce-que-la-declaration-de-ghalibaf-sur-cuba-revele-vraiment"
+        },
+        {
+          "lang": "fr",
+          "source": "Linuxfr.org",
+          "title": "Rétrospective 2026 du site LinuxFr et du podcast Projets Libres",
+          "url": "https://linuxfr.org/news/retrospective-2026-du-site-linuxfr-et-du-podcast-projets-libres"
+        },
+        {
+          "lang": "fr",
+          "source": "dh.be",
+          "title": "Benjamin Netanyahu refuse de quitter la résidence du Premier ministre, voici pourquoi",
+          "url": "https://www.dhnet.be/actu/monde/2026/12/29/benjamin-netanyahu-refuse-de-quitter-la-residence-du-premier-ministre-voici-pourquoi-FWC2CAAAAVE7XJVWLDBWMNSND4/"
+        },
+        {
+          "lang": "fr",
+          "source": "Lalibre.be",
+          "title": "Netanyahu refuse de quitter la résidence du Premier ministre",
+          "url": "https://www.lalibre.be/international/moyen-orient/2026/12/29/netanyahu-refuse-de-quitter-la-residence-du-premier-ministre-WHY3DLYCWBCIFLQFCUWVLPZSCI/"
+        },
+        {
+          "lang": "es",
+          "source": "La Nacion",
+          "title": "Hígado graso y dieta: qué cambios en la alimentación pueden ayudar y qué endulzante conviene evitar",
+          "url": "https://www.lanacion.com.ar/sociedad/higado-graso-y-dieta-que-cambios-en-la-alimentacion-pueden-ayudar-y-que-endulzante-conviene-evitar-nid29122026/"
+        },
+        {
+          "lang": "es",
+          "source": "DW (English)",
+          "title": "Dos cazas F-16 se incendian tras chocar en aeropuerto de Arizona",
+          "url": "https://www.dw.com/es/dos-cazas-f-16-se-incendian-tras-chocar-en-aeropuerto-de-arizona/a-80317755"
+        },
+        {
+          "lang": "es",
+          "source": "Diario EL PAIS Uruguay",
+          "title": "Dos aviones F-16 de la Guardia Nacional chocan y se incendian en la pista de un aeropuerto en Estados Unidos",
+          "url": "https://www.elpais.com.uy/mundo/estados-unidos/dos-aviones-f-16-de-la-guardia-nacional-chocan-y-se-incendian-en-la-pista-de-un-aeropuerto-en-estados-unidos"
+        },
+        {
+          "lang": "es",
+          "source": "Diariobitcoin.com",
+          "title": "INJ gana 0,6% mientras Injective estrena su testnet poscuántica",
+          "url": "https://www.diariobitcoin.com/analisis/inj-gana-06-mientras-injective-estrena-su-testnet-poscuantica/"
+        },
+        {
+          "lang": "es",
+          "source": "Diariobitcoin.com",
+          "title": "Midnight (NIGHT) gana frente a BTC en siete días, aunque el volumen sigue contenido",
+          "url": "https://www.diariobitcoin.com/analisis/midnight-night-gana-frente-a-btc-en-siete-dias-aunque-el-volumen-sigue-contenido/"
         }
       ]
     }
