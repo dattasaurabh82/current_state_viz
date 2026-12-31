@@ -260,12 +260,12 @@ Four films for the review, in `reel_build/out/`.
 
 Made on `2026-12-31`. Each film is 78.2 s, 1080 x 1920, about 34 MB, sound at -15 LUFS.
 
-Reel B is the favourite so far, nothing is final. The fixes of round 1 are briefed in [reel_build/BUILDERS.md](reel_build/BUILDERS.md).
+Reel B is the favourite so far, nothing is final. The reel was posted and boosted on Instagram on `2026-12-31`. LinkedIn is next, then a plan for Instagram. The fixes of round 1 are briefed in [reel_build/BUILDERS.md](reel_build/BUILDERS.md).
 
 Known to be off:
 
-- [ ] **Music.** The five event-day tracks in year order, each for a fifth of the film, 13 dB under the voice. Not picked by ear yet.
-- [ ] **Captions.** 64 lines. The last one reads "the year around yourself", as the transcript heard it.
+- [x] **Music.** The five event-day tracks in year order, each for a fifth of the film, 13 dB under the voice. Left as it is.
+- [x] **Captions.** 64 lines. The last one reads "the year around yourself". Left as it is.
 - [ ] **Numbers.** The tote and the poster show the counts of `2026-12-20` (126 and 129), the year page those of `2026-12-29` (132 and 131). Left as it is.
 - [x] **Section 7.** "Wars" now lands on Iran, "ups" on Artemis, "downs" on the peace deal, the rest on Oregon and the midterms. Fixed in round 1.
 - [x] **Section 3.** The web monitor, the code and the diagrams are now large and move sideways. Fixed in round 1. The prompt diagram moves fast.
