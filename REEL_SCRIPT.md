@@ -260,15 +260,17 @@ Four films for the review, in `reel_build/out/`.
 
 Made on `2026-12-31`. Each film is 78.2 s, 1080 x 1920, about 34 MB, sound at -15 LUFS.
 
+Reel B is the favourite so far, nothing is final. The fixes of round 1 are briefed in [reel_build/BUILDERS.md](reel_build/BUILDERS.md).
+
 Known to be off:
 
-- [ ] **Section 7.** The word "Wars" lands on the Artemis cut, not on Iran. The five events need new lengths: Iran until "Wars", then Artemis on "ups", the peace deal on "downs", Oregon and the midterms on the rest.
-- [ ] **Section 3.** The web monitor and the diagrams are small cards. Their text is too small to read on a phone.
-- [ ] **Section 6.** The mood list card is small.
-- [ ] **Section 8.** For a few frames the tote clip zooms into the dots and the title leaves the frame. That is in my own clip.
 - [ ] **Music.** The five event-day tracks in year order, each for a fifth of the film, 13 dB under the voice. Not picked by ear yet.
 - [ ] **Captions.** 64 lines. The last one reads "the year around yourself", as the transcript heard it.
 - [ ] **Numbers.** The tote and the poster show the counts of `2026-12-20` (126 and 129), the year page those of `2026-12-29` (132 and 131). Left as it is.
+- [x] **Section 7.** "Wars" now lands on Iran, "ups" on Artemis, "downs" on the peace deal, the rest on Oregon and the midterms. Fixed in round 1.
+- [x] **Section 3.** The web monitor, the code and the diagrams are now large and move sideways. Fixed in round 1. The prompt diagram moves fast.
+- [x] **Section 6.** The mood list is a large card with all six rows. Fixed in round 1.
+- [x] **Section 8.** The tote clip now uses its first 7 seconds at 1.5 times speed, the title stays in the frame. Fixed in round 1.
 
 Rules that came out of the build: anything with text is a card on white and is never cropped. Site pictures come from the local preview of this branch, so they stay at `2026-12-29` although the live site moved on.
 
