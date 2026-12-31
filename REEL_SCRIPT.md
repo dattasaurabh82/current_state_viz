@@ -47,9 +47,9 @@ current_state_tote_instagram/   my tote clips, stills, poster and the voice take
 3. [x] **Assets.** Photos pulled from the project page, repo photos copied, both sites captured in phone and desktop layout.
 4. [x] **News cuts.** 15 cuts in `reel_build/news/`, made by `reel_build/tools/news_cuts.sh`. First frames on `reel_build/qa/news_cuts.jpg`.
 5. [x] **Music.** Eight archive tracks in `reel_build/audio/music/`, and `reel_build/audio/music_sampler.m4a` to pick from by ear.
-6. [ ] **Sections.** One clip per section, built in parallel by agents, each checked on a contact sheet.
-7. [ ] **Assemble.** Voice, music, news sound, export.
-8. [ ] **Review.** Four films, see [The versions](#the-versions).
+6. [x] **Sections.** Nine clips in `reel_build/sections/`, built by six builders from [reel_build/BUILDERS.md](reel_build/BUILDERS.md). One script per section in `reel_build/tools/`, one contact sheet per section in `reel_build/qa/`.
+7. [x] **Assemble.** `reel_build/tools/assemble.py` joins the sections and mixes the sound. `reel_build/tools/captions.py` adds the captions.
+8. [ ] **Review.** First cut of the four films is in `reel_build/out/`, see [The versions](#the-versions). What is known to be off is under [First cut](#first-cut).
 
 ---
 
@@ -253,6 +253,24 @@ Four films for the review, in `reel_build/out/`.
 | `reel_A_captions.mp4` | Two bursts | yes |
 | `reel_B.mp4` | One burst, in S7 | no |
 | `reel_B_captions.mp4` | One burst | yes |
+
+---
+
+## First cut
+
+Made on `2026-12-31`. Each film is 78.2 s, 1080 x 1920, about 34 MB, sound at -15 LUFS.
+
+Known to be off:
+
+- [ ] **Section 7.** The word "Wars" lands on the Artemis cut, not on Iran. The five events need new lengths: Iran until "Wars", then Artemis on "ups", the peace deal on "downs", Oregon and the midterms on the rest.
+- [ ] **Section 3.** The web monitor and the diagrams are small cards. Their text is too small to read on a phone.
+- [ ] **Section 6.** The mood list card is small.
+- [ ] **Section 8.** For a few frames the tote clip zooms into the dots and the title leaves the frame. That is in my own clip.
+- [ ] **Music.** The five event-day tracks in year order, each for a fifth of the film, 13 dB under the voice. Not picked by ear yet.
+- [ ] **Captions.** 64 lines. The last one reads "the year around yourself", as the transcript heard it.
+- [ ] **Numbers.** The tote and the poster show the counts of `2026-12-20` (126 and 129), the year page those of `2026-12-29` (132 and 131). Left as it is.
+
+Rules that came out of the build: anything with text is a card on white and is never cropped. Site pictures come from the local preview of this branch, so they stay at `2026-12-29` although the live site moved on.
 
 ---
 
