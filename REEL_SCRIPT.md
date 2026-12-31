@@ -45,8 +45,8 @@ current_state_tote_instagram/   my tote clips, stills, poster and the voice take
 1. [x] **Plan.** This file.
 2. [x] **Voice.** Transcribed with word timings, pauses tightened, cleaned and levelled. `reel_build/audio/voice_tight.wav`, 78.3 s.
 3. [x] **Assets.** Photos pulled from the project page, repo photos copied, both sites captured in phone and desktop layout.
-4. [ ] **News cuts.** Pick the half seconds from the five videos.
-5. [ ] **Music.** A sampler of archive tracks to pick from by ear.
+4. [x] **News cuts.** 15 cuts in `reel_build/news/`, made by `reel_build/tools/news_cuts.sh`. First frames on `reel_build/qa/news_cuts.jpg`.
+5. [x] **Music.** Eight archive tracks in `reel_build/audio/music/`, and `reel_build/audio/music_sampler.m4a` to pick from by ear.
 6. [ ] **Sections.** One clip per section, built in parallel by agents, each checked on a contact sheet.
 7. [ ] **Assemble.** Voice, music, news sound, export.
 8. [ ] **Review.** Four films, see [The versions](#the-versions).
@@ -202,6 +202,21 @@ Every section is a silent clip, 1080 x 1920, 30 frames a second, H.264. Its leng
 
 The cuts keep their own sound.
 
+What was picked, each as a file in `reel_build/news/`:
+
+| Event | Flash, half a second | Run, about a second, two choices |
+|---|---|---|
+| Iran | `n01_flash`: a ship fires a missile | `n01_run_a`: a jet leaves the carrier. `n01_run_b`: Khamenei |
+| Artemis II | `n02_flash`: the three parachutes | `n02_run_a`: Orion and the Earth. `n02_run_b`: the parachutes |
+| Peace deal | `n03_flash`: the slide "Final comprehensive agreement" | `n03_run_a`: the delegations. `n03_run_b`: soldiers with white flags |
+| Oregon | `n04_flash`: the "Special report" title | `n04_run_a`: a shop sign. `n04_run_b`: police at the school, with the ticker |
+| Midterms | `n05_flash`: the election studio | `n05_run_a`: the studio. `n05_run_b`: the hall |
+
+> [!Important]
+> Video 03 is not news footage. It is an explainer illustrated with generated pictures. Only its slide is used. A real clip of the deal would be better here.
+
+No child is shown in the Oregon cuts.
+
 ---
 
 ## Sound
@@ -210,6 +225,21 @@ The cuts keep their own sound.
 - **Music.** Only the machine's own tracks, from `2026/downloads/music/`. All of it is slow ambient, 62 to 74 BPM, so the pace comes from the cuts. First idea: the tracks of the five event days in year order.
 - **News.** A blip of the original sound under each cut.
 - **Effects.** One soft tick on the dots. Nothing else.
+
+The sampler plays ten seconds of each track, in this order:
+
+| At | Day | Why this day | The machine's own description |
+|---|---|---|---|
+| 0:00 | `2026-03-02` | Iran | Ambient orchestral, melancholic, 67 BPM |
+| 0:11 | `2026-04-03` | Artemis II | Ambient electronic, hopeful, building, 71 BPM |
+| 0:21 | `2026-06-16` | Peace deal | Ambient post-rock, calm and building, 70 BPM |
+| 0:32 | `2026-10-17` | Oregon | Ambient orchestral, melancholic, 66 BPM |
+| 0:42 | `2026-11-05` | Midterms | Cinematic ambient, hopeful, 74 BPM |
+| 0:53 | `2026-02-08` | First days | Cinematic ambient, hopeful, 71 BPM |
+| 1:04 | `2026-08-26` | The calm day | Ambient new age, contemplative, 62 BPM |
+| 1:14 | `2026-12-24` | Late December | not looked up |
+
+**Captions.** The ffmpeg on this Mac cannot draw text. The caption lines are drawn as pictures by Chrome, like the tote print, and laid over the film.
 
 ---
 
