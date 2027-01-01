@@ -370,8 +370,18 @@ He is in France. The Pi is at home and not on Tailscale, so it cannot be reached
 - **31 Dec has its mood but no music yet.** The Pi backs up the music of a day the next night at 02:40. A build after that, on `2027-01-01`, gives 31 Dec its music in the year audio and its "Open in player" link.
 - **The tote files in `tote/` now show the year up to 31 Dec.** The ones up to 29 Dec, which the tote clips for the reel were made from, are kept in `reel_build/assets/tote_2026-12-29/` on this Mac.
 
+## Last build of the year, `2027-01-01`
+
+- Built again at about 14:45. The music of 31 Dec was in Dropbox, so 269 days have music now and 31 Dec plays in the year audio. Everything else is the same as on 31 Dec: 329 days, 270 with a mood, 59 with no data, 5,347 headlines. `check` says 12 ok, 1 look, 0 broken.
+- **Tote in Printful.** The product template "Tote bag" with the black handle now has the print file of this build, uploaded there as `current_state_2026_tote_print_full_year.png`. It shows 133, 132 and 59. The older file `current_state_2026_tote_print.png` stays in the file library.
+- **The order `PF198504287` is on hold and still has the print of 20 Dec.** Nothing was changed in it and nothing was ordered.
+
 ## Open
 
-- [ ] Build once more on or after `2027-01-01`, for the music of 31 Dec.
-- [ ] Upload `tote/current_state_2026_tote_print.png` to Printful.
 - [ ] Why 25 Dec has no data, once the Pi can be reached.
+- [ ] Put the new print into the order on hold, or make a new order.
+
+## Done
+
+- [x] Build once more on or after `2027-01-01`, for the music of 31 Dec.
+- [x] Upload `tote/current_state_2026_tote_print.png` to Printful.

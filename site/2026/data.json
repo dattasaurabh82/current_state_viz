@@ -38119,7 +38119,7 @@
         "north_america",
         "oceania"
       ],
-      "has_music": false,
+      "has_music": true,
       "audio_start": 328.0,
       "headlines": [
         {
