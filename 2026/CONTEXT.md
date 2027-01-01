@@ -374,14 +374,15 @@ He is in France. The Pi is at home and not on Tailscale, so it cannot be reached
 
 - Built again at about 14:45. The music of 31 Dec was in Dropbox, so 269 days have music now and 31 Dec plays in the year audio. Everything else is the same as on 31 Dec: 329 days, 270 with a mood, 59 with no data, 5,347 headlines. `check` says 12 ok, 1 look, 0 broken.
 - **Tote in Printful.** The product template "Tote bag" with the black handle now has the print file of this build, uploaded there as `current_state_2026_tote_print_full_year.png`. It shows 133, 132 and 59. The older file `current_state_2026_tote_print.png` stays in the file library.
-- **The order `PF198504287` is on hold and still has the print of 20 Dec.** Nothing was changed in it and nothing was ordered.
+- **The order `PF198504287` has the new print too.** Its two black totes were changed to the same file with "Change order". Nothing was charged, the order was already paid. It is still on hold, the hold is his own note to ship after `2027-01-05`. The two yellow Datta+Baum totes in it were not touched.
 
 ## Open
 
 - [ ] Why 25 Dec has no data, once the Pi can be reached.
-- [ ] Put the new print into the order on hold, or make a new order.
+- [ ] Remove the hold on the order `PF198504287` when he is back in Berlin.
 
 ## Done
 
+- [x] Put the new print into the order on hold.
 - [x] Build once more on or after `2027-01-01`, for the music of 31 Dec.
 - [x] Upload `tote/current_state_2026_tote_print.png` to Printful.
